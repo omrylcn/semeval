@@ -1,9 +1,37 @@
 {
- "tf79": -0.00039893388748168945,
- "tf97": -0.001519620418548584,
- "tf100": -0.0027796030044555664,
- "tf58": 0.0017570853233337402,
- "tf103": 0.0010337233543395996,
- "m9": -0.0007725954055786133,
- "m39": -0.0027971863746643066
+ "kosu": {
+  "encoder": {
+   "encoder": "SentenceTransformerEncoder",
+   "model": "bilge-1b",
+   "path": "models/Bilge-embedding-1B",
+   "revision": null,
+   "device": "cpu",
+   "dtype": "float32",
+   "max_seq_length": 512,
+   "prompts": {
+    "query": "Y\u00f6nerge: Bir soru verildi\u011finde, soruyu yan\u0131tlayan pasajlar\u0131 getirin\nSorgu: ",
+    "document": " ",
+    "sts": "Y\u00f6nerge: Anlamsal olarak benzer metni getirin\nSorgu: "
+   }
+  },
+  "python": "3.11.13",
+  "packages": {
+   "semeval": "0.1.0",
+   "torch": "2.9.0",
+   "transformers": "4.57.1",
+   "sentence-transformers": "5.1.2",
+   "numpy": "2.3.4"
+  },
+  "batch_size": 1,
+  "data_sha256": "6083dbdfa89f39296d1fbad426829a7d82a5a7694a1339112ac637d4b1d88ab4"
+ },
+ "marj": {
+  "tf79": -0.00039893388748168945,
+  "tf97": -0.001519620418548584,
+  "tf100": -0.0027796030044555664,
+  "tf58": 0.0017570853233337402,
+  "tf103": 0.0010337233543395996,
+  "m9": -0.0007725954055786133,
+  "m39": -0.0027971863746643066
+ }
 }

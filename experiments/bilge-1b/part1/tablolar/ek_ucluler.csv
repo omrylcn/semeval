@@ -1,0 +1,107 @@
+id,test,anchor,positive,negative,harf_positive,harf_negative,bilge-1b_pos,bilge-1b_neg,ytu-cosmos-e5-large_pos,ytu-cosmos-e5-large_neg,bge-m3_pos,bge-m3_neg,qwen3-emb-0.6b_pos,qwen3-emb-0.6b_neg
+deyim01,Deyim,Haberi duyunca etekleri zil çaldı.,Haberi duyunca çok sevindi.,Haberi duyunca okulun zili çaldı.,0.459016,0.656716,0.734138,0.686953,0.630838,0.693976,0.664251,0.763258,0.892937,0.917261
+deyim02,Deyim,Sonunda ağzındaki baklayı çıkardı.,Sonunda sakladığı şeyi söyledi.,Sonunda ağzındaki yemeği çıkardı.,0.276923,0.746269,0.685943,0.840327,0.613131,0.811355,0.684963,0.861353,0.871279,0.944184
+deyim03,Deyim,Bu iş için kolları sıvadı.,Bu işe hevesle başladı.,Bu iş için kollarını yıkadı.,0.285714,0.740741,0.854178,0.804619,0.668784,0.845232,0.815325,0.840717,0.885841,0.945862
+deyim04,Deyim,Müdürün gözüne girmeye çalışıyor.,Müdürün beğenisini kazanmaya çalışıyor.,Müdürün gözüne bakmaya çalışıyor.,0.472222,0.727273,0.923181,0.965149,0.801208,0.945291,0.892394,0.957986,0.904576,0.979559
+deyim05,Deyim,Sınavdan sonra küplere bindi.,Sınavdan sonra çok öfkelendi.,Sınavdan sonra otobüse bindi.,0.586207,0.724138,0.70786,0.689287,0.600942,0.668536,0.69455,0.74629,0.939625,0.914031
+deyim06,Deyim,Kardeşi ona taş çıkarır.,Kardeşi ondan daha üstündür.,Kardeşi ona taş taşır.,0.384615,0.73913,0.687812,0.930971,0.610614,0.910022,0.722803,0.948669,0.838107,0.960744
+deyim07,Deyim,Bu haber tüylerimi diken diken etti.,Bu haber beni çok ürpertti.,Bu diken parmağımı kanattı.,0.349206,0.222222,0.93759,0.601132,0.770587,0.612629,0.795988,0.690112,0.949259,0.90952
+deyim08,Deyim,Komşumuz dut yemiş bülbüle döndü.,Komşumuz birden sessizleşti.,Komşumuz bahçedeki dutları yedi.,0.262295,0.338462,0.650063,0.758517,0.596457,0.687662,0.6383,0.771622,0.874175,0.903925
+deyim09,Deyim,Ekipte pabucu dama atıldı.,Ekipte eski önemini yitirdi.,Ekipte ayakkabısı yırtıldı.,0.222222,0.415094,0.701939,0.737445,0.485173,0.599696,0.617943,0.667073,0.891622,0.916327
+deyim10,Deyim,Akşama kadar ağzını bıçak açmadı.,Akşama kadar hiç konuşmadı.,Akşama kadar bıçakları biledi.,0.533333,0.539683,0.763592,0.759089,0.739901,0.795053,0.802796,0.778741,0.840377,0.900655
+deyim11,Deyim,Parayı görünce gözleri fal taşı gibi açıldı.,Parayı görünce çok şaşırdı.,Parayı görünce gözlerini kapattı.,0.478873,0.571429,0.930874,0.695684,0.762495,0.746746,0.797166,0.79074,0.929485,0.932107
+deyim12,Deyim,Rakibine kök söktürdü.,Rakibini çok zorladı.,Bahçedeki ağacı köküyle söktürdü.,0.27907,0.4,0.829691,0.674204,0.684308,0.695504,0.736534,0.751225,0.882468,0.845273
+deyim13,Deyim,İki kardeş kedi köpek gibi.,İki kardeş sürekli kavga ediyor.,İki kardeş kedi ve köpek besliyor.,0.40678,0.655738,0.625511,0.826476,0.537415,0.74189,0.685954,0.878621,0.875886,0.951158
+deyim14,Deyim,Adamın eli çok açık.,Adam çok cömert.,Adamın eli çok büyük.,0.333333,0.731707,0.735328,0.89922,0.573367,0.823127,0.691139,0.935635,0.893908,0.93938
+deyim15,Deyim,Adamın eli uzun.,Adam hırsızlık yapar.,Adamın parmakları uzun.,0.162162,0.564103,0.530734,0.918478,0.46184,0.869859,0.790259,0.933721,0.850083,0.970871
+deyim16,Deyim,Yan odadaki sese kulak kabarttı.,Yan odadaki sesi dikkatle dinledi.,Yan odadaki ses kulağını ağrıttı.,0.424242,0.615385,0.906554,0.872084,0.894657,0.837254,0.904991,0.903304,0.923408,0.928137
+deyim17,Deyim,Bu parayla iki yakası bir araya gelmez.,Bu parayla geçinemez.,Bu gömleğin iki yakası kapanmaz.,0.5,0.366197,0.741094,0.603311,0.756749,0.62119,0.822075,0.604753,0.898164,0.910922
+deyim18,Deyim,Olanları duyunca dizlerinin bağı çözüldü.,Olanları duyunca korkudan ayakta duramadı.,Koşarken ayakkabısının bağı çözüldü.,0.409639,0.363636,0.711426,0.671253,0.635699,0.660869,0.672476,0.733679,0.830068,0.893951
+deyim19,Deyim,Yeni proje suya düştü.,Yeni proje gerçekleşmedi.,Yeni telefon suya düştü.,0.425532,0.652174,0.723698,0.679035,0.724317,0.76891,0.773637,0.784964,0.926615,0.90166
+deyim20,Deyim,Telefonda ateş püskürüyordu.,Telefonda çok öfkeliydi.,Telefon ateş gibi ısınmıştı.,0.346154,0.357143,0.853949,0.877222,0.760706,0.863283,0.798166,0.881848,0.922157,0.973827
+deyim21,Deyim,Yeni işinde dikiş tutturamadı.,Yeni işinde kalıcı olamadı.,Yeni işinde düğme dikemedi.,0.561404,0.491228,0.798501,0.854141,0.799608,0.838766,0.798919,0.79175,0.967026,0.940254
+deyim22,Deyim,Bu konuda ince eleyip sık dokuyor.,Bu konuda çok titiz davranıyor.,Bu tezgâhta sık halı dokuyor.,0.369231,0.412698,0.864845,0.611633,0.808516,0.551277,0.862735,0.723795,0.922974,0.938175
+deyim23,Deyim,Sınavı kazanınca havalara uçtu.,Sınavı kazanınca çok mutlu oldu.,Sınavı kazanınca uçağa bindi.,0.539683,0.6,0.822761,0.856708,0.732128,0.876614,0.81884,0.935136,0.905758,0.956739
+deyim24,Deyim,Yalanı ortaya çıkınca yerin dibine girdi.,Yalanı ortaya çıkınca çok utandı.,Yalanı ortaya çıkınca bodruma indi.,0.567568,0.605263,0.778147,0.911221,0.738017,0.890098,0.771538,0.873189,0.906899,0.921434
+mecaz01,Mecaz,Sözleri kalbimi kırdı.,Söyledikleri beni üzdü.,Top camımı kırdı.,0.177778,0.307692,0.835288,0.582187,0.783855,0.454091,0.800906,0.617172,0.876248,0.831354
+mecaz02,Mecaz,Polisiye romanı bir gecede yuttu.,Polisiye romanı bir gecede okuyup bitirdi.,Hapı bir bardak suyla yuttu.,0.693333,0.327869,0.908982,0.50108,0.872095,0.436551,0.808276,0.583673,0.941403,0.815362
+mecaz03,Mecaz,Şehir geceleri hiç uyumuyor.,Şehir geceleri de çok hareketli.,Bebek geceleri hiç uyumuyor.,0.466667,0.785714,0.759091,0.738011,0.787138,0.673413,0.850214,0.775931,0.89266,0.905679
+mecaz04,Mecaz,Fiyatlar tavan yaptı.,Fiyatlar en yüksek düzeye çıktı.,Ustalar tavanı yaptı.,0.415094,0.619048,0.946796,0.614093,0.868186,0.581871,0.89416,0.655641,0.903968,0.911393
+mecaz05,Mecaz,Bugün bana çok soğuk davrandı.,Bugün bana ilgisiz davrandı.,Bugün hava çok soğuktu.,0.655172,0.528302,0.81931,0.805924,0.779596,0.791604,0.827484,0.832854,0.886725,0.954186
+mecaz06,Mecaz,Kafamda bir ampul yandı.,Aklıma bir fikir geldi.,Salonda bir ampul yandı.,0.170213,0.75,0.66924,0.720154,0.559486,0.736491,0.705194,0.793801,0.835799,0.959144
+mecaz07,Mecaz,Toplantıda buzlar eridi.,Toplantıda gerginlik azaldı.,Bardakta buzlar eridi.,0.384615,0.608696,0.774509,0.782746,0.721132,0.721948,0.740718,0.794875,0.911226,0.922549
+mecaz08,Mecaz,Zaman su gibi aktı.,Zaman çok çabuk geçti.,Musluktan su aktı.,0.243902,0.486486,0.837355,0.685151,0.772173,0.627634,0.855471,0.651611,0.926958,0.915746
+mecaz09,Mecaz,Onun kalemi çok güçlü.,O çok iyi yazıyor.,Onun kalemi çok pahalı.,0.15,0.666667,0.826317,0.852509,0.70151,0.759277,0.854331,0.773521,0.860647,0.912906
+mecaz10,Mecaz,Bu haber içimi ısıttı.,Bu haber beni mutlu etti.,Bu soba odayı ısıttı.,0.340426,0.418605,0.883446,0.596757,0.801995,0.571621,0.896156,0.701565,0.898652,0.906352
+mecaz11,Mecaz,Şirket iflasın eşiğinde.,Şirket iflas etmek üzere.,Çocuk kapının eşiğinde.,0.489796,0.468085,0.959015,0.315948,0.914475,0.31768,0.946894,0.594818,0.980482,0.811312
+mecaz12,Mecaz,Ekonomi hasta.,Ekonomi kötü durumda.,Ekonomist hasta.,0.457143,0.8,0.940222,0.836042,0.795133,0.740272,0.748948,0.91539,0.914534,0.932709
+mecaz13,Mecaz,Sınıfın en parlak öğrencisi o.,Sınıfın en başarılı öğrencisi o.,Sınıfın en parlak lambası o.,0.709677,0.655172,0.957333,0.90234,0.884458,0.88124,0.916494,0.912514,0.973229,0.928255
+mecaz14,Mecaz,Eleştiriler çok keskindi.,Eleştiriler çok acımasızdı.,Bıçaklar çok keskindi.,0.576923,0.595745,0.947174,0.610706,0.819835,0.656353,0.872595,0.76755,0.922304,0.935683
+mecaz15,Mecaz,Bu iş boyumu aşar.,Bu işi yapacak gücüm yok.,Bu su boyumu aşar.,0.186047,0.777778,0.744348,0.794267,0.558682,0.768845,0.658163,0.829359,0.868366,0.900462
+mecaz16,Mecaz,Aralarına duvar ördüler.,Birbirlerinden uzaklaştılar.,Bahçelerine duvar ördüler.,0.115385,0.56,0.653609,0.779885,0.555199,0.784197,0.700255,0.860112,0.829238,0.926305
+mecaz17,Mecaz,Haberi alınca dünyası yıkıldı.,Haberi alınca çok üzüldü.,Depremde evi yıkıldı.,0.472727,0.313725,0.826335,0.57601,0.774758,0.498097,0.811679,0.662579,0.876993,0.903329
+mecaz18,Mecaz,Borç batağına saplandı.,Ödeyemeyeceği kadar borçlandı.,Araba çamura saplandı.,0.301887,0.444444,0.878982,0.606164,0.712118,0.566858,0.811883,0.607281,0.879097,0.907642
+mecaz19,Mecaz,Gençler geleceğin tohumlarıdır.,Geleceği gençler kuracak.,Çiftçiler tarlaya tohum ekiyor.,0.5,0.225806,0.904842,0.471144,0.714924,0.486045,0.804975,0.556509,0.912168,0.834514
+mecaz20,Mecaz,Konuşması herkesi büyüledi.,Konuşması herkesi çok etkiledi.,Cadı prensesi büyüledi.,0.724138,0.48,0.954597,0.528701,0.864615,0.615455,0.89475,0.646658,0.956309,0.867174
+olcu01,Ölçü ve oran,Okul 1 kilometre uzakta.,Okul 1000 metre uzakta.,Okul 100 metre uzakta.,0.723404,0.73913,0.881664,0.870021,0.838835,0.799464,0.941701,0.908701,0.936498,0.933605
+olcu02,Ölçü ve oran,Film yarım saat sürdü.,Film 30 dakika sürdü.,Film 50 dakika sürdü.,0.465116,0.465116,0.876646,0.863269,0.735759,0.796476,0.856517,0.910015,0.926963,0.939615
+olcu03,Ölçü ve oran,Pastanın çeyreğini yedi.,Pastanın yüzde 25'ini yedi.,Pastanın yüzde 45'ini yedi.,0.627451,0.627451,0.89111,0.855778,0.815038,0.813934,0.822032,0.820362,0.906422,0.908199
+olcu04,Ölçü ve oran,Bir düzine yumurta aldı.,12 yumurta aldı.,10 yumurta aldı.,0.65,0.65,0.906385,0.790416,0.853235,0.858245,0.905158,0.908835,0.934883,0.924149
+olcu05,Ölçü ve oran,Yolculuk bir gün sürdü.,Yolculuk 24 saat sürdü.,Yolculuk 14 saat sürdü.,0.608696,0.608696,0.776493,0.705222,0.738373,0.708879,0.839436,0.828462,0.951881,0.920216
+olcu06,Ölçü ve oran,Marketten 2 kilo un aldı.,Marketten 2000 gram un aldı.,Marketten 200 gram un aldı.,0.679245,0.692308,0.848762,0.868303,0.88281,0.859852,0.931136,0.904069,0.92074,0.942677
+olcu07,Ölçü ve oran,Bu köprü bir asır önce yapıldı.,Bu köprü 100 yıl önce yapıldı.,Bu köprü 10 yıl önce yapıldı.,0.688525,0.7,0.935127,0.819648,0.900642,0.762858,0.925107,0.858393,0.950581,0.941731
+olcu08,Ölçü ve oran,Öğrencilerin yarısı geldi.,Öğrencilerin yüzde 50'si geldi.,Öğrencilerin yüzde 15'i geldi.,0.666667,0.678571,0.907815,0.850967,0.857004,0.828058,0.893472,0.85523,0.93826,0.919488
+olcu09,Ölçü ve oran,Tatil bir hafta sürecek.,Tatil 7 gün sürecek.,Tatil 5 gün sürecek.,0.590909,0.590909,0.904938,0.79853,0.815635,0.724059,0.905133,0.900235,0.946478,0.931078
+olcu10,Ölçü ve oran,"Şişede 1,5 litre su var.",Şişede 1500 mililitre su var.,Şişede 150 mililitre su var.,0.716981,0.730769,0.907695,0.917259,0.894526,0.852887,0.91267,0.894834,0.972787,0.979868
+olcu11,Ölçü ve oran,Sınav 90 dakika sürüyor.,Sınav bir buçuk saat sürüyor.,Sınav iki buçuk saat sürüyor.,0.490566,0.490566,0.836131,0.820612,0.751355,0.740295,0.871141,0.873628,0.959471,0.950959
+olcu12,Ölçü ve oran,Satışlar iki katına çıktı.,Satışlar yüzde 100 arttı.,Satışlar yüzde 20 arttı.,0.392157,0.4,0.895529,0.871003,0.748657,0.71958,0.862115,0.838507,0.919078,0.922314
+olcu13,Ölçü ve oran,Kamyon 1 ton kum taşıdı.,Kamyon 1000 kilo kum taşıdı.,Kamyon 100 kilo kum taşıdı.,0.692308,0.705882,0.914843,0.872051,0.862389,0.853098,0.911763,0.891162,0.959991,0.963716
+olcu14,Ölçü ve oran,Bebek bir yaşında.,Bebek 12 aylık.,Bebek 10 aylık.,0.30303,0.30303,0.811041,0.770369,0.693081,0.677228,0.792579,0.76454,0.901648,0.91479
+olcu15,Ölçü ve oran,Toplantı 14.00'te başlıyor.,Toplantı öğleden sonra ikide başlıyor.,Toplantı öğleden sonra dörtte başlıyor.,0.553846,0.575758,0.734099,0.817346,0.660924,0.804922,0.877221,0.920737,0.891677,0.911214
+olcu16,Ölçü ve oran,Kutuda üç düzine kalem var.,Kutuda 36 kalem var.,Kutuda 30 kalem var.,0.680851,0.680851,0.839414,0.817874,0.683434,0.706531,0.749627,0.78272,0.906744,0.921924
+olcu17,Ölçü ve oran,Nüfusun dörtte üçü oy kullandı.,Nüfusun yüzde 75'i oy kullandı.,Nüfusun yüzde 43'ü oy kullandı.,0.612903,0.645161,0.85262,0.894846,0.772581,0.88593,0.871886,0.901499,0.867532,0.942057
+olcu18,Ölçü ve oran,Masanın boyu 2 metre.,Masanın boyu 200 santimetre.,Masanın boyu 20 santimetre.,0.734694,0.75,0.852246,0.808122,0.850934,0.78581,0.919408,0.899514,0.962052,0.967508
+olcu19,Ölçü ve oran,Bilet fiyatı yarıya indi.,Bilet fiyatı yüzde 50 düştü.,Bilet fiyatı yüzde 5 düştü.,0.490566,0.5,0.936118,0.881598,0.844423,0.81713,0.923467,0.898937,0.939396,0.920124
+olcu20,Ölçü ve oran,Savaş on yıl sürdü.,Savaş 120 ay sürdü.,Savaş 100 ay sürdü.,0.578947,0.578947,0.820654,0.838853,0.765279,0.780336,0.826597,0.852459,0.928444,0.931098
+ters01,Ters ilişki,Ahmet Mehmet'in babasıdır.,Mehmet Ahmet'in oğludur.,Ahmet Mehmet'in oğludur.,0.6,0.64,0.905064,0.93083,0.795012,0.836792,0.917735,0.93207,0.942291,0.954091
+ters02,Ters ilişki,Ayşe Fatma'dan daha uzun.,Fatma Ayşe'den daha kısa.,Ayşe Fatma'dan daha kısa.,0.48,0.76,0.792057,0.840398,0.767259,0.794283,0.860033,0.885739,0.898192,0.905749
+ters03,Ters ilişki,Kedi masanın altında.,Masa kedinin üstünde.,Kedi masanın üstünde.,0.285714,0.571429,0.886073,0.891815,0.828922,0.877113,0.877334,0.958419,0.916127,0.934003
+ters04,Ters ilişki,Ali Veli'den önce geldi.,Veli Ali'den sonra geldi.,Ali Veli'den sonra geldi.,0.693878,0.734694,0.815814,0.852288,0.831845,0.849814,0.87637,0.912935,0.965817,0.977103
+ters05,Ters ilişki,Ev okulun solunda.,Okul evin sağında.,Ev okulun sağında.,0.444444,0.722222,0.790409,0.834765,0.91947,0.949518,0.840056,0.852387,0.958251,0.962312
+ters06,Ters ilişki,Deniz evi Can'a sattı.,Can evi Deniz'den aldı.,Deniz evi Can'dan aldı.,0.444444,0.622222,0.811727,0.858751,0.843467,0.893937,0.875382,0.912684,0.895909,0.939921
+ters07,Ters ilişki,Elif Zeynep'in öğretmeni.,Zeynep Elif'in öğrencisi.,Elif Zeynep'in öğrencisi.,0.6,0.76,0.825517,0.849789,0.838585,0.844715,0.855014,0.865563,0.950514,0.962524
+ters08,Ters ilişki,Kitap defterden ağır.,Defter kitaptan hafif.,Kitap defterden hafif.,0.418605,0.697674,0.784149,0.815013,0.82509,0.819143,0.843859,0.84792,0.864608,0.909733
+ters09,Ters ilişki,Ankara İstanbul'dan küçük.,İstanbul Ankara'dan büyük.,Ankara İstanbul'dan büyük.,0.653846,0.807692,0.736813,0.806964,0.847567,0.879021,0.840051,0.874977,0.863106,0.885679
+ters10,Ters ilişki,Mert Selin'e borçlu.,Selin Mert'ten alacaklı.,Mert Selin'den alacaklı.,0.318182,0.454545,0.890627,0.924882,0.882702,0.892121,0.846253,0.890788,0.921993,0.944765
+ters11,Ters ilişki,Cem Ece'nin kiracısı.,Ece Cem'in ev sahibi.,Cem Ece'nin ev sahibi.,0.238095,0.511628,0.894359,0.915123,0.854067,0.873374,0.856954,0.878386,0.931258,0.941728
+ters12,Ters ilişki,Takımımız rakibi yendi.,Rakip takımımıza yenildi.,Takımımız rakibe yenildi.,0.625,0.75,0.852567,0.840105,0.912488,0.913203,0.868925,0.823206,0.919817,0.940174
+cikarim01,Çıkarım,Ali Veli'den uzun. Veli Can'dan uzun.,Ali Can'dan uzun.,Can Ali'den uzun.,0.62963,0.592593,0.819899,0.813557,0.864371,0.834034,0.860946,0.820475,0.921651,0.9213
+cikarim02,Çıkarım,Zehra Elif'ten yaşlı. Elif Nur'dan yaşlı.,Zehra Nur'dan yaşlı.,Nur Zehra'dan yaşlı.,0.622951,0.52459,0.832397,0.812154,0.817039,0.791775,0.85438,0.848718,0.911534,0.917491
+cikarim03,Çıkarım,Tren otobüsten hızlı. Otobüs bisikletten hızlı.,Tren bisikletten hızlı.,Bisiklet trenden hızlı.,0.628571,0.514286,0.867804,0.750328,0.875527,0.640594,0.88492,0.710057,0.94941,0.883695
+cikarim04,Çıkarım,Demir tahtadan ağır. Tahta mantardan ağır.,Demir mantardan ağır.,Mantar demirden ağır.,0.634921,0.47619,0.883921,0.870112,0.859958,0.818975,0.900322,0.865072,0.954915,0.950739
+cikarim05,Çıkarım,Bütün kediler memelidir. Pamuk bir kedidir.,Pamuk bir memelidir.,Pamuk bir memeli değildir.,0.634921,0.521739,0.772124,0.553737,0.672805,0.585104,0.758521,0.727587,0.904176,0.8484
+cikarim06,Çıkarım,Anahtar çantada. Çanta arabada.,Anahtar arabada.,Anahtar evde.,0.638298,0.318182,0.841881,0.664412,0.870652,0.645409,0.941874,0.813039,0.923269,0.854352
+cikarim07,Çıkarım,Toplantı salıdan sonraki gün.,Toplantı çarşamba günü.,Toplantı pazartesi günü.,0.384615,0.415094,0.696792,0.688938,0.756215,0.76005,0.890957,0.884926,0.920896,0.933862
+cikarim08,Çıkarım,Dün cumaydı.,Bugün cumartesi.,Bugün perşembe.,0.357143,0.074074,0.693748,0.567907,0.700977,0.609747,0.814793,0.777471,0.891494,0.874168
+cikarim09,Çıkarım,Evde ya çay ya kahve var. Çay yok.,Evde kahve var.,Evde kahve yok.,0.571429,0.571429,0.698754,0.840149,0.711752,0.78625,0.820406,0.896701,0.908349,0.948102
+cikarim10,Çıkarım,"Depoda 5 kutu vardı, 2 kutu satıldı.",Depoda 3 kutu kaldı.,Depoda 7 kutu kaldı.,0.464286,0.464286,0.614383,0.622197,0.665302,0.679908,0.802079,0.798396,0.882425,0.867181
+cikarim11,Çıkarım,Yağmur yağarsa maç ertelenecek. Yağmur yağdı.,Maç ertelendi.,Maç oynandı.,0.338983,0.175439,0.787371,0.604211,0.755698,0.533117,0.783121,0.657907,0.858014,0.840362
+cikarim12,Çıkarım,Mağaza 9'da açılıyor. Saat şu an 8.,Mağaza şu an kapalı.,Mağaza şu an açık.,0.4,0.490566,0.679122,0.760226,0.529917,0.677118,0.68916,0.782467,0.853373,0.887361
+mantik01,Mantık,Her öğrenci sınavı geçti.,Sınavdan kalan öğrenci yok.,Sınavı geçen öğrenci yok.,0.423077,0.64,0.840846,0.723129,0.721395,0.721542,0.76063,0.684764,0.855709,0.844931
+mantik02,Mantık,Toplantıya kimse gelmedi.,Toplantıya gelen olmadı.,Toplantıya gelmeyen olmadı.,0.489796,0.538462,0.91424,0.795449,0.9234,0.803715,0.948643,0.764631,0.970182,0.961483
+mantik03,Mantık,Bu ilaç zararsız değil.,Bu ilaç zararlı.,Bu ilaç zararsız.,0.615385,0.75,0.899682,0.772586,0.834651,0.866531,0.874015,0.869569,0.904839,0.954133
+mantik04,Mantık,Onu sevmeyen yok.,Onu herkes seviyor.,Onu seven yok.,0.277778,0.774194,0.782449,0.798657,0.872754,0.549594,0.855315,0.577495,0.900238,0.892829
+mantik05,Mantık,En az üç kişi geldi.,Gelenlerin sayısı üçten az değil.,Gelenlerin sayısı üçten çok değil.,0.264151,0.148148,0.781887,0.761809,0.820936,0.770588,0.900523,0.811886,0.866091,0.867956
+mantik06,Mantık,Yalnızca Ayşe geldi.,Ayşe'den başka gelen olmadı.,Ayşe'den başka herkes geldi.,0.208333,0.375,0.867291,0.722967,0.906322,0.861183,0.92903,0.89066,0.939034,0.888473
+mantik07,Mantık,Kapı açık değil.,Kapı kapalı.,Kapı açık.,0.285714,0.615385,0.905052,0.72721,0.877281,0.751254,0.934299,0.892206,0.926632,0.954721
+mantik08,Mantık,Bazı kuşlar uçamaz.,Uçamayan kuşlar vardır.,Uçabilen kuş yoktur.,0.47619,0.205128,0.943725,0.798825,0.888943,0.835919,0.9319,0.845301,0.946664,0.93854
+mantik09,Mantık,Anlaşma imkânsız değil.,Anlaşma mümkün.,Anlaşma mümkün değil.,0.368421,0.590909,0.865605,0.75429,0.879892,0.776661,0.881767,0.785734,0.934007,0.93084
+mantik10,Mantık,Hiçbir soru boş bırakılmadı.,Bütün sorular cevaplandı.,Bütün sorular boş bırakıldı.,0.188679,0.535714,0.792176,0.816639,0.776474,0.769106,0.856229,0.756498,0.907958,0.940131
+mantik11,Mantık,Yağmur yağarsa maç iptal olur.,Maç iptal olmadıysa yağmur yağmamıştır.,Maç iptal olduysa yağmur yağmıştır.,0.637681,0.676923,0.689042,0.73407,0.828092,0.899176,0.803242,0.921321,0.864918,0.914962
+mantik12,Mantık,Bilet almadan giremezsin.,Girmek için bilet alman gerekir.,Girdikten sonra bilet alman gerekir.,0.45614,0.42623,0.902887,0.730298,0.865607,0.850145,0.85681,0.837221,0.903318,0.887333
+mantik13,Mantık,18 yaşından küçükler oy kullanamaz.,Oy kullanan herkes en az 18 yaşındadır.,18 yaşından büyük herkes oy kullanır.,0.513514,0.527778,0.785271,0.687219,0.803445,0.786049,0.829919,0.828645,0.857673,0.864209
+mantik14,Mantık,Çalışmazsan kalırsın.,Geçmek için çalışman gerekir.,Çalışırsan kesin geçersin.,0.28,0.382979,0.729202,0.732664,0.581834,0.68212,0.715512,0.75498,0.879195,0.902925
+mantik15,Mantık,Ancak üye olanlar indirim alır.,Üye olmayanlar indirim alamaz.,Üye olan herkes indirim alır.,0.622951,0.666667,0.716528,0.941445,0.814587,0.879582,0.787202,0.841135,0.890992,0.942024
+mantik16,Mantık,Kar yağmadıkça yol açık kalır.,"Yol, kar yağana kadar açıktır.",Kar yağdıkça yol açık kalır.,0.466667,0.896552,0.851831,0.819777,0.927077,0.942804,0.85293,0.909066,0.914798,0.965377
+mantik17,Mantık,Şifre yanlışsa hesap kilitlenir.,Hesap kilitlenmediyse şifre yanlış değildir.,Hesap kilitlendiyse şifre yanlıştır.,0.684211,0.735294,0.662263,0.837145,0.749844,0.865805,0.823435,0.906905,0.92849,0.963538
+mantik18,Mantık,İzin gelmeden inşaat başlamaz.,İnşaat izin geldikten sonra başlayabilir.,İnşaat izin gelmeden önce başlar.,0.507042,0.730159,0.694049,0.829217,0.781638,0.853706,0.796263,0.881942,0.871032,0.944192

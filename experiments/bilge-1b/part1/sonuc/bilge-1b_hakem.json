@@ -22,7 +22,8 @@
    "sentence-transformers": "5.1.2",
    "numpy": "2.3.4"
   },
-  "batch_size": 8
+  "batch_size": 8,
+  "data_sha256": "6083dbdfa89f39296d1fbad426829a7d82a5a7694a1339112ac637d4b1d88ab4"
  },
  "rol": [
   {

@@ -8,6 +8,7 @@
 import argparse
 import gc
 import json
+import os
 import random
 from pathlib import Path
 
@@ -119,7 +120,7 @@ def main():
         for i in ("tf79", "tf97", "tf100", "tf58", "tf103", "m9", "m39"):
             v = enc.encode([u[i][k] for k in ("anchor", "positive", "negative")], role="sts", batch_size=1, convert_to_tensor=True)
             out[i] = (cosine(v[0], v[1]) - cosine(v[0], v[2])).item()
-        (BURASI / "sonuc" / "bilge-1b_fp32.json").write_text(json.dumps(out, indent=1) + "\n")
+        (BURASI / "sonuc" / "bilge-1b_fp32.json").write_text(json.dumps(dict(kosu=run_record(enc, os.path.relpath(SORU), batch_size=1), marj=out), indent=1) + "\n")
         print(out)
         return
     aile = aileler()
@@ -131,7 +132,7 @@ def main():
         for n, x in enumerate(aile):
             w = v[7 * n:7 * n + 7]
             rol.append(dict(x, skor=dict(zip("ABCDZY", cosine(w[0], w[1:])[0].tolist()))))
-        out = dict(kosu=run_record(enc, batch_size=a.yigin), rol=rol, query=retrieval(enc, a.yigin), analoji=analoji(enc, a.yigin))
+        out = dict(kosu=run_record(enc, os.path.relpath(SORU), batch_size=a.yigin), rol=rol, query=retrieval(enc, a.yigin), analoji=analoji(enc, a.yigin))
         (BURASI / "sonuc" / f"{ad}_hakem.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
         print(ad, "tamam", flush=True)
         del enc, v

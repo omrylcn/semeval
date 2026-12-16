@@ -1,0 +1,41 @@
+id,tur,dogru,hatali,bilge-1b,ytu-cosmos-e5-large,bge-m3,qwen3-emb-0.6b
+t0,türkçe_ses,Enflasyon bu ay beklentilerin üzerinde geldi.,Enfilasyon bu ay beklentilerin üzerinde geldi.,0.780305,0.902783,0.856297,0.942449
+t3,türkçe_karakter,Yatırım fonlarında getiri bu yıl düşük kaldı.,Yatirim fonlarinda getiri bu yil dusuk kaldi.,0.879807,0.851154,0.869027,0.937397
+t4,harf_takası,Bankadan aldığım kredinin ilk ödemesini gelecek ay yapacağım.,Bankadan aldığım kreidnin ilk ödemesini gelecek ay yapacağım.,0.942623,0.977325,0.979835,0.981967
+t5,fazla_harf,Kredi kartı faizi yine arttı mı?,Kredi kartı faiizi yine arttı mı?,0.951465,0.945942,0.952691,0.9876
+t6,harf_takası,Borsa bugün güne yükselişle başladı.,Boras bugün güne yükselişle başladı.,0.816107,0.839984,0.8476,0.950564
+t7,eksik_harf,Ekonomide büyüme üçüncü çeyrekte yavaşladı.,Ekonomide byüme üçüncü çeyrekte yavaşladı.,0.945054,0.927235,0.965729,0.979421
+t8,fazla_harf,Aylık geliriniz kira ödemesini karşılamıyorsa başvurunuz reddedilebilir.,Aylık geliiriniz kira ödemesini karşılamıyorsa başvurunuz reddedilebilir.,0.97374,0.991619,0.992941,0.9932
+t9,türkçe_karakter,Portföyümün yarısını altın oluşturuyor.,Portfoyumun yarisini altin olusturuyor.,0.857456,0.898501,0.853132,0.865992
+t10,türkçe_karakter,"Çocuğumun ateşi üç gündür düşmüyor, ne yapmalıyım?","Cocugumun atesi uc gundur dusmuyor, ne yapmaliyim?",0.671488,0.736288,0.709761,0.859483
+t11,türkçe_karakter,"Kıdem tazminatı hesaplanırken brüt maaş mı esas alınıyor, net mi?","Kidem tazminati hesaplanirken brut maas mi esas aliniyor, net mi?",0.853003,0.852992,0.832133,0.938269
+t12,türkçe_karakter,Göç eden ailelerin çocukları okula uyum sağlamakta zorlanıyor.,Goc eden ailelerin cocuklari okula uyum saglamakta zorlaniyor.,0.90638,0.871382,0.884137,0.968562
+t13,klavye,"Mahkeme, davalının süre aşımı itirazını haklı buldu.","Mahkene, davalının süre aşımı itirazını haklı buldu.",0.949608,0.981872,0.975613,0.984664
+t14,klavye,Tansiyonumu her sabah aynı saatte ölçüyorum ama değerler çok oynuyor.,Tansiyonumu her sabah aynı saattw ölçüyorum ama değerler çok oynuyor.,0.985812,0.996136,0.994267,0.991763
+t15,klavye,Gençlerin sosyal medyada geçirdiği süre pandemiden sonra neredeyse ikiye katlandı.,Gençlerin sosyal medyada geçirdiği süre pandemiden sonra neredeyse ikiye katlanfı.,0.98416,0.986999,0.989327,0.99459
+t16,klavye,"Yarın sabah erkenden yola çıkacağız, eşyaları akşamdan hazırla.","Yarın sabsh erkenden yola çıkacağız, eşyaları akşamdan hazırla.",0.976904,0.944767,0.952495,0.99346
+t17,klavye,Seçmen katılım oranı genç nüfusta daha düşük kaldı.,Seçmen katılım oranı henç nüfusta daha düşük kaldı.,0.907987,0.860166,0.910847,0.973307
+t18,eksik_harf,Taraflar uyuşmazlığı arabuluculuk yoluyla çözmeye karar verdi.,Taraflar uyuşmazlığı arabuluculk yoluyla çözmeye karar verdi.,0.980631,0.965024,0.986102,0.999036
+t19,eksik_harf,Antibiyotiği üç gündür kullanıyorum ve kendimi iyi hissediyorum. Kutuyu bitirmem şart mı?,Antibiyotiği üç gündür kulanıyorum ve kendimi iyi hissediyorum. Kutuyu bitirmem şart mı?,0.994279,0.997565,0.998109,0.999004
+t20,eksik_harf,Nitel araştırmalarda örneklem genellikle küçük tutulur.,Nitel araştırmalarda örneklem genelikle küçük tutulur.,0.966653,0.908457,0.908118,0.999577
+t21,eksik_harf,Bu akşamki konser yağmur nedeniyle ertelendi.,Bu akşamki konser yağmur nedeniyle ertelndi.,0.990416,0.997344,0.998228,0.999141
+t22,fazla_harf,Grip aşısı özellikle yaşlılar ve kronik hastalar için önerilir.,Grip aşısı özelllikle yaşlılar ve kronik hastalar için önerilir.,0.990356,0.998308,0.991942,0.994769
+t23,fazla_harf,Boşanma davası açmak için önce bir avukata danışmak gerekir mi?,Boşanma davası açmak için önce bir avukkata danışmak gerekir mi?,0.942052,0.991102,0.987888,0.998536
+t24,fazla_harf,"Şehir merkezindeki otoparklar hafta sonu ücretsiz olacakmış, duyan var mı?","Şehir merkezindeki otoparklar hafta sonu ücretsizz olacakmış, duyan var mı?",0.996825,0.995098,0.995008,0.952591
+t25,harf_takası,Sosyologlar bu değişimi bireyselleşmenin bir sonucu olarak yorumluyor.,Sosyologlar bu değişimi bireyselleşmenin bir sonucu olraak yorumluyor.,0.971384,0.996776,0.996931,0.998467
+t26,harf_takası,Tansiyonum yükselince acil servise başvurdum.,Tansiyonum yükselince acil servise başvrudum.,0.976554,0.976351,0.980695,0.984684
+t27,harf_takası,Yarın sabah Ankara'da kuvvetli kar yağışı bekleniyor.,Yarın sabah Ankara'da kuvvetli kar yağışı bkeleniyor.,0.988838,0.984356,0.982271,0.99136
+t28,türkçe_ses,Ambulans kazadan on dakika sonra geldi.,Ambulans kazadan on dakka sonra geldi.,0.986332,0.964979,0.977891,0.982021
+t29,harf_takası,Tanık hakkında yanlış beyanda bulunduğu gerekçesiyle suç duyurusu yapıldı.,Tanık hakkında yalnış beyanda bulunduğu gerekçesiyle suç duyurusu yapıldı.,0.977794,0.945684,0.937875,0.98372
+t30,türkçe_ses,Görüşmeye katılan herkes en çok yalnız yaşamaktan yakındı.,Görüşmeye katılan herkez en çok yalnız yaşamaktan yakındı.,0.993433,0.988553,0.973782,0.990017
+t31,türkçe_ses,"Telefonumun şarjı bitti, herhalde akşama kadar ulaşamazsın.","Telefonumun şarzı bitti, herhalde akşama kadar ulaşamazsın.",0.960197,0.913068,0.953835,0.981566
+t32,bitişik_ayrı,Ankete katılanların çoğu da bu görüşü paylaşıyor.,Ankete katılanların çoğuda bu görüşü paylaşıyor.,0.996197,0.994917,0.991879,0.989992
+t33,bitişik_ayrı,Her şey yolunda giderse yarın akşam İzmir'de olacağız.,Herşey yolunda giderse yarın akşam İzmir'de olacağız.,0.997643,0.997745,0.998051,0.99457
+t34,bitişik_ayrı,"Ben de aynı ilacı kullanıyorum, bana da baş ağrısı yaptı.","Bende aynı ilacı kullanıyorum, bana da baş ağrısı yaptı.",0.993815,0.998976,0.996808,0.981849
+t35,bitişik_ayrı,Avukatım dedi ki dava en az iki yıl sürebilir.,Avukatım dediki dava en az iki yıl sürebilir.,0.989018,0.988477,0.991669,0.992002
+t36,bitişik_ayrı,"Faiz kararı bugün açıklanacak mı, yoksa toplantı ertelendi mi?","Faiz kararı bugün açıklanacakmı, yoksa toplantı ertelendi mi?",0.99453,0.999574,0.999562,0.998812
+t37,büyük_küçük,İstanbul'daki metro hattı hafta sonu bakım nedeniyle kapalı olacak.,istanbul'daki metro hattı hafta sonu bakım nedeniyle kapalı olacak.,0.995224,0.9825,0.97524,0.985243
+t38,ı_i,İŞ SÖZLEŞMESİNİN FESHİNDE İHBAR SÜRESİ NASIL HESAPLANIR?,IŞ SÖZLEŞMESININ FESHINDE IHBAR SÜRESI NASIL HESAPLANIR?,0.904742,0.948743,0.929588,0.986561
+t39,ı_i,Kırık kolu alçıya alınan çocuk bugün taburcu oldu.,Kirik kolu alçiya alinan çocuk bugün taburcu oldu.,0.967924,0.929811,0.9213,0.962475
+t40,ı_i,İnsan hakları eğitimi lise müfredatına eklendi.,Insan hakları eğitimi lise müfredatına eklendi.,0.969596,0.991669,0.990587,0.99252
+t41,ı_i,Bu yıl İzmir'deki konut fiyatları hızla yükseldi.,Bu yıl Izmir'deki konut fiyatları hızla yükseldi.,0.963474,0.923339,0.933755,0.979893

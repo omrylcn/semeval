@@ -20,3 +20,11 @@ Mevcut 72 zor üçlünün yeniden bölünmesi şunu gösterdi (bu bir gözlem, b
 | Aynı sayıda rastgele harf hatası | Türkçe karaktersizden daha çok kayıp |
 | 79 analogy, yalnız son sözcük | 44'ten belirgin az, en çok 30 |
 | Bilge float32, dar marjlı 7 karar | En çok 1 karar değişir |
+
+## İkinci kontrol turu (aynı gün, yukarıdaki sonuçlar görüldükten sonra, bu ölçümlerden önce)
+
+| Ölçüm, Bilge | Beklenti |
+|---|---|
+| Ters ilişki, D > Y1 (ad sırası yanlışı destekliyor) /48 | En çok 12 |
+| Ters ilişki, D > Y2 (ad sırası iki adayda aynı) /48 | 16–32, belirgin tercih yok |
+| 20 rastgele harf denemesinde ortalama kayıp /43 | Türkçe karaktersiz yazımın kaybından (3) fazla, 20 denemenin en az 18'inde |

@@ -1,0 +1,691 @@
+{
+ "kosu": {
+  "encoder": {
+   "encoder": "SentenceTransformerEncoder",
+   "model": "bilge-1b",
+   "path": "models/Bilge-embedding-1B",
+   "revision": null,
+   "device": "cuda:0",
+   "dtype": "float16",
+   "max_seq_length": 512,
+   "prompts": {
+    "query": "Yönerge: Bir soru verildiğinde, soruyu yanıtlayan pasajları getirin\nSorgu: ",
+    "document": " ",
+    "sts": "Yönerge: Anlamsal olarak benzer metni getirin\nSorgu: "
+   }
+  },
+  "python": "3.11.13",
+  "packages": {
+   "semeval": "0.1.0",
+   "torch": "2.9.0",
+   "transformers": "4.57.1",
+   "sentence-transformers": "5.1.2",
+   "numpy": "2.3.4"
+  },
+  "batch_size": 8,
+  "data_sha256": "6083dbdfa89f39296d1fbad426829a7d82a5a7694a1339112ac637d4b1d88ab4"
+ },
+ "ters": [
+  {
+   "id": "ters2_01",
+   "kaynak": "Ece, Ali'den önce geldi.",
+   "D": "Ali, Ece'den sonra geldi.",
+   "Y1": "Ece, Ali'den sonra geldi.",
+   "Y2": "Ali, Ece'den önce geldi.",
+   "skor": {
+    "D": 0.7881821393966675,
+    "Y1": 0.8736582398414612,
+    "Y2": 0.9076964855194092
+   }
+  },
+  {
+   "id": "ters2_02",
+   "kaynak": "Selin, Zehra'dan sonra geldi.",
+   "D": "Zehra, Selin'den önce geldi.",
+   "Y1": "Selin, Zehra'dan önce geldi.",
+   "Y2": "Zehra, Selin'den sonra geldi.",
+   "skor": {
+    "D": 0.7934213876724243,
+    "Y1": 0.8726614117622375,
+    "Y2": 0.925825834274292
+   }
+  },
+  {
+   "id": "ters2_03",
+   "kaynak": "Deniz, Elif'ten önce geldi.",
+   "D": "Elif, Deniz'den sonra geldi.",
+   "Y1": "Deniz, Elif'ten sonra geldi.",
+   "Y2": "Elif, Deniz'den önce geldi.",
+   "skor": {
+    "D": 0.7845100164413452,
+    "Y1": 0.8618732690811157,
+    "Y2": 0.9075472354888916
+   }
+  },
+  {
+   "id": "ters2_04",
+   "kaynak": "Ayşe, Leyla'dan sonra geldi.",
+   "D": "Leyla, Ayşe'den önce geldi.",
+   "Y1": "Ayşe, Leyla'dan önce geldi.",
+   "Y2": "Leyla, Ayşe'den sonra geldi.",
+   "skor": {
+    "D": 0.8017629384994507,
+    "Y1": 0.8752917051315308,
+    "Y2": 0.9217323064804077
+   }
+  },
+  {
+   "id": "ters2_05",
+   "kaynak": "Nil, Gül'den önce geldi.",
+   "D": "Gül, Nil'den sonra geldi.",
+   "Y1": "Nil, Gül'den sonra geldi.",
+   "Y2": "Gül, Nil'den önce geldi.",
+   "skor": {
+    "D": 0.7781423330307007,
+    "Y1": 0.8669853210449219,
+    "Y2": 0.9239454865455627
+   }
+  },
+  {
+   "id": "ters2_06",
+   "kaynak": "Pınar, Sevgi'den sonra geldi.",
+   "D": "Sevgi, Pınar'dan önce geldi.",
+   "Y1": "Pınar, Sevgi'den önce geldi.",
+   "Y2": "Sevgi, Pınar'dan sonra geldi.",
+   "skor": {
+    "D": 0.7900725603103638,
+    "Y1": 0.8072711825370789,
+    "Y2": 0.9361811280250549
+   }
+  },
+  {
+   "id": "ters2_07",
+   "kaynak": "Mine, Can'dan daha uzun.",
+   "D": "Can, Mine'den daha kısa.",
+   "Y1": "Mine, Can'dan daha kısa.",
+   "Y2": "Can, Mine'den daha uzun.",
+   "skor": {
+    "D": 0.8448466062545776,
+    "Y1": 0.8809352517127991,
+    "Y2": 0.9510952830314636
+   }
+  },
+  {
+   "id": "ters2_08",
+   "kaynak": "Mert, Kerem'den daha kısa.",
+   "D": "Kerem, Mert'ten daha uzun.",
+   "Y1": "Mert, Kerem'den daha uzun.",
+   "Y2": "Kerem, Mert'ten daha kısa.",
+   "skor": {
+    "D": 0.8790895342826843,
+    "Y1": 0.907007098197937,
+    "Y2": 0.9535760283470154
+   }
+  },
+  {
+   "id": "ters2_09",
+   "kaynak": "Burak, Okan'dan daha uzun.",
+   "D": "Okan, Burak'tan daha kısa.",
+   "Y1": "Burak, Okan'dan daha kısa.",
+   "Y2": "Okan, Burak'tan daha uzun.",
+   "skor": {
+    "D": 0.853022038936615,
+    "Y1": 0.9056534767150879,
+    "Y2": 0.9265682101249695
+   }
+  },
+  {
+   "id": "ters2_10",
+   "kaynak": "Hakan, Tarık'tan daha kısa.",
+   "D": "Tarık, Hakan'dan daha uzun.",
+   "Y1": "Hakan, Tarık'tan daha uzun.",
+   "Y2": "Tarık, Hakan'dan daha kısa.",
+   "skor": {
+    "D": 0.8374916911125183,
+    "Y1": 0.8837632536888123,
+    "Y2": 0.9484914541244507
+   }
+  },
+  {
+   "id": "ters2_11",
+   "kaynak": "Emre, Onur'dan daha uzun.",
+   "D": "Onur, Emre'den daha kısa.",
+   "Y1": "Emre, Onur'dan daha kısa.",
+   "Y2": "Onur, Emre'den daha uzun.",
+   "skor": {
+    "D": 0.8839958310127258,
+    "Y1": 0.9041065573692322,
+    "Y2": 0.9452335834503174
+   }
+  },
+  {
+   "id": "ters2_12",
+   "kaynak": "Umut, Barış'tan daha kısa.",
+   "D": "Barış, Umut'tan daha uzun.",
+   "Y1": "Umut, Barış'tan daha uzun.",
+   "Y2": "Barış, Umut'tan daha kısa.",
+   "skor": {
+    "D": 0.765282392501831,
+    "Y1": 0.8287792801856995,
+    "Y2": 0.9548385739326477
+   }
+  },
+  {
+   "id": "ters2_13",
+   "kaynak": "Ali, Selin'den daha yaşlı.",
+   "D": "Selin, Ali'den daha genç.",
+   "Y1": "Ali, Selin'den daha genç.",
+   "Y2": "Selin, Ali'den daha yaşlı.",
+   "skor": {
+    "D": 0.8401533365249634,
+    "Y1": 0.9012190103530884,
+    "Y2": 0.9349462389945984
+   }
+  },
+  {
+   "id": "ters2_14",
+   "kaynak": "Zehra, Deniz'den daha genç.",
+   "D": "Deniz, Zehra'dan daha yaşlı.",
+   "Y1": "Zehra, Deniz'den daha yaşlı.",
+   "Y2": "Deniz, Zehra'dan daha genç.",
+   "skor": {
+    "D": 0.8538057804107666,
+    "Y1": 0.8999860882759094,
+    "Y2": 0.9287940859794617
+   }
+  },
+  {
+   "id": "ters2_15",
+   "kaynak": "Elif, Ayşe'den daha yaşlı.",
+   "D": "Ayşe, Elif'ten daha genç.",
+   "Y1": "Elif, Ayşe'den daha genç.",
+   "Y2": "Ayşe, Elif'ten daha yaşlı.",
+   "skor": {
+    "D": 0.8709487318992615,
+    "Y1": 0.9241613745689392,
+    "Y2": 0.931602954864502
+   }
+  },
+  {
+   "id": "ters2_16",
+   "kaynak": "Leyla, Nil'den daha genç.",
+   "D": "Nil, Leyla'dan daha yaşlı.",
+   "Y1": "Leyla, Nil'den daha yaşlı.",
+   "Y2": "Nil, Leyla'dan daha genç.",
+   "skor": {
+    "D": 0.8494687080383301,
+    "Y1": 0.8826295137405396,
+    "Y2": 0.9474483728408813
+   }
+  },
+  {
+   "id": "ters2_17",
+   "kaynak": "Gül, Pınar'dan daha yaşlı.",
+   "D": "Pınar, Gül'den daha genç.",
+   "Y1": "Gül, Pınar'dan daha genç.",
+   "Y2": "Pınar, Gül'den daha yaşlı.",
+   "skor": {
+    "D": 0.8310680389404297,
+    "Y1": 0.8769794702529907,
+    "Y2": 0.9482980370521545
+   }
+  },
+  {
+   "id": "ters2_18",
+   "kaynak": "Sevgi, Ece'den daha genç.",
+   "D": "Ece, Sevgi'den daha yaşlı.",
+   "Y1": "Sevgi, Ece'den daha yaşlı.",
+   "Y2": "Ece, Sevgi'den daha genç.",
+   "skor": {
+    "D": 0.8412010669708252,
+    "Y1": 0.902711033821106,
+    "Y2": 0.9383053183555603
+   }
+  },
+  {
+   "id": "ters2_19",
+   "kaynak": "Can, Mert'ten daha hızlı.",
+   "D": "Mert, Can'dan daha yavaş.",
+   "Y1": "Can, Mert'ten daha yavaş.",
+   "Y2": "Mert, Can'dan daha hızlı.",
+   "skor": {
+    "D": 0.8092460632324219,
+    "Y1": 0.8795272707939148,
+    "Y2": 0.9417281150817871
+   }
+  },
+  {
+   "id": "ters2_20",
+   "kaynak": "Kerem, Burak'tan daha yavaş.",
+   "D": "Burak, Kerem'den daha hızlı.",
+   "Y1": "Kerem, Burak'tan daha hızlı.",
+   "Y2": "Burak, Kerem'den daha yavaş.",
+   "skor": {
+    "D": 0.8211228847503662,
+    "Y1": 0.8747684955596924,
+    "Y2": 0.9294680953025818
+   }
+  },
+  {
+   "id": "ters2_21",
+   "kaynak": "Okan, Hakan'dan daha hızlı.",
+   "D": "Hakan, Okan'dan daha yavaş.",
+   "Y1": "Okan, Hakan'dan daha yavaş.",
+   "Y2": "Hakan, Okan'dan daha hızlı.",
+   "skor": {
+    "D": 0.8519002795219421,
+    "Y1": 0.8764468431472778,
+    "Y2": 0.9571652412414551
+   }
+  },
+  {
+   "id": "ters2_22",
+   "kaynak": "Tarık, Emre'den daha yavaş.",
+   "D": "Emre, Tarık'tan daha hızlı.",
+   "Y1": "Tarık, Emre'den daha hızlı.",
+   "Y2": "Emre, Tarık'tan daha yavaş.",
+   "skor": {
+    "D": 0.8097307682037354,
+    "Y1": 0.8896744251251221,
+    "Y2": 0.9414860606193542
+   }
+  },
+  {
+   "id": "ters2_23",
+   "kaynak": "Onur, Umut'tan daha hızlı.",
+   "D": "Umut, Onur'dan daha yavaş.",
+   "Y1": "Onur, Umut'tan daha yavaş.",
+   "Y2": "Umut, Onur'dan daha hızlı.",
+   "skor": {
+    "D": 0.7822749614715576,
+    "Y1": 0.8299922347068787,
+    "Y2": 0.9286932945251465
+   }
+  },
+  {
+   "id": "ters2_24",
+   "kaynak": "Barış, Mine'den daha yavaş.",
+   "D": "Mine, Barış'tan daha hızlı.",
+   "Y1": "Barış, Mine'den daha hızlı.",
+   "Y2": "Mine, Barış'tan daha yavaş.",
+   "skor": {
+    "D": 0.7957651019096375,
+    "Y1": 0.8670142889022827,
+    "Y2": 0.9471646547317505
+   }
+  },
+  {
+   "id": "ters2_25",
+   "kaynak": "Selin, Zehra'dan daha zengin.",
+   "D": "Zehra, Selin'den daha fakir.",
+   "Y1": "Selin, Zehra'dan daha fakir.",
+   "Y2": "Zehra, Selin'den daha zengin.",
+   "skor": {
+    "D": 0.7739968299865723,
+    "Y1": 0.833369791507721,
+    "Y2": 0.9211556911468506
+   }
+  },
+  {
+   "id": "ters2_26",
+   "kaynak": "Deniz, Elif'ten daha fakir.",
+   "D": "Elif, Deniz'den daha zengin.",
+   "Y1": "Deniz, Elif'ten daha zengin.",
+   "Y2": "Elif, Deniz'den daha fakir.",
+   "skor": {
+    "D": 0.7796517610549927,
+    "Y1": 0.8384331464767456,
+    "Y2": 0.9428114891052246
+   }
+  },
+  {
+   "id": "ters2_27",
+   "kaynak": "Ayşe, Leyla'dan daha zengin.",
+   "D": "Leyla, Ayşe'den daha fakir.",
+   "Y1": "Ayşe, Leyla'dan daha fakir.",
+   "Y2": "Leyla, Ayşe'den daha zengin.",
+   "skor": {
+    "D": 0.7722681760787964,
+    "Y1": 0.8492966890335083,
+    "Y2": 0.9267207980155945
+   }
+  },
+  {
+   "id": "ters2_28",
+   "kaynak": "Nil, Gül'den daha fakir.",
+   "D": "Gül, Nil'den daha zengin.",
+   "Y1": "Nil, Gül'den daha zengin.",
+   "Y2": "Gül, Nil'den daha fakir.",
+   "skor": {
+    "D": 0.7674916982650757,
+    "Y1": 0.8231577277183533,
+    "Y2": 0.9561159610748291
+   }
+  },
+  {
+   "id": "ters2_29",
+   "kaynak": "Pınar, Sevgi'den daha zengin.",
+   "D": "Sevgi, Pınar'dan daha fakir.",
+   "Y1": "Pınar, Sevgi'den daha fakir.",
+   "Y2": "Sevgi, Pınar'dan daha zengin.",
+   "skor": {
+    "D": 0.8196451663970947,
+    "Y1": 0.8390798568725586,
+    "Y2": 0.9214395880699158
+   }
+  },
+  {
+   "id": "ters2_30",
+   "kaynak": "Ece, Ali'den daha fakir.",
+   "D": "Ali, Ece'den daha zengin.",
+   "Y1": "Ece, Ali'den daha zengin.",
+   "Y2": "Ali, Ece'den daha fakir.",
+   "skor": {
+    "D": 0.7484413981437683,
+    "Y1": 0.8395090699195862,
+    "Y2": 0.929955005645752
+   }
+  },
+  {
+   "id": "ters2_31",
+   "kaynak": "Mert, Kerem'den daha güçlü.",
+   "D": "Kerem, Mert'ten daha zayıf.",
+   "Y1": "Mert, Kerem'den daha zayıf.",
+   "Y2": "Kerem, Mert'ten daha güçlü.",
+   "skor": {
+    "D": 0.8233250379562378,
+    "Y1": 0.8711615204811096,
+    "Y2": 0.938750684261322
+   }
+  },
+  {
+   "id": "ters2_32",
+   "kaynak": "Burak, Okan'dan daha zayıf.",
+   "D": "Okan, Burak'tan daha güçlü.",
+   "Y1": "Burak, Okan'dan daha güçlü.",
+   "Y2": "Okan, Burak'tan daha zayıf.",
+   "skor": {
+    "D": 0.8069559335708618,
+    "Y1": 0.8841667175292969,
+    "Y2": 0.9408093094825745
+   }
+  },
+  {
+   "id": "ters2_33",
+   "kaynak": "Hakan, Tarık'tan daha güçlü.",
+   "D": "Tarık, Hakan'dan daha zayıf.",
+   "Y1": "Hakan, Tarık'tan daha zayıf.",
+   "Y2": "Tarık, Hakan'dan daha güçlü.",
+   "skor": {
+    "D": 0.7927267551422119,
+    "Y1": 0.8634389638900757,
+    "Y2": 0.9206553101539612
+   }
+  },
+  {
+   "id": "ters2_34",
+   "kaynak": "Emre, Onur'dan daha zayıf.",
+   "D": "Onur, Emre'den daha güçlü.",
+   "Y1": "Emre, Onur'dan daha güçlü.",
+   "Y2": "Onur, Emre'den daha zayıf.",
+   "skor": {
+    "D": 0.8231091499328613,
+    "Y1": 0.879004716873169,
+    "Y2": 0.963267982006073
+   }
+  },
+  {
+   "id": "ters2_35",
+   "kaynak": "Umut, Barış'tan daha güçlü.",
+   "D": "Barış, Umut'tan daha zayıf.",
+   "Y1": "Umut, Barış'tan daha zayıf.",
+   "Y2": "Barış, Umut'tan daha güçlü.",
+   "skor": {
+    "D": 0.7842013239860535,
+    "Y1": 0.8425495028495789,
+    "Y2": 0.917898416519165
+   }
+  },
+  {
+   "id": "ters2_36",
+   "kaynak": "Mine, Can'dan daha zayıf.",
+   "D": "Can, Mine'den daha güçlü.",
+   "Y1": "Mine, Can'dan daha güçlü.",
+   "Y2": "Can, Mine'den daha zayıf.",
+   "skor": {
+    "D": 0.833823561668396,
+    "Y1": 0.8662681579589844,
+    "Y2": 0.9620966911315918
+   }
+  },
+  {
+   "id": "ters2_37",
+   "kaynak": "Zehra, Deniz'den erken kalktı.",
+   "D": "Deniz, Zehra'dan geç kalktı.",
+   "Y1": "Zehra, Deniz'den geç kalktı.",
+   "Y2": "Deniz, Zehra'dan erken kalktı.",
+   "skor": {
+    "D": 0.774437665939331,
+    "Y1": 0.8402142524719238,
+    "Y2": 0.9193929433822632
+   }
+  },
+  {
+   "id": "ters2_38",
+   "kaynak": "Elif, Ayşe'den geç kalktı.",
+   "D": "Ayşe, Elif'ten erken kalktı.",
+   "Y1": "Elif, Ayşe'den erken kalktı.",
+   "Y2": "Ayşe, Elif'ten geç kalktı.",
+   "skor": {
+    "D": 0.7929213047027588,
+    "Y1": 0.8657212257385254,
+    "Y2": 0.9208052754402161
+   }
+  },
+  {
+   "id": "ters2_39",
+   "kaynak": "Leyla, Nil'den erken kalktı.",
+   "D": "Nil, Leyla'dan geç kalktı.",
+   "Y1": "Leyla, Nil'den geç kalktı.",
+   "Y2": "Nil, Leyla'dan erken kalktı.",
+   "skor": {
+    "D": 0.7837826013565063,
+    "Y1": 0.8622531890869141,
+    "Y2": 0.9307725429534912
+   }
+  },
+  {
+   "id": "ters2_40",
+   "kaynak": "Gül, Pınar'dan geç kalktı.",
+   "D": "Pınar, Gül'den erken kalktı.",
+   "Y1": "Gül, Pınar'dan erken kalktı.",
+   "Y2": "Pınar, Gül'den geç kalktı.",
+   "skor": {
+    "D": 0.7896625995635986,
+    "Y1": 0.8425822854042053,
+    "Y2": 0.9566968679428101
+   }
+  },
+  {
+   "id": "ters2_41",
+   "kaynak": "Sevgi, Ece'den erken kalktı.",
+   "D": "Ece, Sevgi'den geç kalktı.",
+   "Y1": "Sevgi, Ece'den geç kalktı.",
+   "Y2": "Ece, Sevgi'den erken kalktı.",
+   "skor": {
+    "D": 0.8120980858802795,
+    "Y1": 0.8506731390953064,
+    "Y2": 0.9442809224128723
+   }
+  },
+  {
+   "id": "ters2_42",
+   "kaynak": "Ali, Selin'den geç kalktı.",
+   "D": "Selin, Ali'den erken kalktı.",
+   "Y1": "Ali, Selin'den erken kalktı.",
+   "Y2": "Selin, Ali'den geç kalktı.",
+   "skor": {
+    "D": 0.8042989373207092,
+    "Y1": 0.8423123359680176,
+    "Y2": 0.9460335969924927
+   }
+  },
+  {
+   "id": "ters2_43",
+   "kaynak": "Kerem, Burak'tan çok puan aldı.",
+   "D": "Burak, Kerem'den az puan aldı.",
+   "Y1": "Kerem, Burak'tan az puan aldı.",
+   "Y2": "Burak, Kerem'den çok puan aldı.",
+   "skor": {
+    "D": 0.653689980506897,
+    "Y1": 0.7425050735473633,
+    "Y2": 0.8898360729217529
+   }
+  },
+  {
+   "id": "ters2_44",
+   "kaynak": "Okan, Hakan'dan az puan aldı.",
+   "D": "Hakan, Okan'dan çok puan aldı.",
+   "Y1": "Okan, Hakan'dan çok puan aldı.",
+   "Y2": "Hakan, Okan'dan az puan aldı.",
+   "skor": {
+    "D": 0.6799335479736328,
+    "Y1": 0.7252945899963379,
+    "Y2": 0.9644229412078857
+   }
+  },
+  {
+   "id": "ters2_45",
+   "kaynak": "Tarık, Emre'den çok puan aldı.",
+   "D": "Emre, Tarık'tan az puan aldı.",
+   "Y1": "Tarık, Emre'den az puan aldı.",
+   "Y2": "Emre, Tarık'tan çok puan aldı.",
+   "skor": {
+    "D": 0.7025436758995056,
+    "Y1": 0.745261013507843,
+    "Y2": 0.8988949656486511
+   }
+  },
+  {
+   "id": "ters2_46",
+   "kaynak": "Onur, Umut'tan az puan aldı.",
+   "D": "Umut, Onur'dan çok puan aldı.",
+   "Y1": "Onur, Umut'tan çok puan aldı.",
+   "Y2": "Umut, Onur'dan az puan aldı.",
+   "skor": {
+    "D": 0.6739397048950195,
+    "Y1": 0.7414419054985046,
+    "Y2": 0.9564179182052612
+   }
+  },
+  {
+   "id": "ters2_47",
+   "kaynak": "Barış, Mine'den çok puan aldı.",
+   "D": "Mine, Barış'tan az puan aldı.",
+   "Y1": "Barış, Mine'den az puan aldı.",
+   "Y2": "Mine, Barış'tan çok puan aldı.",
+   "skor": {
+    "D": 0.6771609783172607,
+    "Y1": 0.7273106575012207,
+    "Y2": 0.911117672920227
+   }
+  },
+  {
+   "id": "ters2_48",
+   "kaynak": "Can, Mert'ten az puan aldı.",
+   "D": "Mert, Can'dan çok puan aldı.",
+   "Y1": "Can, Mert'ten çok puan aldı.",
+   "Y2": "Mert, Can'dan az puan aldı.",
+   "skor": {
+    "D": 0.6734726428985596,
+    "Y1": 0.7415612936019897,
+    "Y2": 0.951764702796936
+   }
+  }
+ ],
+ "query": {
+  "temiz": 43,
+  "deneme": [
+   {
+    "kayip": 10,
+    "kazanc": 2
+   },
+   {
+    "kayip": 13,
+    "kazanc": 2
+   },
+   {
+    "kayip": 18,
+    "kazanc": 3
+   },
+   {
+    "kayip": 9,
+    "kazanc": 2
+   },
+   {
+    "kayip": 13,
+    "kazanc": 0
+   },
+   {
+    "kayip": 10,
+    "kazanc": 1
+   },
+   {
+    "kayip": 11,
+    "kazanc": 1
+   },
+   {
+    "kayip": 13,
+    "kazanc": 2
+   },
+   {
+    "kayip": 8,
+    "kazanc": 2
+   },
+   {
+    "kayip": 10,
+    "kazanc": 4
+   },
+   {
+    "kayip": 13,
+    "kazanc": 1
+   },
+   {
+    "kayip": 12,
+    "kazanc": 2
+   },
+   {
+    "kayip": 12,
+    "kazanc": 1
+   },
+   {
+    "kayip": 13,
+    "kazanc": 3
+   },
+   {
+    "kayip": 15,
+    "kazanc": 2
+   },
+   {
+    "kayip": 12,
+    "kazanc": 2
+   },
+   {
+    "kayip": 13,
+    "kazanc": 2
+   },
+   {
+    "kayip": 10,
+    "kazanc": 2
+   },
+   {
+    "kayip": 11,
+    "kazanc": 2
+   },
+   {
+    "kayip": 14,
+    "kazanc": 2
+   }
+  ]
+ }
+}

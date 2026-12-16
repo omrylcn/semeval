@@ -1,7 +1,8 @@
 """TR-EmbedEval v4.1 kayıtlarından bölümdeki bütün sayılar. Model çalıştırmaz, arşivlenmiş puanları okur."""
 import json
+import re
 from collections import Counter
-from math import comb, log2
+from math import comb, log, log2
 from pathlib import Path
 
 BOLUM = Path(__file__).resolve().parents[1]
@@ -27,6 +28,31 @@ def _ndcg(m, q):
 
 
 ndcg = {m: sum(_ndcg(m, q) for q in rel) / len(rel) for m in MS}
+
+assert all(abs(_ndcg(m, q) - P[0][m][q]["ndcg@10"]) < 1e-9 for m in MS for q in rel)
+
+
+
+def bm25(k1=1.5, b=0.75):
+    """Klasik arama: Türkçe küçük harf, noktalama yok, köke inilmiyor. Ortalama nDCG@10."""
+    def tok(t):
+        return re.findall(r"\w+", t.replace("İ", "i").replace("I", "ı").lower())
+    D = {c: tok(t) for c, t in IR["corpus"].items()}
+    ort = sum(map(len, D.values())) / len(D)
+    df = Counter(w for t in D.values() for w in set(t))
+    out = []
+    for q, t in IR["queries"].items():
+        p = {}
+        for c, d in D.items():
+            tf = Counter(d)
+            p[c] = sum(log(1 + (len(D) - df[w] + 0.5) / (df[w] + 0.5)) * tf[w] * (k1 + 1) / (tf[w] + k1 * (1 - b + b * len(d) / ort)) for w in tok(t) if w in tf)
+        g = [rel[q].get(c, 0) for c in sorted(p, key=lambda c: -p[c])[:10]]
+        ideal = sorted(rel[q].values(), reverse=True)[:10]
+        out.append(sum(x / log2(i + 2) for i, x in enumerate(g)) / sum(x / log2(i + 2) for i, x in enumerate(ideal)))
+    return sum(out) / len(out)
+
+
+assert round(bm25(), 3) == 0.525
 
 # Triplet
 uclu = {t["id"]: t for t in TR["triplets"]}
@@ -145,7 +171,7 @@ def ornek_adaylari():
 
 # Hakem incelemesinden sonra eklenen kontroller (hakem_deneyleri.py)
 HAK = {m: json.loads((BOLUM / f"sonuc/{m}_hakem.json").read_text()) for m in MS}
-FP32 = json.loads((BOLUM / "sonuc/bilge-1b_fp32.json").read_text())
+FP32 = json.loads((BOLUM / "sonuc/bilge-1b_fp32.json").read_text())["marj"]
 etiket = Counter(tuple(sorted(v.values(), reverse=True)) for v in rel.values())
 
 
@@ -203,3 +229,18 @@ assert [yalniz(m) for m in MS] == [20, 9, 7, 5]
 assert [k for k, v in HOLM.items() if v < 0.05] == [(4, MS[3]), (0, MS[3]), (1, MS[3]), (4, MS[2])]
 assert all(v < 0 for k, v in FP32.items() if k not in ("tf58", "tf103")) and FP32["tf58"] > 0 and FP32["tf103"] > 0
 assert etiket[(2,)] == 39 and sum(etiket.values()) == 48
+
+HAK2 = {m: json.loads((BOLUM / f"sonuc/{m}_hakem2.json").read_text()) for m in MS}
+
+
+def ters2(m, x, y):
+    return sum(a["skor"][x] > a["skor"][y] for a in HAK2[m]["ters"])
+
+
+RAST = {m: [x["kayip"] for x in HAK2[m]["query"]["deneme"]] for m in MS}
+assert (ters2(B, "D", "Y1"), ters2(B, "D", "Y2")) == (0, 0) and all(ters2(m, "D", "Y2") == 0 for m in MS)
+assert (sum(RAST[B]) / 20, min(RAST[B]), max(RAST[B])) == (12, 8, 18) and all(x > query_kayip(B, "karaktersiz")[0] for x in RAST[B])
+
+_dogru_yakin = [a for a in HAK[B]["rol"] if harf(a["kaynak"], a["B"]) > harf(a["kaynak"], a["C"])]
+assert (len(_dogru_yakin), sum(a["skor"]["B"] > a["skor"]["C"] for a in _dogru_yakin)) == (47, 13)
+assert sum(R[B][i] == 1 and x["yalniz"] == 1 for i, x in HAK[B]["analoji"].items()) == 18

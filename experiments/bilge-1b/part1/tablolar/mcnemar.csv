@@ -1,0 +1,16 @@
+gorev,rakip,yalniz_bilge,yalniz_rakip,p,holm_p
+retrieval,ytu-cosmos-e5-large,8,3,0.226562,1
+retrieval,bge-m3,6,1,0.125,1
+retrieval,qwen3-emb-0.6b,17,2,0.000729,0.010201
+triplet,ytu-cosmos-e5-large,7,4,0.548828,1
+triplet,bge-m3,8,3,0.226562,1
+triplet,qwen3-emb-0.6b,16,2,0.001312,0.017059
+morfoloji,ytu-cosmos-e5-large,1,3,0.625,1
+morfoloji,bge-m3,0,3,0.25,1
+morfoloji,qwen3-emb-0.6b,4,3,1,1
+karsitlik,ytu-cosmos-e5-large,1,0,1,1
+karsitlik,bge-m3,2,0,0.5,1
+karsitlik,qwen3-emb-0.6b,7,0,0.015625,0.171875
+analogy,ytu-cosmos-e5-large,20,10,0.098737,0.987371
+analogy,bge-m3,27,8,0.001878,0.022539
+analogy,qwen3-emb-0.6b,32,3,0.0,6e-06

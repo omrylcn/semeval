@@ -80,6 +80,20 @@ def iliskiler(s):
     return out
 
 
+def disarida(s, ad):
+    """Her çift sırayla çıkarılınca ilişki vektörünün net kazancı: (en az, en çok)."""
+    sozluk = sorted({w for c in EK["iliski"].values() for x in c for w in x})
+    c = EK["iliski"][ad]
+    net = np.zeros((12, 12))
+    for i, (a, b) in enumerate(c):
+        for j, (x, y) in enumerate(c):
+            if i != j:
+                aday = [w for w in sozluk if w not in (a, b, x)]
+                net[i, j] = int(s.sirala(s.v[b] - s.v[a] + s.v[x], aday)[0] == y) - int(s.sirala(s.v[x], aday)[0] == y)
+    kalan = [net.sum() - net[k].sum() - net[:, k].sum() for k in range(12)]
+    return int(min(kalan)), int(max(kalan))
+
+
 def matematik(s):
     sonuc = [str(n) for n in range(1, 21)]
     top = []
@@ -103,7 +117,7 @@ def matematik(s):
         cikar_yer=float(np.mean([s(f"{a} - {b}", f"{b} - {a}") for a, b in ciftler])),
         topla_komsu=float(np.mean([s(f"{a} + {b}", f"{a} + {b % 9 + 1}") for a, b in ciftler])),
         ayni_toplam=float(np.mean([s(f"{a} + {b}", f"{c} + {a + b - c}") for a, b in ciftler for c in range(1, 10) if c not in (a, b) and 1 <= a + b - c <= 9 and a + b - c != c])),
-        baska_toplam=float(np.mean([s(f"{a} + {b}", f"{c} + {d}") for a, b in ciftler for c in range(1, 10) for d in range(1, 10) if not {a, b} & {c, d} and c + d != a + b])),
+        baska_toplam=float(np.mean([s(f"{a} + {b}", f"{c} + {d}") for a, b in ciftler for c in range(1, 10) for d in range(1, 10) if c != d and not {a, b} & {c, d} and c + d != a + b])),
         rakamdan_yazi=sum(r2y), yazidan_rakam=sum(x == r for x, r in zip(y2r, rakam)),
         yazi_yanlis=[(y, x) for y, x, r in zip(yazi, y2r, rakam) if x != r],
         buyukluk={k: spearman(v, yakin) for k, v in ben.items()},

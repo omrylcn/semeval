@@ -2,7 +2,7 @@
 
 Makalenin birinci bölümünün verisi, kodu ve sonuçları. Amaç modelleri sıralamak değil, bir embedding modelinin Türkçede nasıl davrandığını görmek.
 
-Raporun PDF'i, son kontroller bitince bu klasöre eklenecek.
+**Rapor:** [Bilge-V1-Bolum-1.pdf](Bilge-V1-Bolum-1.pdf) (sürüm 5, 36 sayfa) · [Hakem raporuna yanıt](HAKEM_YANIT.md)
 
 ## Hızlı başlangıç
 
@@ -22,6 +22,9 @@ Notebook'un ilk bölümü **kayıtlı puanlarla** çalışır: model indirmez, e
 python experiments/bilge-1b/part1/calistir.py --model bge-m3             # tek model
 python experiments/bilge-1b/part1/calistir.py                            # dört model
 python experiments/bilge-1b/part1/calistir.py --cihaz cpu --yigin 4      # ekran kartı yoksa
+python experiments/bilge-1b/part1/hakem_deneyleri.py
+python experiments/bilge-1b/part1/hakem_deneyleri.py --fp32 --cihaz cpu
+python experiments/bilge-1b/part1/hakem_deneyleri2.py
 ```
 
 Her model 1,2–2,5 GB iner. En büyüğü Bilge, yaklaşık 3 GB ekran kartı belleği kullanıyor. Her koşu modelin sürümünü, yönergesini, sayı hassasiyetini, paket sürümlerini ve veri dosyasının özetini de kaydeder. Bilge'nin kendi model kodunu çalıştırması gerekir (`trust_remote_code`).
@@ -44,7 +47,9 @@ Sorular bu çalışma için yazıldı; finans bültenlerindeki şirket ve rakaml
 | `calistir.py` | Modelleri çalıştırır, `sonuc/` klasörüne yazar |
 | `analiz_ek.py` | İlişki, deyim, mantık ve sayı sonuçları |
 | `rapor/veri.py` | Bölümdeki ana sayılar |
-| `hakem_deneyleri.py` | Hakem incelemesinden sonra eklenen deneyler: rol × ad sırası, bozuk yazılmış query, analogy kontrolü |
+| `rapor/build.py` | Raporu HTML ve PDF olarak üretir. Google Chrome gerekir |
+| `hakem_deneyleri.py`, `hakem_deneyleri2.py` | Hakem incelemesinden sonra eklenen deneyler: rol × ad sırası, ters ilişki, bozuk yazılmış query, analogy kontrolü |
+| `tablolar.py`, `tablolar/` | Bütün kararların madde madde CSV dökümü |
 | `veri_yaz.py` | 4. görev eklerinin kaynağı |
 | `BEKLENTI.md`, `BEKLENTI_HAKEM.md`, `kilit.sha256` | Ölçümden önce yazılan beklentiler ve dosya özetleri |
 
@@ -67,7 +72,7 @@ Sorular bu çalışma için yazıldı; finans bültenlerindeki şirket ve rakaml
 
 ## Tekrarlanabilirlik
 
-Ana dört görev 12 ve 17 Aralık 2026'da iki kez çalıştırıldı. Dört modelde de hiçbir karar ve hiçbir sıra değişmedi. Farklı ekran kartı veya paket sürümünde puanların son basamakları oynayabilir.
+Ana dört görev 12 ve 17 Aralık 2026'da çalıştırıldı. Dört modelde de hiçbir karar ve hiçbir sıra değişmedi. Farklı ekran kartı veya paket sürümünde puanların son basamakları oynayabilir.
 
 ## Lisans
 

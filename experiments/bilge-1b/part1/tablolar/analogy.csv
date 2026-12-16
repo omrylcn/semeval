@@ -1,0 +1,80 @@
+id,tur,a,b,c,beklenen,bilge-1b_sira,bilge-1b_ilk,bilge-1b_yalniz_son_sozcuk_sira,ytu-cosmos-e5-large_sira,ytu-cosmos-e5-large_ilk,ytu-cosmos-e5-large_yalniz_son_sozcuk_sira,bge-m3_sira,bge-m3_ilk,bge-m3_yalniz_son_sozcuk_sira,qwen3-emb-0.6b_sira,qwen3-emb-0.6b_ilk,qwen3-emb-0.6b_yalniz_son_sozcuk_sira
+a0,cinsiyet,baba,erkek,kadın,anne,1,anne,3,1,anne,2,1,anne,3,13,buzağı,25
+a1,cinsiyet,oğul,erkek,kadın,kız,2,anne,1,1,kız,1,1,kız,1,3,okulu,1
+a2,coğrafya,Ankara,Türkiye,Almanya,Berlin,5,Alman,8,1,Berlin,6,4,Alman,2,110,Almancadan,78
+a3,coğrafya,Paris,Fransa,Birleşik Krallık,Londra,1,Londra,1,1,Londra,2,1,Londra,1,205,Berlin,340
+a4,coğrafya,Tokyo,Japonya,Çin,Pekin,1,Pekin,1,1,Pekin,3,1,Pekin,1,80,TCMB,227
+a5,sıfat_karşıtlığı,büyük,küçük,az,çok,1,çok,10,4,arz,96,40,ABD,63,63,uzun,138
+a6,sıfat_karşıtlığı,sıcak,soğuk,yavaş,hızlı,5,ılık,42,1,hızlı,1,1,hızlı,1,1,hızlı,9
+a7,hayvan,köpek,enik,kuzu,koyun,1,koyun,1,1,koyun,1,9,tuzlu,43,18,keçi,64
+a8,hayvan,sığır,buzağı,tay,at,1,at,6,48,koyun,22,102,ılık,148,36,Tayland,16
+a9,sıfat_karşıtlığı,yeni,eski,bayat,taze,1,taze,28,128,baht,56,162,baht,104,245,koyun,190
+a10,para_ülke,ABD doları,ABD,İtalya,avro,2,peso,74,278,Türk lirası,130,340,Türk lirası,308,295,İspanya,143
+a11,para_ülke,real,Brezilya,Japonya,yen,2,Japonca,2,2,Japonca,17,2,Japonca,24,4,Japonca,2
+a12,para_ülke,sterlin,Birleşik Krallık,İsviçre,frank,21,ruble,26,66,serin,229,158,serin,275,90,serin,182
+a13,para_ülke,Türk lirası,Türkiye,Rusya,ruble,1,ruble,2,1,ruble,19,2,Moskova,19,1,ruble,2
+a14,borsa_ülke,AEX,Hollanda,Almanya,DAX,5,Alman,10,1,DAX,53,1,DAX,21,43,Azerbaycan,366
+a15,borsa_ülke,Nikkei 225,Japonya,Birleşik Krallık,FTSE 100,3,sterlin,131,1,FTSE 100,36,1,FTSE 100,3,189,kral,284
+a16,zıtlık,düşüş,yükseliş,kazanç,kayıp,7,düşer,149,11,düştü,47,2,düştü,22,126,düşmüş,24
+a17,karşılıklı_roller,satıcı,alıcı,borçlu,alacaklı,1,alacaklı,1,1,alacaklı,1,1,alacaklı,1,252,kredi,11
+a18,zıtlık,deflasyon,enflasyon,büyüme,daralma,1,daralma,46,36,düşüş,108,208,yükseliş,316,84,iyileş,110
+a20,coğrafya,Roma,İtalya,İspanya,Madrid,2,İspanyolca,2,1,Madrid,2,1,Madrid,1,7,İspanyolca,3
+a21,coğrafya,Moskova,Rusya,Yunanistan,Atina,1,Atina,1,1,Atina,10,1,Atina,3,78,Ankara,65
+a22,cinsiyet,kral,erkek,kadın,kraliçe,1,kraliçe,2,1,kraliçe,5,1,kraliçe,7,1,kraliçe,96
+a23,cinsiyet,ağabey,erkek,kadın,abla,1,abla,6,4,baba,170,17,anne,275,2,buzağı,163
+a24,hayvan,eşek,sıpa,oğlak,keçi,1,keçi,1,9,oğul,74,69,kulak,178,15,oğul,81
+a25,hayvan_barınak,ahır,at,tavuk,kümes,1,kümes,1,29,sığır,114,191,tahvil,251,293,tahvile,237
+a26,meslek_işyeri,hastane,doktor,öğretmen,okul,3,okulda,3,1,okul,6,3,işçi,2,3,okulun,2
+a27,meslek_işyeri,mahkeme,hâkim,imam,cami,1,cami,1,1,cami,2,36,hastane,8,198,işi,19
+a28,meslek_alet,terzi,dikiş makinesi,stetoskop,doktor,4,kulak,4,19,tuz,39,15,hastane,4,202,sterlin,176
+a29,meslek_araç,pilot,uçak,gemi,kaptan,1,kaptan,1,2,cami,62,25,git,80,29,gider,73
+a30,üye_topluluk,ordu,asker,koyun,sürü,2,kuzu,3,5,sığır,5,26,okut,15,247,yeni,288
+a31,ülke_dil,Fransızca,Fransa,Rusya,Rusça,1,Rusça,1,1,Rusça,1,3,Moskova,28,1,Rusça,1
+a32,ülke_dil,Japonca,Japonya,İspanya,İspanyolca,1,İspanyolca,1,1,İspanyolca,1,1,İspanyolca,6,1,İspanyolca,1
+a33,sıfat_karşıtlığı,uzun,kısa,ince,kalın,2,yavaş,62,2,büyük,12,59,iyice,141,37,enik,221
+a34,derece,serin,soğuk,ılık,sıcak,1,sıcak,1,50,tahvilin,1,41,iyiler,2,376,ince,224
+a35,organ_işlev,göz,görme,işitme,kulak,1,kulak,1,92,kulaklık,183,105,kulaklık,143,12,gözle,138
+a36,morfoloji_geçmiş_zaman,gitti,git,gel,geldi,1,geldi,11,7,gitmiş,34,4,gitmedi,4,40,gelmiş,44
+a37,morfoloji_olumsuzluk,gelmedi,geldi,gitti,gitmedi,1,gitmedi,5,1,gitmedi,6,1,gitmedi,4,3,gel,38
+a38,morfoloji_gelecek_zaman,okuyacak,oku,koş,koşacak,1,koşacak,6,1,koşacak,4,1,koşacak,5,2,koşmak,5
+a39,morfoloji_şimdiki_zaman,geliyor,gel,bak,bakıyor,1,bakıyor,3,17,gelmiş,111,13,bakacak,34,5,bakar,6
+a40,morfoloji_çoğul,kitaplar,kitap,ev,evler,1,evler,7,4,evi,5,2,evin,4,1,evler,3
+a41,morfoloji_iyelik,kitabım,kitap,araba,arabam,1,arabam,6,1,arabam,3,1,arabam,2,2,araban,3
+a42,morfoloji_yönelme_hali,eve,ev,okul,okula,1,okula,4,1,okula,1,4,okullar,4,7,okulum,7
+a43,morfoloji_ettirgen,okut,oku,bekle,beklet,1,beklet,1,7,bekler,7,4,bekledi,7,5,bekleme,4
+a44,morfoloji_lik_nesne,kulaklık,kulak,göz,gözlük,5,gözlü,11,3,gözler,6,2,gözler,6,5,gözler,5
+a45,morfoloji_lik_soyut,güzellik,güzel,iyi,iyilik,3,iyisi,5,3,iyisi,5,8,iyiye,9,1,iyilik,2
+a46,morfoloji_ci,sütçü,süt,balık,balıkçı,3,balıklı,6,1,balıkçı,5,1,balıkçı,3,1,balıkçı,1
+a47,morfoloji_li,tuzlu,tuz,şeker,şekerli,1,şekerli,4,1,şekerli,6,3,şekeri,4,1,şekerli,1
+a48,morfoloji_siz,evsiz,ev,iş,işsiz,1,işsiz,18,1,işsiz,6,1,işsiz,6,1,işsiz,9
+a49,morfoloji_ce,Türkçe,Türk,Alman,Almanca,1,Almanca,4,1,Almanca,3,7,Almanlar,7,5,Almanlar,6
+a50,para_ülke,koruna,Çekya,Çin,yuan,2,oğlak,2,1,yuan,28,1,yuan,8,2,Güney Kore,5
+a51,para_ülke,zloti,Polonya,Hindistan,rupi,12,altın,22,9,forint,45,5,forint,30,94,işi,62
+a52,para_ülke,forint,Macaristan,Suudi Arabistan,riyal,3,sterlin,1,1,riyal,35,59,Birleşik Krallık,86,36,arabada,150
+a53,para_ülke,lari,Gürcistan,Azerbaycan,manat,101,riyal,43,168,koşar,117,45,az,94,246,arz,337
+a54,para_ülke,rand,Güney Afrika,Güney Kore,won,5,riyal,4,6,git,138,12,manat,105,28,koruna,28
+a55,para_ülke,baht,Tayland,Meksika,peso,1,peso,3,4,bayat,61,3,Brezilya,22,44,bakar,336
+a56,borsa_ülke,BEL 20,Belçika,Fransa,CAC 40,53,Fransızca,274,4,ISEQ 20,51,4,ISEQ 20,10,349,Fransızca,345
+a57,borsa_ülke,ISEQ 20,İrlanda,Japonya,Nikkei 225,5,Japonca,14,2,Japonca,28,6,Japonca,36,2,Japonca,14
+a58,borsa_ülke,IBEX 35,İspanya,Türkiye,BIST 100,7,Türk,142,12,Nikkei 225,369,2,CAC 40,69,16,Türk,249
+a59,merkez_bankası,TCMB,Türkiye,ABD,Fed,2,ABD doları,6,6,BDDK,14,5,ECB,1,76,abla,55
+a60,merkez_bankası,Fed,ABD doları,avro,ECB,1,ECB,1,17,ev,51,193,ev,258,342,evi,335
+a61,merkez_bankası,BOJ,yen,Türk lirası,TCMB,1,TCMB,4,1,TCMB,15,57,ABD doları,84,108,Türk,225
+a62,düzenleyici_kurum,SEC,ABD,Türkiye,SPK,2,TCMB,134,4,Yunanistan,254,198,Türkçe,374,40,Türk,269
+a63,düzenleyici_kurum,SPK,sermaye piyasası,bankacılık,BDDK,3,banka,3,3,banka,7,13,banka,260,12,bankacı,147
+a64,para_alt_birim,kuruş,Türk lirası,ABD doları,sent,2,ABD,55,123,koruna,212,50,ABD,115,271,ABD,312
+a65,emtia_birim,ons,altın,petrol,varil,1,varil,1,148,okut,47,257,okuma,261,92,won,94
+a66,getiri,kupon ödemesi,tahvil,hisse,temettü,10,hisseler,44,274,kazanç,247,257,iyisi,126,119,kredi,19
+a67,bedel,prim,sigorta,kredi,faiz,1,faiz,4,2,faizi,4,7,cami,63,34,cami,11
+a68,piyasa_yönü,boğa,yükseliş,düşüş,ayı,19,düşer,144,10,düştü,173,55,düştü,64,149,balıklar,195
+a69,opsiyon_türü,alım opsiyonu,satın alma hakkı,satma hakkı,satım opsiyonu,1,satım opsiyonu,2,1,satım opsiyonu,1,1,satım opsiyonu,3,1,satım opsiyonu,6
+a70,zıtlık,ihracat,ithalat,alış,satış,8,ihracata,73,7,ihracata,8,7,ihracatı,3,293,ihracatı,283
+a71,bilanço,kaynaklar,bilançonun pasifi,bilançonun aktifi,varlıklar,1,varlıklar,1,3,işler,23,6,kitaplar,149,12,koşacaklar,94
+a72,fiyat_endeksi,TÜFE,Tüketici Fiyat Endeksi,Üretici Fiyat Endeksi,ÜFE,1,ÜFE,1,1,ÜFE,4,1,ÜFE,23,1,ÜFE,23
+a73,ekonomi_kavram,talep,alıcılar,satıcılar,arz,2,satıcı,22,229,satış,143,365,satış,353,248,satıcı,129
+a74,morfoloji_çoğul,hisseler,hisse,tahvil,tahviller,1,tahviller,2,2,tahvilin,4,1,tahviller,4,2,tahvilin,5
+a75,morfoloji_olumsuzluk,yükselmedi,yükseldi,düştü,düşmedi,9,düşmüş,15,2,düşmüş,7,8,düşmüş,5,4,düşecek,78
+a76,morfoloji_ci,bankacı,banka,borsa,borsacı,1,borsacı,7,1,borsacı,7,1,borsacı,6,1,borsacı,4
+a77,morfoloji_ci,yatırımcı,yatırım,ihracat,ihracatçı,1,ihracatçı,6,1,ihracatçı,6,1,ihracatçı,6,1,ihracatçı,3
+a78,morfoloji_siz,vergisiz,vergi,faiz,faizsiz,1,faizsiz,9,1,faizsiz,7,1,faizsiz,7,1,faizsiz,6
+a79,morfoloji_li,faizli,faiz,vade,vadeli,2,vadesi,2,3,vadede,5,1,vadeli,2,5,vadeye,7
