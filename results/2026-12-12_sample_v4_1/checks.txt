@@ -1,0 +1,42 @@
+BM25 0.5581 -> 0.5250 (-0.0331)
+BM25 cumulative (base, queries, labels, corpus): 0.5581 -> 0.5244 -> 0.5310 -> 0.5250
+V4 checker uses analogy terms only. Expanded vocabulary is tested separately below.
+OK 712 IDs, links, grades, counts, distractors
+OK one substitution whitespace: 7/20, ties=52, stronger=0.65, limit=0.724
+OK one substitution Turkish: 7/18, ties=54, stronger=0.6111111111111112, limit=0.736
+info preserves digit sequence: 7/11, ties=61, stronger=0.6363636363636364, limit=0.802
+info rol length: 2/2, ties=6, stronger=1.0, limit=1.207
+info rol one substitution: 0/0, ties=8, stronger=n/a, limit=1.000
+info çatı length: 1/2, ties=6, stronger=0.5, limit=1.207
+info çatı one substitution: 0/0, ties=8, stronger=n/a, limit=1.000
+info morphology, c-only: strict top1=13/20, including ties=15/20, worst top5=20/20, vocabulary=257
+OK morphology single split: 3/10, ties=30, stronger=0.7, limit=0.816
+OK morphology single words: 3/10, ties=30, stronger=0.7, limit=0.816
+OK negation single split: 4/4, ties=76, stronger=1.0, limit=1.000
+OK negation single words: 4/4, ties=76, stronger=1.0, limit=1.000
+semantic CV 0.61724
+  lexical 0.610 (41)
+  char_seq 0.471 (70)
+  char_3gram 0.507 (69)
+  length 0.469 (49)
+  digit_style 0.333 (6)
+  combined 0.500 (24)
+morphology CV 0.64
+  lexical 0.714 (14)
+  char_seq 0.606 (33)
+  char_3gram 0.615 (39)
+  length 0.320 (25)
+  digit_style 0 decisions
+  combined 0.750 (4)
+negation CV 0.58687
+  lexical 0.600 (10)
+  char_seq 0.625 (80)
+  char_3gram 0.577 (78)
+  length 0.563 (71)
+  digit_style 0 decisions
+  combined 0.667 (9)
+V4 less similar, original vs rewritten opposite: [80, 34] out of 80
+Negation grouped CV 0.5925
+V4.1 less similar: 30 out of 80
+actual vocabulary 379 strict char top1 0 top5 12 out of 20
+All checks passed.

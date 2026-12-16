@@ -284,3 +284,23 @@ class TestAggregateMetrics:
         assert abs(aggregated["ndcg@10"] - 0.7) < 0.01
         # Missing value treated as 0
         assert abs(aggregated["mrr@10"] - 0.5) < 0.01  # (1.0 + 0.0) / 2
+
+
+class TestIdealRankingUsesAllJudgments:
+    """Regression: IDCG must come from all relevant docs, not only retrieved ones."""
+
+    def test_missing_relevant_docs_lower_ndcg(self):
+        """Finding 1 of 5 relevant docs at rank 1 must not score NDCG = 1.0."""
+        relevant = {"d1": 1, "d2": 1, "d3": 1, "d4": 1, "d5": 1}
+        retrieved = ["d1", "x1", "x2", "x3", "x4", "x5", "x6", "x7", "x8", "x9"]
+        metrics = compute_ranking_metrics(retrieved, relevant, k_values=[10])
+        assert metrics["recall@10"] == pytest.approx(0.2)
+        assert metrics["ndcg@10"] < 0.5
+
+    def test_graded_relevance_counts(self):
+        """Retrieving the grade-1 doc above the grade-2 doc is not perfect."""
+        relevant = {"best": 2, "ok": 1}
+        perfect = compute_ranking_metrics(["best", "ok"], relevant, k_values=[2])
+        swapped = compute_ranking_metrics(["ok", "best"], relevant, k_values=[2])
+        assert perfect["ndcg@2"] == pytest.approx(1.0)
+        assert swapped["ndcg@2"] < 1.0

@@ -3,7 +3,8 @@
 This module provides an encoder wrapper for Sentence Transformers models.
 """
 
-from typing import List, Optional, Union
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Union
 
 import numpy as np
 import torch
@@ -13,6 +14,15 @@ from ..exceptions import EncoderError, ModelLoadError
 from ..logging import get_logger, log_execution_time
 
 logger = get_logger("semeval")
+
+
+def _portable(path: str) -> str:
+    """Repository-relative form of a local path, so saved results hold no home folder."""
+    root = Path(__file__).resolve().parents[3]
+    full = Path(path)
+    if not full.is_absolute():
+        return path
+    return str(full.relative_to(root)) if root in full.parents else full.name
 
 
 class SentenceTransformerEncoder(BaseEncoder):
@@ -31,6 +41,19 @@ class SentenceTransformerEncoder(BaseEncoder):
     trust_remote_code : bool, optional
         Whether to trust remote code when loading model.
         Default is False
+    prompts : dict, optional
+        Instruction prefix per text role (``query``, ``document``, ``sts``).
+        Passing ``role=`` to :meth:`encode` prepends the matching prefix.
+        A role missing from this mapping gets no prefix.
+    model_kwargs : dict, optional
+        Extra keyword arguments for the underlying transformer, for example
+        ``{"dtype": torch.float32}``.
+    max_seq_length : int, optional
+        Truncation length. Defaults to the model's own setting.
+    name : str, optional
+        Short display name used in results. Defaults to ``model_name_or_path``.
+    revision : str, optional
+        Hugging Face commit to load, so results stay reproducible.
 
     Attributes
     ----------
@@ -59,6 +82,11 @@ class SentenceTransformerEncoder(BaseEncoder):
         model_name_or_path: str,
         device: Optional[str] = None,
         trust_remote_code: bool = False,
+        prompts: Optional[Dict[str, str]] = None,
+        model_kwargs: Optional[Dict[str, Any]] = None,
+        max_seq_length: Optional[int] = None,
+        name: Optional[str] = None,
+        revision: Optional[str] = None,
     ):
         """Initialize Sentence Transformer encoder."""
         logger.info(f"Initializing SentenceTransformer encoder: {model_name_or_path}")
@@ -73,7 +101,10 @@ class SentenceTransformerEncoder(BaseEncoder):
                 model_name=model_name_or_path,
             ) from e
 
-        self._model_name = model_name_or_path
+        self._model_name = name or model_name_or_path
+        self.model_path = model_name_or_path
+        self.revision = revision
+        self.prompts: Dict[str, str] = dict(prompts or {})
 
         # Auto-detect device if not specified or "auto"
         if device is None or device == "auto":
@@ -93,7 +124,11 @@ class SentenceTransformerEncoder(BaseEncoder):
                     model_name_or_path,
                     device=device,
                     trust_remote_code=trust_remote_code,
+                    model_kwargs=model_kwargs or None,
+                    revision=revision,
                 )
+            if max_seq_length is not None:
+                self.model.max_seq_length = max_seq_length
             logger.info(
                 f"Model loaded successfully: {model_name_or_path} "
                 f"(device: {device}, dim: {self.model.get_sentence_embedding_dimension()})"
@@ -112,6 +147,7 @@ class SentenceTransformerEncoder(BaseEncoder):
         show_progress_bar: bool = False,
         batch_size: int = 32,
         normalize_embeddings: bool = False,
+        role: Optional[str] = None,
         **kwargs,
     ) -> np.ndarray:
         """Encode text(s) into embeddings.
@@ -131,6 +167,10 @@ class SentenceTransformerEncoder(BaseEncoder):
         normalize_embeddings : bool, optional
             If True, normalize embeddings to unit length.
             Default is False
+        role : str, optional
+            Text role (``query``, ``document``, ``sts``). Selects the
+            instruction prefix from ``prompts``. Ignored if ``prompt`` is
+            passed explicitly.
         **kwargs : dict
             Additional parameters passed to SentenceTransformer.encode()
 
@@ -182,8 +222,13 @@ class SentenceTransformerEncoder(BaseEncoder):
             )
 
         num_texts = len(texts)
+        if role is not None and "prompt" not in kwargs:
+            prompt = self.prompts.get(role)
+            if prompt:
+                kwargs["prompt"] = prompt
         logger.debug(
-            f"Encoding {num_texts} texts (batch_size={batch_size}, normalize={normalize_embeddings})"
+            f"Encoding {num_texts} texts (batch_size={batch_size}, "
+            f"normalize={normalize_embeddings}, role={role})"
         )
 
         try:
@@ -213,6 +258,18 @@ class SentenceTransformerEncoder(BaseEncoder):
                     str(self.model.device) if hasattr(self.model, "device") else None
                 ),
             ) from e
+
+    def describe(self) -> Dict[str, Any]:
+        """Settings needed to repeat an encoding run."""
+        return {
+            **super().describe(),
+            "path": _portable(self.model_path),
+            "revision": self.revision,
+            "device": str(self.model.device),
+            "dtype": str(next(self.model.parameters()).dtype).replace("torch.", ""),
+            "max_seq_length": self.model.max_seq_length,
+            "prompts": self.prompts,
+        }
 
     def get_embedding_dim(self) -> int:
         """Return the dimensionality of the embeddings.

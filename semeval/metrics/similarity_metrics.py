@@ -6,6 +6,22 @@ Simple triplet accuracy metrics following the style of ir_metrics.py
 from typing import Dict, List
 
 import numpy as np
+import torch
+
+
+
+def cosine(a, b) -> torch.Tensor:
+    """Cosine similarity matrix, always computed in float32.
+
+    Models may return float16 vectors. Computing the dot product in float16
+    rounds scores near 1 to steps of about 0.0005, which can tie or swap two
+    close candidates.
+    """
+    a = torch.atleast_2d(torch.as_tensor(a)).float()
+    b = torch.atleast_2d(torch.as_tensor(b)).float()
+    a = torch.nn.functional.normalize(a, dim=1)
+    b = torch.nn.functional.normalize(b, dim=1)
+    return a @ b.T
 
 
 def _get_logger():

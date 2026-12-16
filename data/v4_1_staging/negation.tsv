@@ -1,0 +1,40 @@
+n0	Kredi çekmek bence akıllıca.	Kredi çekmek bence akılsızca.	Kredi çekmek bence mantıklı.	Kredi çekmek bence mantıksız.
+n1	Borsa İstanbul'da ana endeks bugün yükseldi.	Borsa İstanbul'da ana endeks bugün yükselmedi.	Borsa İstanbul'da ana endeks bugün arttı.	Borsa İstanbul'da ana endeks bugün artmadı.
+n2	Faiz oranları düştü.	Faiz oranları düşmedi.	Faiz oranları geriledi.	Faiz oranları gerilemedi.
+n3	Bu yatırım kâr getiriyor.	Bu yatırım zarar getiriyor.	Bu yatırım kazanç getiriyor.	Bu yatırım kayıp getiriyor.
+n4	Yıllık enflasyon eylülde yükseldi.	Yıllık enflasyon eylülde düştü.	Yıllık enflasyon eylülde arttı.	Yıllık enflasyon eylülde geriledi.
+n5	Dolar bu hafta TL karşısında güçlendi.	Dolar bu hafta TL karşısında zayıfladı.	Dolar bu hafta TL karşısında yükseldi.	Dolar bu hafta TL karşısında düştü.
+n6	Borsa bu yıl yatırımcısına kazandırdı.	Borsa bu yıl yatırımcısına kaybettirdi.	Borsa bu yıl yatırımcısına kâr sağladı.	Borsa bu yıl yatırımcısına zarar ettirdi.
+n7	Bankalar konut kredisi faizini bu ay artırdı.	Bankalar konut kredisi faizini bu ay azalttı.	Bankalar konut kredisi faizini bu ay yükseltti.	Bankalar konut kredisi faizini bu ay düşürdü.
+n8	Enflasyon yükseldi ve ekonomik büyüme sürdü.	Enflasyon yükseldi ve ekonomik büyüme durdu.	Enflasyon yükseldi ve ekonomik büyüme devam etti.	Enflasyon yükseldi ve ekonomik büyüme sona erdi.
+n9	Veriler açıklandıktan sonra borsa yükseldi.	Veriler açıklandıktan sonra borsa düştü.	Veriler açıklandıktan sonra borsa değer kazandı.	Veriler açıklandıktan sonra borsa değer kaybetti.
+n10	Mahkeme tazminat talebini onayladı.	Mahkeme tazminat talebini onaylamadı.	Mahkeme tazminat talebini kabul etti.	Mahkeme tazminat talebini kabul etmedi.
+n11	Yeni tedavi yöntemi hastanın ağrısını azalttı.	Yeni tedavi yöntemi hastanın ağrısını azaltmadı.	Yeni tedavi yöntemi hastanın ağrısını hafifletti.	Yeni tedavi yöntemi hastanın ağrısını hafifletmedi.
+n12	Bu bulguların herkese genellenmesi mümkün.	Bu bulguların herkese genellenmesi mümkün değil.	Bu bulguların herkese genellenmesi olanaklı.	Bu bulguların herkese genellenmesi imkânsız.
+n13	Valiliğin açıklamasına göre yarın okullar açık.	Valiliğin açıklamasına göre yarın okullar kapalı.	Valiliğin açıklamasına göre yarın okullar eğitime devam edecek.	Valiliğin açıklamasına göre yarın okullar tatil olacak.
+n14	Sözleşmeye göre kiracının yazılı onayı gerekli.	Sözleşmeye göre kiracının yazılı onayı gerekli değil.	Sözleşmeye göre kiracının yazılı onayı zorunlu.	Sözleşmeye göre kiracının yazılı onayı gerekmiyor.
+n15	Doktora göre hastanın ağrısı şiddetli.	Doktora göre hastanın ağrısı hafif.	Doktora göre hastanın ağrısı çok fazla.	Doktora göre hastanın ağrısı çok az.
+n16	Anket için seçilen örneklem yeterince büyük.	Anket için seçilen örneklem fazla küçük.	Anket için seçilen örneklem yeterli büyüklükte.	Anket için seçilen örneklem yetersiz büyüklükte.
+n17	Kütüphane hafta sonları açık.	Kütüphane hafta sonları kapalı.	Kütüphane hafta sonları hizmet veriyor.	Kütüphane hafta sonları hizmet vermiyor.
+n18	Bu kira sözleşmesinde ceza şartı bulunuyor.	Bu kira sözleşmesinde ceza şartı bulunmuyor.	Bu kira sözleşmesinde ceza şartı var.	Bu kira sözleşmesinde ceza şartı yok.
+n19	Avukata göre sanığın adli sicil kaydı var.	Avukata göre sanığın adli sicil kaydı yok.	Avukata göre sanığın adli sicil kaydı bulunuyor.	Avukata göre sanığın adli sicil kaydı bulunmuyor.
+n20	Epikrizde hastanın penisiline alerjisi olduğu yazıyor.	Epikrizde hastanın penisiline alerjisi olmadığı yazıyor.	Epikrizde hastanın penisiline alerjisi bulunduğu yazıyor.	Epikrizde hastanın penisiline alerjisi bulunmadığı yazıyor.
+n21	Çalışmada iki grup arasında anlamlı fark saptandı.	Çalışmada iki grup arasında anlamlı fark saptanmadı.	Çalışmada iki grup arasında anlamlı fark bulundu.	Çalışmada iki grup arasında anlamlı fark bulunmadı.
+n22	Akşamki Ankara treninde boş koltuk var.	Akşamki Ankara treninde boş koltuk yok.	Akşamki Ankara treninde boş koltuk mevcut.	Akşamki Ankara treninde boş koltuk bulunmuyor.
+n23	Gece ikide ilçede açık eczane bulunuyor.	Gece ikide ilçede açık eczane bulunmuyor.	Gece ikide ilçede açık eczane var.	Gece ikide ilçede açık eczane yok.
+n24	Bu ilacın yan etkisi olmadığı söylenemez.	Bu ilacın yan etkisi olmadığı söylenebilir.	Bu ilacın yan etkisi olmadığı iddia edilemez.	Bu ilacın yan etkisi olmadığı iddia edilebilir.
+n25	Delillere göre sanık suçsuz değil.	Delillere göre sanık suçsuz.	Delillere göre sanık masum değil.	Delillere göre sanık masum.
+n26	Şirketin borçlarını ödeyememe ihtimali göz ardı edilemez.	Şirketin borçlarını ödeyememe ihtimali göz ardı edilebilir.	Şirketin borçlarını ödeyememe ihtimali yok sayılamaz.	Şirketin borçlarını ödeyememe ihtimali yok sayılabilir.
+n27	Uzmanlara göre bu iddia temelsiz.	Uzmanlara göre bu iddia temelsiz değil.	Uzmanlara göre bu iddia dayanaksız.	Uzmanlara göre bu iddia bir temele dayanıyor.
+n28	Belediye, mahalle sakinlerinin itirazını reddetmedi.	Belediye, mahalle sakinlerinin itirazını reddetti.	Belediye, mahalle sakinlerinin itirazını geri çevirmedi.	Belediye, mahalle sakinlerinin itirazını geri çevirdi.
+n29	Davada beraat eden sanık yok.	Davada beraat eden sanık var.	Davada beraat eden sanık bulunmuyor.	Davada beraat eden sanık bulunuyor.
+n30	Yasa teklifini destekleyen vekil sayısı çok az.	Yasa teklifini destekleyen vekil sayısı çok fazla.	Yasa teklifini destekleyen vekil sayısı oldukça düşük.	Yasa teklifini destekleyen vekil sayısı oldukça yüksek.
+n31	Çalışmada ateşi düşen hastaların oranı çok yüksek.	Çalışmada ateşi düşen hastaların oranı çok düşük.	Çalışmada ateşi düşen hastaların oranı oldukça fazla.	Çalışmada ateşi düşen hastaların oranı oldukça az.
+n32	Yeni müfredatı öğretmenlerin çoğu destekliyor.	Yeni müfredatı öğretmenlerin çok azı destekliyor.	Yeni müfredatı öğretmenlerin büyük bölümü destekliyor.	Yeni müfredatı öğretmenlerin küçük bir bölümü destekliyor.
+n33	Otobüs daima tam saatinde kalkar.	Otobüs nadiren tam saatinde kalkar.	Otobüs her zaman tam saatinde kalkar.	Otobüs çok seyrek tam saatinde kalkar.
+n34	Mahallede yeni park projesinden memnun olanların sayısı çok fazla.	Mahallede yeni park projesinden memnun olanların sayısı çok az.	Mahallede yeni park projesinden memnun olanların sayısı oldukça yüksek.	Mahallede yeni park projesinden memnun olanların sayısı oldukça düşük.
+n35	Geçen hafta faiz de döviz kuru da yükseldi.	Geçen hafta faiz de döviz kuru da yükselmedi.	Geçen hafta faiz de döviz kuru da arttı.	Geçen hafta faiz de döviz kuru da artmadı.
+n36	Toplantıya genel müdür de yardımcısı da katılacak.	Toplantıya genel müdür de yardımcısı da katılmayacak.	Toplantıya genel müdür de yardımcısı da gelecek.	Toplantıya genel müdür de yardımcısı da gelmeyecek.
+n37	Muayenede ateş de döküntü de saptandı.	Muayenede ateş de döküntü de saptanmadı.	Muayenede ateş de döküntü de belirlendi.	Muayenede ateş de döküntü de belirlenmedi.
+n38	Sözleşmeyi feshetmek için yazılı bildirim zorunlu.	Sözleşmeyi feshetmek için yazılı bildirim isteğe bağlı.	Sözleşmeyi feshetmek için yazılı bildirim şart.	Sözleşmeyi feshetmek için yazılı bildirim tercihe bırakılmış.
+n39	Katılımcıların eğitim ve gelir düzeyleri birbirine yakın.	Katılımcıların eğitim ve gelir düzeyleri birbirinden uzak.	Katılımcıların eğitim ve gelir düzeyleri benzer.	Katılımcıların eğitim ve gelir düzeyleri farklı.

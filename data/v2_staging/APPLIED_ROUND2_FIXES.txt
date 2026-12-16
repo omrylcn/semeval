@@ -1,0 +1,41 @@
+SS tf40 ['positive']
+SS tf47 ['positive']
+SS tf56 ['positive']
+SS tf59 ['positive']
+SS tf64 ['positive']
+SS tf66 ['positive']
+SS tf67 ['positive']
+SS tf81 ['positive']
+SS tf88 ['positive']
+SS tf49 ['positive', 'negative']
+SS tf52 ['negative']
+SS tf53 ['negative']
+SS tf115 ['negative']
+IR c151 text
+IR c304 text
+IR c296 text
+IR c301 text
+IR q11 c144: 0 -> 1
+IR q11 c145: 0 -> 1
+IR q11 c146: 0 -> 1
+IR q6 c44: 0 -> 1
+IR c145 removed opening question: PPK toplantıları ne zaman yapılıyor?
+IR c158 removed opening question: Kâr payında stopaj nasıl işliyor?
+IR c160 removed opening question: Katılım bankasında faiz yok, peki paranız nasıl kazanıyor?
+IR c164 removed opening question: Findeks raporunu nasıl alırım?
+IR c180 removed opening question: Kiracıdan alınacak güvence (depozito) en fazla ne kadar olabilir?
+IR c184 removed opening question: Belirli süreli kira sözleşmem bitmeden taşınmak istiyorum, ne olur?
+IR c186 removed opening question: Düğününü erteleyen ya da evliliğinden vazgeçen çiftler salon kaporasını geri alabilir mi?
+IR c194 removed opening question: Boşanmak yerine ayrılık kararı verilebilir mi?
+IR c198 removed opening question: Boşanmadan sonra çocuğumun soyadı değişir mi?
+IR c200 removed opening question: Yurt dışındaki bir siteden aldığım ürün gümrükte bekliyor, ne ödeyeceğim?
+IR c206 removed opening question: Gebelikte şeker yüklemesi neden yapılıyor?
+IR c214 removed opening question: Göz tansiyonu (glokom) nedir?
+IR c216 removed opening question: Nabzım kaç olmalı?
+IR c220 removed opening question: Grip aşısından sonra hasta olur muyum?
+IR c222 removed opening question: Hacca ve umreye gideceklere hangi aşı gerekiyor?
+IR c256 removed opening question: Pamukkale travertenlerinde neden ayakkabıyla yürünmüyor?
+IR c277 removed opening question: Hesabıma gelen havale ve EFT'ler vergi dairesine bildiriliyor mu?
+IR c279 removed opening question: Aracı kurum batarsa hisselerim ne olur?
+IR c285 removed opening question: Kredi kartı limitleri nasıl belirleniyor?
+IR c287 removed opening question: İhbar tazminatı nasıl hesaplanır?

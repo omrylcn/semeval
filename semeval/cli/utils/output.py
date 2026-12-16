@@ -83,16 +83,9 @@ def create_results_table(results: dict, title: str = "Results") -> Table:
 
 def print_banner():
     """Print SemEval banner."""
-    banner = """
-[bold cyan]
-╔═══════════════════════════════════════════════╗
-║                                               ║
-║   🚀  SemEval - Semantic Evaluation v0.1.1    ║
-║                                               ║
-╚═══════════════════════════════════════════════╝
-[/bold cyan]
-    """
-    console.print(banner)
+    from semeval import __version__
+
+    console.print(f"\n[bold cyan]SemEval - Semantic Evaluation v{__version__}[/bold cyan]\n")
 
 
 def print_summary(summary: dict):

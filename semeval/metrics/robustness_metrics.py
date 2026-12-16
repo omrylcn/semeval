@@ -1,6 +1,12 @@
 """Metrics for linguistic robustness evaluation.
 
 Provides metrics for morphology, typo, and negation robustness tests.
+
+The success rates here compare a raw cosine score with a fixed threshold
+(legacy). Cosine scales differ between models, so these thresholds are not
+calibrated and are not comparable across models. Prefer the relative
+(triplet) accuracies of the linguistic robustness task where the data has
+contrasts.
 """
 
 from typing import Any, Dict, List

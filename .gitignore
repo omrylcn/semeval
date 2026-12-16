@@ -51,6 +51,7 @@ output/
 # Jupyter
 .ipynb_checkpoints/
 *.ipynb
+!part1/part1.ipynb
 
 # Testing
 .pytest_cache/
@@ -71,3 +72,6 @@ USAGE.md
 uv.lock
 tests/TEST_REHBERI_TR.md
 tests/TESTING_GUIDE.md
+
+# Local model weights
+models/

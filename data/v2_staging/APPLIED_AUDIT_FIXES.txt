@@ -1,0 +1,53 @@
+IR q0 labels {'c35': 2, 'c2': 2, 'c0': 1, 'c3': 1} -> {'c35': 2, 'c2': 1, 'c0': 1, 'c3': 1}
+IR q11 labels {'c0': 2, 'c1': 2, 'c2': 2, 'c5': 2, 'c3': 1, 'c35': 1} -> {'c0': 2, 'c1': 2, 'c2': 2, 'c5': 2, 'c3': 2, 'c35': 2, 'c4': 1}
+IR q5 labels {'c25': 2, 'c29': 1, 'c28': 1} -> {'c25': 2, 'c29': 1}
+IR q3 labels {'c19': 2, 'c23': 1} -> {'c19': 2}
+IR c7 text fixed
+IR c8 text fixed
+IR c9 text fixed
+IR c3 text fixed
+IR c11 text fixed
+IR c59 last sentence: 'İK birimleri bu süreleri sözleşmeyle artırabilir, ama kanuni sürenin altına inemez.' -> 'Bu süreler iş sözleşmesi ya da toplu iş sözleşmesiyle artırılabilir ama kanuni sürenin altına inilemez.'
+SS tf112 ['positive']
+SS tf67 ['positive']
+SS tf143 ['positive']
+SS tf68 ['positive']
+SS tf66 ['positive']
+SS tf83 ['positive']
+SS tf102 ['negative']
+SS tf113 ['positive']
+SS tf135 ['positive']
+SS tf156 ['positive']
+SS tf133 ['positive']
+SS tg0 ['positive']
+SS tg8 ['positive']
+SS tg10 ['positive']
+SS tf142 ['positive']
+SS tf152 ['positive']
+LR m4 ['original', 'modified']
+LR m5 ['original', 'modified']
+LR m8 ['original', 'modified']
+LR m9 ['original', 'modified']
+LR m34 ['original', 'modified']
+LR m39 ['modified']
+LR t0 ['correct', 'typo']
+LR t3 ['correct', 'typo']
+LR t5 ['correct', 'typo']
+LR t7 ['correct', 'typo']
+LR t9 ['correct', 'typo']
+LR t12 ['typo']
+LR t39 ['type']
+LR n22 ['sentence2']
+LR n28 ['type']
+LR n1 ['sentence1', 'sentence2']
+LR n4 ['sentence1', 'sentence2']
+LR n5 ['sentence1', 'sentence2']
+LR n6 ['sentence1', 'sentence2']
+LR n7 ['sentence1', 'sentence2']
+VA a7 {'a': 'köpek', 'b': 'enik', 'c': 'kuzu', 'd': 'koyun'}
+VA a19 dropped
+VA a49 {'a': 'Türkçe', 'b': 'Türk', 'c': 'Alman', 'd': 'Almanca', 'category': 'morfoloji_ce'}
+VA a30 {'c': 'koyun', 'd': 'sürü'}
+VA a18 {'d': 'daralma'}
+VA a66 {'a': 'kupon', 'b': 'tahvil', 'c': 'hisse', 'd': 'temettü'}
+IR q11 c4 already 1

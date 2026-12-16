@@ -1,0 +1,79 @@
+{"id": "a0", "decision": "keep", "reason": "Baba ve anne aynı kuşaktaki ebeveyn adları. Erkek ve kadın için aranan akrabalık rolü aynı."}
+{"id": "a1", "decision": "keep", "reason": "Oğul örneği, kız sözcüğünün evlat anlamını seçtiriyor. Anne ve abla bu akrabalık rolüne uymuyor."}
+{"id": "a2", "decision": "keep", "reason": "Türkiye’nin başkenti Ankara olduğu gibi Almanya’nın başkenti de Berlin. İki sonuç da şehir adı."}
+{"id": "a3", "decision": "fix", "reason": "Paris ve Londra’yı iki egemen devletin başkenti olarak eşleştirdim. Birleşik Krallık adı a12 ve a15 ile de tutarlı."}
+{"id": "a4", "decision": "keep", "reason": "Japonya’dan Tokyo’ya geçiş başkenti soruyor. Çin için aynı ilişki Pekin’i veriyor."}
+{"id": "a5", "decision": "keep", "reason": "Küçükten büyüğe boyut, azdan çoğa miktar artıyor. İki ölçeğin de yüksek ucu aranıyor."}
+{"id": "a6", "decision": "keep", "reason": "Soğuktan sıcağa sıcaklık artarken yavaştan hızlıya hız artıyor. İki çift de karşıt uçları gösteriyor."}
+{"id": "a7", "decision": "keep", "reason": "Enik köpeğin, kuzu koyunun yavrusu. Yavru adından hayvanın genel adına gidiliyor."}
+{"id": "a8", "decision": "fix", "reason": "Buzağının cinsiyeti belli değil. İnek yerine sığır kullanınca tay ve at çiftindeki gibi türün genel adı elde ediliyor."}
+{"id": "a9", "decision": "keep", "reason": "Eski ile yeninin zamana göre karşıtlığı bayat ile taze arasında da var. İki tarafta da daha yeni olana gidiliyor."}
+{"id": "a10", "decision": "fix", "reason": "Doları çıkaran ülkeyi belirttim ve İtalya’nın para birimini Türkçedeki avro adıyla yazdım. a60 ve a64 de aynı adları kullanıyor."}
+{"id": "a11", "decision": "fix", "reason": "ABD doları örneği a10’da kaldı. Brezilya’nın para birimi real, Japonya’nınki yen. İki tarafta da birimin kısa adı var."}
+{"id": "a12", "decision": "fix", "reason": "Sterlinin ülkesini Birleşik Krallık olarak belirttim. İsviçre için frank karşılığı ve ülkeden para birimine yön korundu."}
+{"id": "a13", "decision": "fix", "reason": "TL kısaltmasını Türk lirası olarak açtım. Böylece ruble gibi bir para birimi adı örnekleniyor."}
+{"id": "a14", "decision": "fix", "reason": "Türkiye ve BIST 100 çifti a58’de kaldı. Hollanda için AEX, Almanya için DAX ülkenin başlıca hisse endeksini gösteriyor."}
+{"id": "a15", "decision": "fix", "reason": "Japonya’nın endeksini a57 ile aynı ailede Nikkei 225 olarak belirttim. FTSE 100 için piyasanın kapsamını Birleşik Krallık olarak düzelttim."}
+{"id": "a16", "decision": "keep", "reason": "Yükselişin karşı yönü düşüş. Aynı yönde bir mali sonuç karşıtlığı kazançtan kayba götürüyor."}
+{"id": "a17", "decision": "keep", "reason": "Alıcıdan satıcıya geçişle piyasanın tarafı değişiyor. Talebin satıcı tarafındaki karşılığı arz."}
+{"id": "a18", "decision": "keep", "reason": "Enflasyondan deflasyona fiyat düzeyindeki artışın yerini azalış alıyor. Ekonomide büyümenin aynı yöndeki karşıtı daralma."}
+{"id": "a20", "decision": "keep", "reason": "Roma İtalya’nın, Madrid İspanya’nın başkenti. İspanyolca ve diğer ülke özellikleri şehir koşulunu karşılamıyor."}
+{"id": "a21", "decision": "keep", "reason": "Rusya ve Yunanistan için aranan idari merkezler sırasıyla Moskova ve Atina."}
+{"id": "a22", "decision": "keep", "reason": "Kral ile kraliçe aynı hükümdarlık unvanının cinsiyete göre karşılıkları. Akrabalık adları bu ilişkiyi taşımıyor."}
+{"id": "a23", "decision": "keep", "reason": "Ağabey ve abla konuşandan büyük kardeşi belirtiyor. Kadın karşılıkta yaş sırası da korunuyor."}
+{"id": "a24", "decision": "fix", "reason": "Kuzu ve koyun a7’de zaten eşleşiyor. Sıpadan eşeğe geçiş oğlaktan keçiye geçiş gibi yavrudan tür adına gidiyor."}
+{"id": "a25", "decision": "keep", "reason": "At için ahır ve tavuk için kümes evcil hayvana özgü barınak adları."}
+{"id": "a26", "decision": "keep", "reason": "Doktorun çalıştığı hastane örneği öğretmen için tipik kurumu soruyor. Adaylar içindeki karşılık okul."}
+{"id": "a27", "decision": "keep", "reason": "Hâkimin görev yaptığı mahkeme ile imamın görev yaptığı cami aynı türde çalışma yeri veriyor."}
+{"id": "a28", "decision": "fix", "reason": "Makas pek çok meslekte kullanıldığı için terziye daha özgü bir araç olarak dikiş makinesini seçtim. Stetoskop için havuzdaki meslek doktor."}
+{"id": "a29", "decision": "keep", "reason": "Uçaktan pilota, gemiden kaptana geçiliyor. İkisi de taşıtın yönetiminden sorumlu kişiyi adlandırıyor."}
+{"id": "a30", "decision": "keep", "reason": "Askerin üyesi olduğu topluluk ordu, koyunun dâhil olduğu topluluk sürü. Aranan kavram tekil üyeden topluluğa geçiyor."}
+{"id": "a31", "decision": "keep", "reason": "Fransa’dan Fransızcaya ve Rusya’dan Rusçaya giderken ülkenin genelinde kullanılan dilin adı elde ediliyor."}
+{"id": "a32", "decision": "keep", "reason": "Japonca örneği ülke çapında kullanılan dili soruyor. İspanya için havuzdaki karşılık İspanyolca."}
+{"id": "a33", "decision": "keep", "reason": "Kısadan uzuna uzunluk, inceden kalına kalınlık artıyor. Her iki ölçüde de karşıt uç seçilmiş."}
+{"id": "a34", "decision": "fix", "reason": "Serinden soğuğa gidildiğinde sıcaklık düşüyordu. Dört sözcüğü soğuktan serine ve ılıktan sıcağa doğru sıraladım. İki geçişte de hava ısınıyor."}
+{"id": "a35", "decision": "keep", "reason": "Görme işlevinden göze geçiş, işitme için ilgili duyu organı olan kulağı seçtiriyor."}
+{"id": "a36", "decision": "keep", "reason": "Git ve gel kökleri görülen geçmiş zamanın üçüncü tekil kişisine çekiliyor. Gitti biçiminde ekin başındaki ünsüz sertleşiyor."}
+{"id": "a37", "decision": "keep", "reason": "Geldi ve gitti olumsuzlaşırken geçmiş zaman ve kişi korunuyor. Gitmedi aynı kökün olumlu biçimiyle karışmıyor."}
+{"id": "a38", "decision": "keep", "reason": "Okuyacak ve koşacak gelecek zamanın üçüncü tekil kişisinde. Ünlüyle biten oku kökünde araya y girmesi doğal."}
+{"id": "a39", "decision": "keep", "reason": "Geliyor örneğindeki şimdiki zaman ve üçüncü tekil kişi bakıyor biçiminde de var. Ek ünlüsü köke uyuyor."}
+{"id": "a40", "decision": "keep", "reason": "Kitaplar ve evler çoğul ekinin iki biçimini gösteriyor. Eve ve evsiz aynı kökten gelseler de çoğul değiller."}
+{"id": "a41", "decision": "keep", "reason": "Kitabım ve arabam birinci tekil kişi iyeliğini gösteriyor. Kitapta ünsüz yumuşaması, arabada ünlüden sonra yalnız m gelmesi bekleniyor."}
+{"id": "a42", "decision": "keep", "reason": "Ev ve okul adları yönelme eki alınca eve ve okula biçimleri oluşuyor. Evler biçimindeki çoğul anlam burada yok."}
+{"id": "a43", "decision": "keep", "reason": "Oku ve bekle fiillerinin sonuna gelen t, okut ve beklet biçimlerinde işi başkasına yaptırmayı anlatıyor."}
+{"id": "a44", "decision": "keep", "reason": "Kulaklık ile gözlük, ilgili organa takılan araç adları. İki sözcükte de aynı yapım eki ünlü uyumuna giriyor."}
+{"id": "a45", "decision": "keep", "reason": "Güzelden güzellik, iyiden iyilik türetiliyor. İyilik sözcüğünün nitelik anlamı ilk çiftle uyumlu."}
+{"id": "a46", "decision": "keep", "reason": "Süt ve balık adlarından bu ürünlerle uğraşan kişiyi anlatan meslek adları türetiliyor. Sütçü ve balıkçıdaki ekler uyumlu."}
+{"id": "a47", "decision": "keep", "reason": "Tuzlu ve şekerli bir bileşenin varlığını bildiriyor. Şekere gelen ekin ince ünlülü olması doğru."}
+{"id": "a48", "decision": "keep", "reason": "Evsiz ve işsiz sıfatları ev ve iş adlarına yoksunluk eki getirilerek kuruluyor. Eve ve evler aynı anlamı taşımıyor."}
+{"id": "a49", "decision": "keep", "reason": "Türk ve Alman adlarından Türkçe ve Almanca dil adları türetiliyor. Ek başındaki ç ve c önceki sese uyuyor."}
+{"id": "a50", "decision": "fix", "reason": "Japonya ve yen a11’de kaldı. Çekya’nın para birimi koruna örneğiyle Çin’in para birimi yuan soruluyor."}
+{"id": "a51", "decision": "fix", "reason": "Rusya ve ruble a13’te kaldı. Polonya için zloti ve Hindistan için rupi ülkeden para birimine aynı geçişi veriyor."}
+{"id": "a52", "decision": "fix", "reason": "Hindistan ve rupi a51’de zaten eşleşiyor. Macaristan’ın forinti ile Suudi Arabistan’ın riyali aynı ilişkiyi kuruyor."}
+{"id": "a53", "decision": "fix", "reason": "Çin ve yuan a50’de kaldı. Gürcistan’ın para birimi lari örneği Azerbaycan için manat yanıtını gerektiriyor."}
+{"id": "a54", "decision": "fix", "reason": "Sterlin eşleştirmesini a12’de bıraktım. Güney Afrika için rand, Güney Kore için won iki ayrı ülkenin para birimlerini veriyor."}
+{"id": "a55", "decision": "fix", "reason": "Türkiye ve Türk lirası a13’te kaldı. Tayland’ın para birimi baht örneğiyle Meksika için peso aranıyor."}
+{"id": "a56", "decision": "fix", "reason": "Almanya ve DAX a14’te kaldı. Belçika için BEL 20 ve Fransa için CAC 40 iki ulusal hisse endeksinin adları."}
+{"id": "a57", "decision": "fix", "reason": "BIST 100 tekrarı yerine İrlanda’nın ISEQ 20 endeksini kullandım. Japonya’nın karşılığı a15’tekiyle aynı Nikkei 225. İki kayıt aynı ailede tutulmalı."}
+{"id": "a58", "decision": "fix", "reason": "Fransa ve CAC 40 a56’da kaldı. İspanya’dan IBEX 35’e geçiş Türkiye için BIST 100’ü örnekliyor."}
+{"id": "a59", "decision": "keep", "reason": "Türkiye’nin merkez bankası TCMB, ABD’ninki Fed adıyla anılıyor. Aynı ülkelerin sermaye piyasası kurumları bu göreve uymuyor."}
+{"id": "a60", "decision": "fix", "reason": "Para birimleri a10 ile aynı adları taşıyor. ABD doları Fed’e, avro ECB’ye bağlanıyor. Doların hangi ülkeye ait olduğu açık."}
+{"id": "a61", "decision": "fix", "reason": "Avro ve ECB ilişkisi a60’ta kaldı. Yen için Japonya Merkez Bankası, Türk lirası için TCMB aranıyor. Her iki yanıt da kısaltma."}
+{"id": "a62", "decision": "keep", "reason": "ABD için SEC örneği Türkiye’de sermaye piyasasını düzenleyen kurumu seçtiriyor. SPK ile bankacılığı denetleyen BDDK ayrılıyor."}
+{"id": "a63", "decision": "keep", "reason": "Sermaye piyasasından SPK’ye, bankacılıktan BDDK’ye geçiliyor. İki kurum da Türkiye’de kendi alanının düzenleyicisi."}
+{"id": "a64", "decision": "fix", "reason": "Türk lirası ve ABD doları adlarını a13 ve a10 ile birleştirdim. Kuruş ve sent ilgili birimin yüzde birini gösteriyor."}
+{"id": "a65", "decision": "keep", "reason": "Uluslararası fiyatlamada altın için ons örneği petrol için varili seçtiriyor. İki sonuç da emtianın yaygın fiyatlama birimi."}
+{"id": "a66", "decision": "fix", "reason": "Kuponun ödeme anlamını belirttim. Kupon ödemesi ve temettü, tahvil ve hisse sahibine yapılabilen gelir ödemeleri."}
+{"id": "a67", "decision": "keep", "reason": "Sigorta için prim ve kredi için faiz söz konusu hizmetin tipik bedelini gösteriyor. Kredi anaparasının geri ödenmesiyle karışmıyor."}
+{"id": "a68", "decision": "keep", "reason": "Yükseliş eğilimi için boğa, düşüş eğilimi için ayı benzetmesi yapılıyor. Her iki sonuç piyasanın yönünü betimleyen hayvan adı."}
+{"id": "a69", "decision": "fix", "reason": "Fiyatın düşmesi tek bir işlem gerektirmiyor. Opsiyon alıcısına tanınan satın alma veya satma hakkı ise sözleşmenin türünü belirliyor. Kategoriyi bu ilişkiye göre değiştirdim."}
+{"id": "a70", "decision": "keep", "reason": "İthalattan ihracata geçiş dış ticaretin yönünü tersine çeviriyor. Alıştan satışa geçişte de malı alan taraftan satana geçiliyor."}
+{"id": "a71", "decision": "fix", "reason": "Bilançonun iki tarafını adlarıyla eşleştirdim. Pasif kaynakları, aktif varlıkları gösteriyor. Bu yönde kaynak sözcüğünün bilanço anlamı belirgin."}
+{"id": "a72", "decision": "fix", "reason": "Tüketici ve üretici tek başına birçok göstergeyle ilişkilendirilebilir. Fiyat endekslerinin açık adlarından TÜFE ve ÜFE kısaltmalarına geçiliyor."}
+{"id": "a73", "decision": "fix", "reason": "Üretici de üretim girdisi talep edebilir. Pazardaki rolleri alıcılar ve satıcılar olarak belirttim. Alıcılar talep, satıcılar arz tarafında."}
+{"id": "a74", "decision": "keep", "reason": "Hisseler ve tahviller yalnız çoğul eki alıyor. Finansal araçların türü ile adların yalın hâli korunuyor."}
+{"id": "a75", "decision": "keep", "reason": "Yükseldi ve düştü fiillerinin olumsuzları aynı zaman ve kişide. Düşmedi yanıtı fiyatın sabit kalmasına da izin veriyor."}
+{"id": "a76", "decision": "keep", "reason": "Banka ve borsa adlarından bankacı ve borsacı meslek adları türetiliyor. İkisinde de aynı uğraş eki kullanılıyor."}
+{"id": "a77", "decision": "keep", "reason": "Yatırımcı yatırım yapanı, ihracatçı ihracat yapanı gösteriyor. İhracatın sonundaki t nedeniyle ek ç ile başlıyor."}
+{"id": "a78", "decision": "keep", "reason": "Vergisiz ve faizsiz mali bir unsurun bulunmadığını bildiriyor. Aynı kökten faizli ters anlam taşıdığı için eleniyor."}
+{"id": "a79", "decision": "keep", "reason": "Faizli ve vadeli finansal koşulun varlığını bildiren sıfatlar. Faizsiz örneğindeki yoksunluk yönü burada geçerli değil."}

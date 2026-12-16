@@ -1,0 +1,35 @@
+çift	v3	v4	v4.1	v4.1 gerekçesi
+q0/c0	1	0	0	Karar ve hedef var. Fiyatlara geçiş mekanizması yok.
+q0/c2	1	1	1	Yeni metin, beklentinin işletmelerin zam kararına nasıl yansıyabileceğini kısmen açıklıyor.
+q0/c3	1	0	0	Hedeflemeyi anlatıyor. Faiz artışının fiyat artışını nasıl yavaşlattığını açıklamıyor.
+q1/c10	1	0	0	Yeni metin bir önceki günün kapanışını veriyor.
+q1/c12	1	0	0	Şirketlerin toplam piyasa değeri endeks kapanışını vermiyor.
+q5/c29	1	0	0	Yeni metin, sorulan tarihten bir gün önceki ihaleye ait.
+q6/c15	1	1	1	Düzenli ödeme etkisini anlatıyor. Diğer bileşenler eksik.
+q6/c44	1	1	1	Gecikme ile kredi notu arasındaki ilişkiyi açıklıyor.
+q11/c4	1	0	0	Genel satın alma gücü tartışması istenen Türkiye göstergelerini konu almıyor.
+q11/c144	1	0	0	ABD Merkez Bankası kararı ülke kapsamının dışında.
+q11/c145	1	1	1	Kararın yayımlanma süreci var. Belirli bir karar veya etkileri yok.
+q11/c146	1	1	2	TCMB faiz kararlarının piyasaya etkisi doğrudan araştırmanın konusu.
+q12/c50	1	0	0	Beş yıllık koşul ilk yenilemeye uymuyor.
+q13/c52	1	0	0	Özel durum yeni malik. Soruda satış yok.
+q14/c56	1	0	0	Tutarın üst sınırı hak kazanma koşulunu yanıtlamıyor.
+q18/c67	1	0	0	İstisnalar yararlı bağlam olabilir. Bildirim süresi yok. İkinci okuma öncelikli.
+q19/c69	1	1	0	İade ve indirim ek servis koşullarına bağlanmış. Sorguda bu koşullar yok.
+q19/c70	1	0	0	Başvuru sınırı satıcıdan istenebilecek seçenekleri vermiyor.
+q20/c72	1	0	0	Laboratuvar ölçütleri ilk fark edilebilecek belirtileri vermiyor.
+q21/c73	1	0	0	Prediyabet aralığı var. Sorgulanan tanı eşiği açıkça belirtilmemiş.
+q22/c79	1	1	1	Tansiyonla ilişkiyi ele alıyor. Günlük gram sınırı eksik.
+q23/c77	1	0	0	Ölçüm tekniği, sonucun sınıflandırılmasını yanıtlamıyor.
+q24/c83	1	0	0	Reçete sıklığı tedavinin etkisini göstermiyor. İkinci okuma öncelikli.
+q26/c89	1	0	0	Ölçüm deneyimi anlatılıyor. Evde bakım ve başvuru belirtileri yok. İkinci okuma öncelikli.
+q27/c92	1	1	1	Kafein saatini değiştirme örneği bir alt ihtiyaca yanıt.
+q28/c95	1	1	1	Sıralamanın yalnızca bir kısmını veriyor.
+q29/c97	1	1	0	Ödülün kesildiği deney, sürmekte olan maaş zammının etkisinin azalmasını açıklamıyor.
+q30/c100	1	1	0	Anomik intihar örneği akraba bir kavram. Sorulan toplumsal olgunun adı verilmiyor.
+q35/c107	1	1	0	Çelişen inançlardan kaynaklanan rahatsızlığı anlatıyor. Haberi doğru bulma eğilimini açıklamıyor.
+q35/c110	1	1	0	Benzer görüşlere maruz kalmayı anlatıyor. Haberin doğruluğuna verilen hükmü açıklamıyor.
+q41/c127	1	0	0	Ayın görünüşü, tutulmanın neden her dolunayda olmadığını açıklamıyor.
+q46/c42	1	0	0	Faiz ve beklenti ilişkisi verilen tutarlar için alım gücü hesabını vermiyor.
+q47/c14	1	0	0	Borç sorununu ve ödeme önerilerini anlatıyor. Asgari ödeme aksayınca ne olacağı yok.
+q47/c36	1	1	1	Gecikmenin not üzerindeki etkisini açıklıyor. Diğer sonuçlar eksik.

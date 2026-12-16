@@ -1,7 +1,6 @@
 """Validate command - validate test data format."""
 
 from pathlib import Path
-from typing import Optional
 
 import typer
 
@@ -16,9 +15,6 @@ def validate(
     strict: bool = typer.Option(
         False, "--strict", help="Enable strict validation (fail on warnings)"
     ),
-    report: Optional[Path] = typer.Option(
-        None, "--report", "-r", help="Save validation report to HTML file"
-    ),
 ):
     """Validate test data format and schema.
 
@@ -28,9 +24,6 @@ def validate(
 
         # Strict mode (fail on warnings)
         semeval validate test_data.json --strict
-
-        # Generate HTML report
-        semeval validate test_data.json --report validation_report.html
     """
     try:
         console.print(f"\n🔍 Validating: [cyan]{data}[/cyan]\n")
@@ -108,12 +101,6 @@ def validate(
                 error("Validation failed due to warnings (strict mode enabled)")
                 raise typer.Exit(code=1)
 
-        # Generate report if requested
-        if report:
-            console.print(f"\n📄 Generating validation report: [cyan]{report}[/cyan]")
-            # TODO: Implement HTML report generation
-            warning("HTML report generation not yet implemented")
-
         # Final message
         console.print(
             f"\n✅ [bold green]Validation {'passed' if not warnings_found else 'passed with warnings'}[/bold green]"
@@ -122,6 +109,8 @@ def validate(
         if warnings_found and not strict:
             console.print("💡 [dim]Use --strict to treat warnings as errors[/dim]")
 
+    except typer.Exit:
+        raise
     except DataValidationError as e:
         error(f"Validation failed: {e.message}")
         if e.errors:

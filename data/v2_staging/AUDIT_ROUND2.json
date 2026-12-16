@@ -1,0 +1,278 @@
+{
+  "triplet_findings": [
+    {
+      "id": "SET (tf40, tf47, tf56, tf59, tf64, tf66, tf67, tf81, tf88)",
+      "severity": "major",
+      "issue": "Değişen zor öğelerin 9'unda positive, anchor'ın salt kelime sırası değişmiş hali. Ayna yöntemi doğru, ama bu 9 öğede ters yönde yeni bir yüzeysel ipucu açıyor: positive'in kelime torbası anchor'la birebir aynı, negative ise bir token farklı. Bu nedenle 'zor' alt kümesinin doğruluğu şişer. Öğe bazında öneriler aşağıda. Set geneli için ölçüm (kelime Jaccard'ı): zor 72 öğede positive'in örtüşmesi 25 öğede negative'den yüksek, 13 öğede eşit, 34 öğede düşük. Yani set düzeyinde artık tek yönlü bir ipucu yok; sorun yalnızca permütasyon öğelerinde.",
+      "proposed": {}
+    },
+    {
+      "id": "tf40",
+      "severity": "minor",
+      "issue": "Positive, anchor'daki kelimelerin yalnızca yer değiştirmiş hali (aynı kelime torbası). Anlam korunuyor ama öğe artık 'kelime örtüşmesi yüksek olan positive'tir' ipucuyla çözülüyor; çoğu modelde sim(anchor, positive) yaklaşık 0,98-0,99 çıkacağı için öğe fiilen kolaylaşıyor, 'zor' etiketini hak etmiyor ve söz dizimi göreviyle çakışıyor. Önerilen: negative ile simetrik, tek kelimelik eş anlamlı değişim.",
+      "proposed": {
+        "positive": "Sulh ceza hâkimliği, müdafinin tutukluluğa itirazını yerinde buldu."
+      }
+    },
+    {
+      "id": "tf47",
+      "severity": "minor",
+      "issue": "Positive, anchor'daki kelimelerin yalnızca yer değiştirmiş hali (aynı kelime torbası). Anlam korunuyor ama öğe artık 'kelime örtüşmesi yüksek olan positive'tir' ipucuyla çözülüyor; çoğu modelde sim(anchor, positive) yaklaşık 0,98-0,99 çıkacağı için öğe fiilen kolaylaşıyor, 'zor' etiketini hak etmiyor ve söz dizimi göreviyle çakışıyor. Önerilen: negative ile simetrik, tek kelimelik eş anlamlı değişim. Ayrıca 'son anket' öne alınınca vurgu 'diğer anketler gösterebilir' yönüne hafifçe kayıyor.",
+      "proposed": {
+        "positive": "Son anket, gençlerin politikaya ilgisinin arttığını göstermiyor."
+      }
+    },
+    {
+      "id": "tf56",
+      "severity": "minor",
+      "issue": "Positive, anchor'daki kelimelerin yalnızca yer değiştirmiş hali (aynı kelime torbası). Anlam korunuyor ama öğe artık 'kelime örtüşmesi yüksek olan positive'tir' ipucuyla çözülüyor; çoğu modelde sim(anchor, positive) yaklaşık 0,98-0,99 çıkacağı için öğe fiilen kolaylaşıyor, 'zor' etiketini hak etmiyor ve söz dizimi göreviyle çakışıyor. Önerilen: negative ile simetrik, tek kelimelik eş anlamlı değişim.",
+      "proposed": {
+        "positive": "Osmanlılar Konstantinopolis'i 1453'te fethetti."
+      }
+    },
+    {
+      "id": "tf59",
+      "severity": "minor",
+      "issue": "Positive, anchor'daki kelimelerin yalnızca yer değiştirmiş hali (aynı kelime torbası). Anlam korunuyor ama öğe artık 'kelime örtüşmesi yüksek olan positive'tir' ipucuyla çözülüyor; çoğu modelde sim(anchor, positive) yaklaşık 0,98-0,99 çıkacağı için öğe fiilen kolaylaşıyor, 'zor' etiketini hak etmiyor ve söz dizimi göreviyle çakışıyor. Önerilen: negative ile simetrik, tek kelimelik eş anlamlı değişim.",
+      "proposed": {
+        "positive": "Grip aşılaması ekimde başlıyor."
+      }
+    },
+    {
+      "id": "tf64",
+      "severity": "minor",
+      "issue": "Positive, anchor'daki kelimelerin yalnızca yer değiştirmiş hali (aynı kelime torbası). Anlam korunuyor ama öğe artık 'kelime örtüşmesi yüksek olan positive'tir' ipucuyla çözülüyor; çoğu modelde sim(anchor, positive) yaklaşık 0,98-0,99 çıkacağı için öğe fiilen kolaylaşıyor, 'zor' etiketini hak etmiyor ve söz dizimi göreviyle çakışıyor. Önerilen: negative ile simetrik, tek kelimelik eş anlamlı değişim.",
+      "proposed": {
+        "positive": "Kiracı, aidat borcu yüzünden ev sahibini mahkemeye verdi."
+      }
+    },
+    {
+      "id": "tf66",
+      "severity": "minor",
+      "issue": "Positive, anchor'daki kelimelerin yalnızca yer değiştirmiş hali (aynı kelime torbası). Anlam korunuyor ama öğe artık 'kelime örtüşmesi yüksek olan positive'tir' ipucuyla çözülüyor; çoğu modelde sim(anchor, positive) yaklaşık 0,98-0,99 çıkacağı için öğe fiilen kolaylaşıyor, 'zor' etiketini hak etmiyor ve söz dizimi göreviyle çakışıyor. Önerilen: negative ile simetrik, tek kelimelik eş anlamlı değişim.",
+      "proposed": {
+        "positive": "Diyaliz hastası oğluna annesi böbreğini verdi."
+      }
+    },
+    {
+      "id": "tf67",
+      "severity": "minor",
+      "issue": "Positive, anchor'daki kelimelerin yalnızca yer değiştirmiş hali (aynı kelime torbası). Anlam korunuyor ama öğe artık 'kelime örtüşmesi yüksek olan positive'tir' ipucuyla çözülüyor; çoğu modelde sim(anchor, positive) yaklaşık 0,98-0,99 çıkacağı için öğe fiilen kolaylaşıyor, 'zor' etiketini hak etmiyor ve söz dizimi göreviyle çakışıyor. Önerilen: negative ile simetrik, tek kelimelik eş anlamlı değişim.",
+      "proposed": {
+        "positive": "Öğrenciler dönem sonunda hocalarını değerlendirdi."
+      }
+    },
+    {
+      "id": "tf81",
+      "severity": "minor",
+      "issue": "Positive, anchor'daki kelimelerin yalnızca yer değiştirmiş hali (aynı kelime torbası). Anlam korunuyor ama öğe artık 'kelime örtüşmesi yüksek olan positive'tir' ipucuyla çözülüyor; çoğu modelde sim(anchor, positive) yaklaşık 0,98-0,99 çıkacağı için öğe fiilen kolaylaşıyor, 'zor' etiketini hak etmiyor ve söz dizimi göreviyle çakışıyor. Önerilen: negative ile simetrik, tek kelimelik eş anlamlı değişim.",
+      "proposed": {
+        "positive": "Sanıkların hiçbiri suçlamaları kabullenmedi."
+      }
+    },
+    {
+      "id": "tf88",
+      "severity": "minor",
+      "issue": "Positive, anchor'daki kelimelerin yalnızca yer değiştirmiş hali (aynı kelime torbası). Anlam korunuyor ama öğe artık 'kelime örtüşmesi yüksek olan positive'tir' ipucuyla çözülüyor; çoğu modelde sim(anchor, positive) yaklaşık 0,98-0,99 çıkacağı için öğe fiilen kolaylaşıyor, 'zor' etiketini hak etmiyor ve söz dizimi göreviyle çakışıyor. Önerilen: negative ile simetrik, tek kelimelik eş anlamlı değişim.",
+      "proposed": {
+        "positive": "İlacı yemeklerden önce alın."
+      }
+    },
+    {
+      "id": "tf49",
+      "severity": "major",
+      "issue": "Negative'te '10' rakamı 'on' yazısına çevrilmiş. Positive ve anchor rakam kullanıyor, negative yazı. Böylece negative iki yerden farklılaşıyor (biçim ve birim), positive ise hiç farklılaşmıyor; sayı biçimi farkı tek başına ayırt ettirebilir. Bu, 'sayı' kategorisinin ölçmek istediği şeyi bulandırır. Ayrıca positive'teki '10 gün boyunca ... tedavisi başlandı' yapısı doğal değil: 'boyunca' süreyi 'başlamak' fiiline bağlıyor.",
+      "proposed": {
+        "positive": "Hastaya 10 günlük amoksisilin tedavisi başlandı.",
+        "negative": "Hastaya 10 hafta süreyle amoksisilin tedavisi başlandı."
+      }
+    },
+    {
+      "id": "tf52",
+      "severity": "major",
+      "issue": "Negative 'yirmi bir' yazıyla, anchor ve positive '12' rakamıyla yazılmış. Değer farkının yanına biçim farkı ekleniyor; model sayı değerini anlamadan da negative'i uzak bulabilir. Positive ('toplam' çıkarılmış hali) anlamca sorunsuz.",
+      "proposed": {
+        "negative": "Açılışı yapılan metro hattında toplam 21 istasyon bulunuyor."
+      }
+    },
+    {
+      "id": "tf53",
+      "severity": "major",
+      "issue": "tf52 ile aynı sorun: negative 'dokuz' yazıyla, anchor ve positive '7' rakamıyla yazılmış. Positive ('gece 7 saatten az uyumamamı') anlamca eşdeğer; düzeltme yalnızca negative'te gerekli.",
+      "proposed": {
+        "negative": "Doktor en az 9 saat uyumam gerektiğini söyledi."
+      }
+    },
+    {
+      "id": "tf115",
+      "severity": "major",
+      "issue": "Yeni negative ('Kiracı, depozitonun iadesi için ev sahibine ihtarname çekti.') ile tf122'nin negative'i ('Kiracılar, depozitonun iadesi için ev sahibine noter aracılığıyla ihtarname gönderdi.') neredeyse aynı. Bu, 'Tekrar yok' kuralını ihlal ediyor ve üretilmiş hissi veriyor. Ayrıca bu turda değişen kolay negative'lerin üçü kira ya da apartman konusunda (tf112, tf113, tf115).",
+      "proposed": {
+        "negative": "Mirasçılar, babalarından kalan tarlayı paylaşamayınca ortaklığın giderilmesi davası açtı."
+      }
+    }
+  ],
+  "retrieval_doc_findings": [
+    {
+      "doc_id": "SET (soru başlıklı açılış)",
+      "severity": "major",
+      "issue": "Yeni 161 dokümanın 32'si (%20) 'Soru? Cevap.' kalıbıyla açılıyor. Eski 144 dokümanda bu oran 5. Bu bir şablon tekrarı ve yapay hissettiriyor. Ayrıca yapısal bir ipucu oluşturuyor: korpusta soruyla açılan 37 dokümandan yalnızca 3'ü (c36, c77, c103) herhangi bir sorgu için ilgili. Embedding modelleri soru biçimli sorguları soru biçimli metinlere yaklaştırma eğiliminde olduğundan, bu çeldiriciler içerikten değil üsluptan güç alıyor. Öneri: bunların yaklaşık yarısında açılış sorusunu kaldırıp bilgiyle başlat ya da forum veya haber üslubuna çevir. Etkilenenler: c145, c158, c160, c164, c172, c173, c180, c184, c186, c194, c198, c200, c201, c206, c213, c214, c216, c220, c222, c256, c266, c269, c271, c273, c274, c277, c279, c284, c285, c287, c288, c301.",
+      "proposed": {}
+    },
+    {
+      "doc_id": "c151",
+      "severity": "minor",
+      "issue": "Olgu hatası: 27 Temmuz 2020 pazartesi. Altı haneli son kapanış 'bir gün önce' değil, bir önceki işlem günü olan 24 Temmuz cuma günü yapıldı.",
+      "proposed": {
+        "text": "Borsa İstanbul, 27 Temmuz 2020'den itibaren pay endekslerinin değerlerinden iki sıfır atıldığını duyurmuştu. Bir önceki işlem gününü altı haneli bir değerle kapatan BIST 100, yeni gösterimle dört haneli bir seviyeden işlem görmeye başladı. Kurum, değişikliğin endeksin getirisini ya da hisse fiyatlarını etkilemediğini, yalnızca gösterimi sadeleştirmeyi amaçladığını açıklamıştı. Endekse bağlı vadeli işlem sözleşmeleri de aynı tarihte yeni gösterime uyarlandı."
+      }
+    },
+    {
+      "doc_id": "c304",
+      "severity": "minor",
+      "issue": "Eksik ya da yanlış yönlendiren iki bilgi var. (1) Anayasa md. 101'e göre aday gösterme yolları üç tane: TBMM'deki parti grupları, son genel seçimde tek başına ya da birlikte geçerli oyların %5'ini aşan partiler ve en az 100 bin seçmen. Metin grup yolunu atlıyor. (2) 'Yarıdan bir fazlası' yaygın ama hatalı bir ifade; salt çoğunluk 'yarısından fazla' demek.",
+      "proposed": {
+        "text": "Cumhurbaşkanı seçiminde ilk oylamada geçerli oyların salt çoğunluğunu, yani yarısından fazlasını alan aday seçilmiş olur. Hiçbir aday bu çoğunluğa ulaşamazsa ilk oylamayı izleyen ikinci pazar günü, en çok oy alan iki aday arasında ikinci oylama yapılır ve burada en çok oyu alan aday kazanır. Türkiye'de cumhurbaşkanlığı seçimi ilk kez 2023'te ikinci tura kaldı. Aday gösterme hakkı TBMM'deki siyasi parti gruplarına, son milletvekili genel seçiminde tek başına ya da birlikte geçerli oyların yüzde 5'ini aşan partilere ve en az 100 bin seçmene tanınmıştır."
+      }
+    },
+    {
+      "doc_id": "c296",
+      "severity": "minor",
+      "issue": "Doğallık ve kopya: 'Fırat'la birleşerek Şattülarap adını alır ve Basra Körfezi'ne ulaşır' cümlesi c121'deki 'Dicle ile birleşerek Şattülarap adını alır ve Basra Körfezi'ne dökülür' cümlesinin neredeyse aynısı; şablondan üretilmiş izlenimi veriyor. Olgular doğru.",
+      "proposed": {
+        "text": "Dicle Nehri, Elazığ'daki Hazar Gölü yakınlarından doğar. Diyarbakır'ı geçtikten sonra Batman, Garzan ve Botan çaylarıyla beslenir; Cizre'nin güneyinde kısa bir bölümde Türkiye ile Suriye arasında sınır oluşturduktan sonra Irak topraklarına girer. Bağdat'ın içinden akan nehir, Irak'ın güneyinde Fırat'la buluşur; iki nehrin ortak yatağı Şattülarap üzerinden Basra Körfezi'ne ulaşır. Toplam uzunluğunun üçte birinden azı Türkiye sınırları içinde kalır. Türkiye kesimindeki en büyük yapı Ilısu Barajı'dır."
+      }
+    },
+    {
+      "doc_id": "c301",
+      "severity": "minor",
+      "issue": "Kopya ifade: 'Kiranın ... banka hesabına, açıklamasına hangi aya ait olduğu yazılarak ödenmesi' ifadesi c49'daki tavsiyenin ('banka aracılığıyla, açıklamasına hangi aya ait olduğunu yazarak') neredeyse aynısı. Olgular doğru (TBK kira sözleşmesi için şekil şartı aramaz).",
+      "proposed": {
+        "text": "Kira sözleşmesi yazılı olmak zorunda mı? Hayır, kira sözleşmesi sözlü olarak da kurulabilir; ancak ispat kolaylığı açısından yazılı yapılması tavsiye edilir. Sözleşmede tarafların kimlik bilgileri, kiralananın adresi, kira bedeli, ödeme günü, süre ve demirbaş listesi açıkça yer almalıdır. Ödemeleri elden yapmak yerine bankadan göndermek ve dekontları saklamak, ileride bir anlaşmazlık çıktığında elinizdeki en sağlam kanıt olur. Ev sahibinin kira gelirini beyan etmemesi ise onun vergisel sorunudur, sözleşmenin geçerliliğini etkilemez."
+      }
+    },
+    {
+      "doc_id": "SET (haber kapanış kalıbı)",
+      "severity": "minor",
+      "issue": "Haber tipi yeni dokümanların bir kısmı aynı 'iki taraf' kapanışıyla bitiyor: 'X ... -ken/-rken, Y ... savunuyor/belirtiyor/vurguluyor' (c181, c196, c234, c294; benzer kurgu c232 ve c242'de). Toplam 19 doküman (%12) 'belirtiyor', 'öneriyor', 'hatırlatıyor' gibi bir atıf fiiliyle bitiyor. Tek tek doğal, art arda okununca tekdüze. Birkaçının kapanışı değiştirilebilir. Kritik değil.",
+      "proposed": {}
+    }
+  ],
+  "label_decisions": [
+    {
+      "query_id": "q12",
+      "doc_id": "c181",
+      "label": 0,
+      "reason": "Soru 'bu sene' diyerek güncel durumu soruyor. c181, 1 Temmuz 2024'e kadar geçerli olan %25 sınırını anlatıyor. Setin zaman çerçevesini c48 belirliyor: bu sınırın sona erdiğini söylüyor. c181 bugün için yanlış cevap veriyor (%25); güncel kuralı (TÜFE'nin 12 aylık ortalaması) içermiyor. Yalnızca eskimiş ve konu benzeri bilgi."
+    },
+    {
+      "query_id": "q33",
+      "doc_id": "c245",
+      "label": 0,
+      "reason": "Soru şimdiki zamanda ('yüzde kaç'). c245 yalnızca eski %10 barajının tarihini anlatıyor; %7'ye indirildiğinden söz etmiyor. Okuyan kişi yanlış cevaba (%10) ulaşır. Güncel cevap c105'te."
+    },
+    {
+      "query_id": "q21",
+      "doc_id": "c208",
+      "label": 0,
+      "reason": "Soru diyabetin tanı eşiğini soruyor (%6,5). c208 ise tanı almış hastalardaki tedavi hedefini veriyor (<%7, esnek hedefte %8'e kadar). Tanı eşiğini içermiyor, hatta yanıltabilir. Klasik çeldirici."
+    },
+    {
+      "query_id": "q39",
+      "doc_id": "c297",
+      "label": 0,
+      "reason": "c297, Keban'ın Fırat üzerinde olduğunu ve gölünün Atatürk Barajı gölünden sonra geldiğini söylüyor, ama Atatürk Barajı'nın hangi nehirde olduğunu söylemiyor. Cevap yalnızca çıkarımla bulunabilir ve metin bu çıkarımı desteklemiyor."
+    },
+    {
+      "query_id": "q38",
+      "doc_id": "c259",
+      "label": 0,
+      "reason": "c259, Sakarya'nın tamamen Türkiye'de olduğunu söylüyor ama en uzun olduğunu ya da uzunluğunu söylemiyor (doğru cevap Kızılırmak). Soruyu cevaplamıyor; yanlış adaya yönlendirebilir."
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "c191",
+      "label": 0,
+      "reason": "c191, toplu işçi çıkarmada makamlara 30 gün önceden yapılacak bildirimi anlatıyor. Soru ise 4 yıllık işçiye bireysel fesihte verilecek bildirim süresini (8 hafta) soruyor. Başka bir bildirim, cevap yok."
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "c274",
+      "label": 0,
+      "reason": "Soru 'evdeysem' diyor; c274 araç kullanırken yapılacakları anlatıyor. Ev içi davranışa dair bilgi yok."
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "c275",
+      "label": 0,
+      "reason": "Soru 'deprem anında' yapılacakları soruyor; c275 'sarsıntı durduktan sonra' yapılacakları anlatıyor. Sınırda ama sorunun zaman çerçevesi açık; sarsıntı sırasındaki davranışa (çök-kapan-tutun) dair bilgi yok."
+    },
+    {
+      "query_id": "q24",
+      "doc_id": "c217",
+      "label": 0,
+      "reason": "c217 gribin antiviral tedavisini anlatıyor. Antibiyotiklerden ve neden işe yaramadıklarından hiç söz etmiyor. Cevap yalnızca dolaylı çıkarımla bulunabiliyor; konu benzerliği."
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "c217",
+      "label": 0,
+      "reason": "c217'deki risk grupları (65 yaş üstü, gebe, kronik hasta) antiviral ilaç kullanımı için verilmiş, aşı için değil. 'Antiviral ilaçlar aşının yerini tutmaz' cümlesi de aşının kime yapılacağını söylemiyor. Aşı gruplarıyla örtüşmesi tesadüfi; tuzak."
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "c196",
+      "label": 0,
+      "reason": "Soru çocuğun masrafları için aylık parayı, yani iştirak nafakasını soruyor. c196 ise eşe ödenen yoksulluk nafakasının süresini anlatıyor; çocuktan söz etmiyor."
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "c144",
+      "label": 1,
+      "reason": "q11 soru değil, bir konu sorgusu ('Enflasyon verileri ve merkez bankası politikaları'; 'merkez bankası' küçük harfle ve genel). Mevcut etiketler konusal bir eşik koyuyor (c4 = 1, enflasyonun genel etkisi). c144 bütünüyle bir merkez bankasının (Fed) faiz kararını ve politika yönlendirmesini anlatıyor; konunun bir yarısını doğrudan karşılıyor. TCMB olmadığı ve enflasyon verisi içermediği için 2 değil 1. Bu kararlar içinde güvenim en düşük olanı bu."
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "c145",
+      "label": 1,
+      "reason": "TCMB Para Politikası Kurulu'nun karar ve iletişim süreci (PPK takvimi, karar duyurusu, özet, yılda dört Enflasyon Raporu) 'merkez bankası politikaları' konusunun içinde. Kısmen ilgili."
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "c146",
+      "label": 1,
+      "reason": "TCMB faiz kararlarının etkisini inceleyen bir çalışma; konu doğrudan merkez bankası politikası. Enflasyon verisi yok, etkiyi borsa üzerinden ölçüyor. Kısmen ilgili. Not: q0 için 0 (q0 enflasyona etkiyi soruyor)."
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "c293",
+      "label": 0,
+      "reason": "c293, yanlış haberin neden daha hızlı yayıldığını açıklıyor (yenilik etkisi; yayanlar insanlar). Soru, insanların neden kendi görüşlerine uyan haberlere inandığını soruyor (doğrulama yanlılığı). Mekanizma farklı; konu benzerliği."
+    },
+    {
+      "query_id": "q31",
+      "doc_id": "c238",
+      "label": 0,
+      "reason": "c238 artı değeri ve sömürüyü anlatıyor; işçinin işine ve ürününe yabancılaşmasından söz etmiyor. Marksist kuramda iki kavram ilişkili, ama metin sorunun cevabını (ürün üzerinde mülkiyet ve denetim yokluğu, emeğin yalnızca geçim aracı olması) vermiyor. Sınırda; 0'da kaldım."
+    },
+    {
+      "query_id": "q27",
+      "doc_id": "c227",
+      "label": 0,
+      "reason": "Soru yetişkinin kendi uykusuzluğunu soruyor. c227 bir bebeğin gece uyanmalarına karşı uyku rutinini anlatıyor; yetişkine uygulanabilir bir öneri içermiyor."
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "c15",
+      "label": 1,
+      "reason": "Mevcut etiket korunmalı. Puan ölçeğini (en yüksek 1900) ve bir hesaplama etkenini (düzenli ödeme notu yükseltir) veriyor; kısmi cevap."
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "c44",
+      "label": 1,
+      "reason": "EKSİK ETİKET, 0'dan 1'e. c44, gecikmenin Kredi Kayıt Bürosu'na bildirildiğini ve notu düşürdüğünü söylüyor. Bu, c15'teki 'düzenli ödeme notu yükseltir' bilgisiyle aynı türden bir hesaplama etkeni; üstelik veri kaynağını (KKB) da adlandırıyor. Ters yönde de tutarlı: c36 (not hesaplaması) q47 için 1. İki doküman aynı bilgiyi taşıdığı için ikisi de 1 olmalı."
+    }
+  ],
+  "summary": "Triplet: değişiklik listesindeki 63 benzersiz öğenin (65 kayıt; tf86 ve tf95 iki kez değişmiş) hepsi tek tek okundu: 54 zor, 9 kolay. Positive'lerin hiçbirinde anlam kayması (kritik hata) bulunmadı. Son tf86 ('büyük kısmı ... geçti') ve tf95 ('ardından yayınlanacak'; TV için 'yayınlamak' doğru) sorunsuz. Ana sorun tasarımda: 9 positive salt kelime sırası değişikliği, bu yüzden ters yönde bir kelime örtüşmesi ipucu açıyor. tf49, tf52 ve tf53'te negative'teki sayının yazıyla verilmesi biçim farkı yaratıyor. tf115'in yeni negative'i tf122'ninkiyle neredeyse aynı. Retrieval: yeni 161 doküman (c144-c304) 48 sorguya karşı okundu. Hiçbiri bir sorguyu doğrudan cevaplamıyor. Yeni eksik etiket olarak q11 için c144, c145 ve c146'ya 1 verildi (konu sorgusu). Ayrıca eski bir doküman olan c44'e q6 için 1 verildi (c15 ile tutarlılık). Olgu hatası az: c151'de tarih ayrıntısı, c304'te eksik aday gösterme yolu. Kalan olgular denetlendi ve doğru bulundu (Keban, Yusufeli, 1915 Çanakkale Köprüsü, Vosoughi 2018, Maslow, kart limiti 2 ve 4 kat, TBK 342 ve 347, İK 27 ve 29 vb.). Doğallık genel olarak iyi: forum, haber, SSS ve akademik özet türleri karışık; gündelik dil inandırıcı. Asıl kalıp, yeni dokümanların %20'sinin soru başlığıyla açılması. Bu hem şablon gibi duruyor hem de 'soruyla açılan doküman çeldiricidir' biçiminde yapısal bir ipucu oluşturuyor. Eskimiş bilgi çiftleri (q12-c181, q33-c245) 0: setin zaman çerçevesi c48 ve c105 ile sabit ve iki doküman da bugün için yanlış rakam veriyor."
+}

@@ -1,0 +1,23 @@
+{
+ "encoder": {
+  "encoder": "SentenceTransformerEncoder",
+  "model": "bge-m3",
+  "path": "BAAI/bge-m3",
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "device": "cuda:0",
+  "dtype": "float32",
+  "max_seq_length": 512,
+  "prompts": {}
+ },
+ "python": "3.11.13",
+ "packages": {
+  "semeval": "0.1.0",
+  "torch": "2.9.0",
+  "transformers": "4.57.1",
+  "sentence-transformers": "5.1.2",
+  "numpy": "2.3.4"
+ },
+ "batch_size": 8,
+ "role": "sts",
+ "data_sha256": "d7e9cb11849b20b254642c41e79069d729d835caed76362b743ae1bdb11e612a"
+}

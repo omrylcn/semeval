@@ -8,12 +8,11 @@ using triplet tests.
 import time
 from typing import Any, Dict, List, Optional
 
-from sentence_transformers import util
-
 from ..core.schemas import SemanticSimilarityData
 from ..metrics.similarity_metrics import (
     compute_category_breakdown,
     compute_triplet_metrics,
+    cosine,
 )
 from .base import BaseTask, TaskResult
 
@@ -66,9 +65,11 @@ class SemanticSimilarity(BaseTask):
         task_data: SemanticSimilarityData,
         device: Optional[str] = None,
         verbose: bool = False,
+        batch_size: int = 32,
     ):
         """Initialize Semantic Similarity task."""
-        super().__init__(encoder, task_data, device, verbose)
+        super().__init__(encoder, task_data, device, verbose, batch_size)
+        self._item_scores: List[Dict[str, Any]] = []
 
     def get_task_name(self) -> str:
         """Return task name.
@@ -104,7 +105,8 @@ class SemanticSimilarity(BaseTask):
             anchor_texts,
             convert_to_tensor=True,
             show_progress_bar=self.verbose,
-            batch_size=32,
+            batch_size=self.batch_size,
+            role="sts",
         )
 
         self._log("Encoding positive texts...")
@@ -112,7 +114,8 @@ class SemanticSimilarity(BaseTask):
             positive_texts,
             convert_to_tensor=True,
             show_progress_bar=self.verbose,
-            batch_size=32,
+            batch_size=self.batch_size,
+            role="sts",
         )
 
         self._log("Encoding negative texts...")
@@ -120,7 +123,8 @@ class SemanticSimilarity(BaseTask):
             negative_texts,
             convert_to_tensor=True,
             show_progress_bar=self.verbose,
-            batch_size=32,
+            batch_size=self.batch_size,
+            role="sts",
         )
 
         # Compute similarities
@@ -131,11 +135,27 @@ class SemanticSimilarity(BaseTask):
         for anchor_emb, pos_emb, neg_emb in zip(
             anchor_embeddings, positive_embeddings, negative_embeddings
         ):
-            pos_sim = util.cos_sim(anchor_emb, pos_emb).item()
-            neg_sim = util.cos_sim(anchor_emb, neg_emb).item()
+            pos_sim = cosine(anchor_emb, pos_emb).item()
+            neg_sim = cosine(anchor_emb, neg_emb).item()
 
             positive_sims.append(pos_sim)
             negative_sims.append(neg_sim)
+
+        # Per-triplet records: the basis for confidence intervals,
+        # paired model comparisons and breakdowns by any tag.
+        self._item_scores = [
+            {
+                "id": t.id,
+                "category": t.category,
+                "subcategory": t.subcategory,
+                "difficulty": t.difficulty,
+                "pos_sim": pos,
+                "neg_sim": neg,
+                "margin": pos - neg,
+                "correct": bool(pos > neg),
+            }
+            for t, pos, neg in zip(triplets, positive_sims, negative_sims)
+        ]
 
         # Compute overall metrics
         self._log("Computing metrics...")
@@ -371,6 +391,7 @@ class SemanticSimilarity(BaseTask):
                 status="success",
                 metrics=metrics,
                 runtime_seconds=runtime,
+                item_scores=self._item_scores,
                 metadata={
                     "triplet_count": len(self.task_data.triplets),
                     "config": self.task_data.config.model_dump(),
@@ -470,46 +491,12 @@ class SemanticSimilarity(BaseTask):
             df_subcat = pd.DataFrame(subcat_data)
             lines.append(df_subcat.to_markdown(index=False))
 
-        # Analysis
-        lines.append("")
-        lines.append("#### Analysis")
-        lines.append("")
-
-        # Performance interpretation
-        accuracy = metrics.get("accuracy", 0)
-        if accuracy >= 0.9:
-            lines.append("- ✅ **Excellent** semantic discrimination (accuracy ≥ 90%)")
-        elif accuracy >= 0.8:
-            lines.append("- 🟢 **Good** semantic discrimination (accuracy ≥ 80%)")
-        elif accuracy >= 0.7:
-            lines.append("- 🟡 **Moderate** semantic discrimination (accuracy ≥ 70%)")
-        else:
-            lines.append("- 🔴 **Poor** semantic discrimination (accuracy < 70%)")
-
-        # Margin analysis
-        avg_margin = metrics.get("avg_margin", 0)
-        if avg_margin >= 0.3:
-            lines.append(
-                "- ✅ **Strong** separation between positive and negative examples"
-            )
-        elif avg_margin >= 0.2:
-            lines.append(
-                "- 🟢 **Good** separation between positive and negative examples"
-            )
-        elif avg_margin >= 0.1:
-            lines.append(
-                "- 🟡 **Weak** separation between positive and negative examples"
-            )
-        else:
-            lines.append(
-                "- 🔴 **Very weak** separation between positive and negative examples"
-            )
-
         # Failed triplets
-        if "failed_triplets_sample" in metrics and metrics["failed_triplets_sample"]:
-            failed_count = len(metrics["failed_triplets_sample"])
+        if metrics.get("failed_triplets_sample"):
             lines.append("")
-            lines.append(f"**Failed Triplets:** {failed_count} examples shown")
+            lines.append("**Failed triplets with the lowest margin:**")
             lines.append("")
+            for row in metrics["failed_triplets_sample"]:
+                lines.append(f"- {row['id']}: margin {row['margin']:+.4f}")
 
         return lines

@@ -1,0 +1,120 @@
+{"id": "m0", "decision": "keep", "reason": "Parayı çeken iki cümlede de konuşan kişi. Yalnız “mevduatımı” paranın da ona ait olduğunu açıkça bildiriyor. Gönderge aynı olabilir.", "tag": "iyelik_belirginleşiyor"}
+{"id": "m1", "decision": "keep", "reason": "“Kredim” kredi sahibini konuşana bağlar. İlk cümle kimin kredisinden söz edildiğini açık bırakır. Banka ve ödeme günü aynı.", "tag": "iyelik_belirginleşiyor"}
+{"id": "m2", "decision": "keep", "reason": "Borsa dilinde şirketin hissesi de hisseleri de aynı hisse senedini topluca anlatabilir. Çoğul biçim tek tek payları da düşündürebilir.", "tag": "topluluk_okuması"}
+{"id": "m3", "decision": "keep", "reason": "“Tahvil ihraç etmek” adet belirtmez. “Tahviller” birden çok tahvili açıkça gerektirir. İhraç eden ve ay sabit.", "tag": "sayı_belirginleşiyor"}
+{"id": "m4", "decision": "keep", "reason": "“Şubesinden” ödeme kanalını, “şubesinde” ödeme yerini öne çıkarır. Aynı borç ve şubeyle ödeme iki okuma için de mümkün.", "tag": "hâl_nüansı"}
+{"id": "m5", "decision": "fix", "reason": "“Borsadan para kaybetmek” kulağa yapay geliyordu. Kazançla birlikte hem bulunma hem ayrılma eki doğal. Biri ortamı, öteki kaynağı vurguluyor.", "tag": "hâl_nüansı"}
+{"id": "m6", "decision": "keep", "reason": "“Enflasyon seyri” bir ekonomi terimi olarak okunabilir. İlgi eki enflasyonu belirginleştiriyor. İzlenen gösterge iki cümlede de aynı.", "tag": "ilgi_belirlilik"}
+{"id": "m7", "decision": "keep", "reason": "“Büyüme kalitesi” ve “büyümenin kalitesi” aynı niteliği adlandırıyor. İlgi eki belirli bir büyüme sürecini öne çıkarabilir.", "tag": "ilgi_belirlilik"}
+{"id": "m8", "decision": "fix", "reason": "Senet sayısı ve fiyat sayısı birlikte değişiyordu. Tek şirkette tek fiyatı korudum. “Hissesi” ikinci cümlede ilgi eki alıp fiyatın tamlayanı oluyor.", "tag": "zincirleme_tamlama"}
+{"id": "m9", "decision": "fix", "reason": "Kurum adını m6 ile aynı biçimde yazdım. “Bankası” üzerine gelen ilgi eki, aynı kurum kararını belirtili tamlamaya dönüştürüyor.", "tag": "zincirleme_tamlama"}
+{"id": "m10", "decision": "keep", "reason": "“İfadesi” tek, “ifadeleri” birden çok ifade bildirir. Tanık sayısı buradan çıkarılamaz. Duruşma ve erteleme sabit.", "tag": "sayı_değişiyor"}
+{"id": "m11", "decision": "keep", "reason": "Aynı hastanın bir sonucu ile birden çok sonucu ayrılıyor. Sonuçların alınacağı zaman aynı, sözü edilen sonuç kümesi farklı.", "tag": "sayı_değişiyor"}
+{"id": "m12", "decision": "keep", "reason": "“Aileler” saha çalışmasında görüşülen birden çok aileyi kapsıyor. Yer ve aktarım kipi korunuyor, aile sayısı değişiyor.", "tag": "sayı_değişiyor"}
+{"id": "m13", "decision": "keep", "reason": "Bir vapur seferiyle birden çok seferin iptali farklı kapsamda. Saat dilimi ve iptal nedeni korunuyor.", "tag": "sayı_değişiyor"}
+{"id": "m14", "decision": "keep", "reason": "Dosyayı alacak kişi belli. “Dosyamı” bu kişinin davayla ilişkisini de belirtiyor. “Dosyasını” aynı ilişkiyi zorunlu kılmaz.", "tag": "iyelik_belirginleşiyor"}
+{"id": "m15", "decision": "keep", "reason": "İlacı alacak kişinin ilacın kullanıcısı olması ilk cümlede yalnızca olası. “İlacım” konuşanın ilaçla bağını açık kılıyor.", "tag": "iyelik_belirginleşiyor"}
+{"id": "m16", "decision": "keep", "reason": "“Tezim” konuşanın kendi çalışmasına işaret ediyor. İlk cümle yazar belirtmiyor. Araştırmanın konusu aynı kalıyor.", "tag": "iyelik_belirginleşiyor"}
+{"id": "m17", "decision": "keep", "reason": "“Arabamın” iyeliği arabaya ekliyor. Lastiğin arabaya ait oluşu iki tarafta da aynı, araç sahibinin kimliği yalnız ikincide açık.", "tag": "iyelik_belirginleşiyor"}
+{"id": "m18", "decision": "keep", "reason": "Belirtme eki “dilekçeyi” belirli bir belgeye bağlıyor. Belirtisiz nesneyle aynı sunma olayı mümkün ama belge önceden biliniyor olmayabilir.", "tag": "nesne_belirliliği"}
+{"id": "m19", "decision": "fix", "reason": "Karşılaştırılanları iki yılın vaka sayıları olarak netleştirdim. Ayrılma ekinin yerini yönelme ekiyle birlikte “göre” alıyor.", "tag": "karşılaştırma"}
+{"id": "m20", "decision": "fix", "reason": "Ayrılma ve ilgi ekiyle aynı grubun bir bölümünden söz eden iki doğal yapı seçildi. İki tarafta da aynı niceleyici var.", "tag": "parça_bütün"}
+{"id": "m21", "decision": "fix", "reason": "“Annemle telefonla” dizisindeki art arda gelen iki “-la/-le” ekini ayırdım. “Telefonda” ve “telefonla” aynı görüşmeyi anlatıyor.", "tag": "iletişim_aracı"}
+{"id": "m22", "decision": "keep", "reason": "“Mahkemenin” belirli bir mahkemeye işaret eder. Mahkeme kararı da aynı karara gönderme yapabilir. Tebliğ zamanı ve muhataplar sabit.", "tag": "ilgi_belirlilik"}
+{"id": "m23", "decision": "keep", "reason": "İlgi eki bahçenin hangi hastaneye bağlı olduğunu bağlama dayandırıyor. Yasağın başladığı ay ve bahçeyi kapsaması değişmiyor.", "tag": "ilgi_belirlilik"}
+{"id": "m24", "decision": "fix", "reason": "“Köy nüfusu” kırsal nüfusun tamamını da anlatabilir. Tek bir köyü her iki tarafta aynı yer adıyla belirledim. Düşüş oranı ve süre sabit.", "tag": "ilgi_kapsam"}
+{"id": "m25", "decision": "keep", "reason": "“Apartmanın” belirli bir yapıyı öne çıkarıyor. Kapının kilitlendiği saat aynı, iki biçim de bağlamda aynı kapıyı gösterebilir.", "tag": "ilgi_belirlilik"}
+{"id": "m26", "decision": "keep", "reason": "“Her pazar” tekrarı sabitliyor. Geniş zamanla şimdiki zaman aynı mağazanın düzenli açılış saatini anlatıyor.", "tag": "alışkanlık"}
+{"id": "m27", "decision": "keep", "reason": "“-di” ve “-miş” geçmişteki aynı ertelemeyi sunuyor. Konuşan iki cümlede de kaynağı avukat olarak veriyor, aktarımın vurgusu değişiyor.", "tag": "bilgi_kaynağı"}
+{"id": "m28", "decision": "fix", "reason": "“Rota virüsü ishali” yerine klinikte yinelenen bir gözlemi seçtim. “Her kış” geniş ve şimdiki zamanı aynı dönemsel okumaya bağlıyor.", "tag": "alışkanlık"}
+{"id": "m29", "decision": "keep", "reason": "Kuşaklar arasındaki eğilimi bildiren geniş zaman daha genel, şimdiki zaman gözlenen örüntüye daha yakın. Göç yönü ve süre sabit.", "tag": "genelleme"}
+{"id": "m30", "decision": "fix", "reason": "Takvimi “bu perşembe” ile açıkça belirledim. “Açıklanıyor” planlı gelecek olarak okunuyor, “açıklanacak” aynı duyuruyu gelecek zamanla veriyor.", "tag": "planlı_gelecek"}
+{"id": "m31", "decision": "keep", "reason": "“Mıdır” biçimindeki bildirme eki daha resmî bir ton veriyor. İki soru da aynı üst sınırın varlığını soruyor.", "tag": "soru_üslubu"}
+{"id": "m32", "decision": "fix", "reason": "Yarım kalan “Doktorum yazdı ama” girişini tamlamaya çevirdim. İlk soru açlık koşulunu, ikincisi tüm gerekliliği sorgular. Kısa bir “hayır” farklı yorumlanabilir.", "tag": "soru_odağı"}
+{"id": "m33", "decision": "keep", "reason": "İlkinde odak “tamamı”, ikincide tüm yargı. Kısmi kayıp ikisine de olumsuz yanıt verebilir ama hangi bilginin beklendiği değişiyor.", "tag": "soru_odağı"}
+{"id": "m34", "decision": "fix", "reason": "Önceki “hızlandırıyor / hızlandırır” kip farkını kaldırdım. Yüklem aynı kaldı. “Mu / mudur” aynı etkiyi soruyor, ikincisi daha resmî ve tahmine açık.", "tag": "soru_üslubu"}
+{"id": "m35", "decision": "keep", "reason": "“İptal mi edildi” iptali başka işlemlerle karşılaştırabilir. Yüklem sonundaki “mi” tüm olayı sorgular. İptal bilgisi iki soruyu da yanıtlar.", "tag": "soru_odağı"}
+{"id": "m36", "decision": "keep", "reason": "V3’teki tek maddeyi korudum. Tamlama ve “-deki” yapısı aynı sözleşme maddesini gösteriyor. Onay verenler ve değişiklik tarihi aynı.", "tag": "tamlama_dönüşümü"}
+{"id": "m37", "decision": "fix", "reason": "Tek üniteden çoklu üniteye geçişi kaldırdım. “Ünitesinin” ve “ünitesindeki” aynı birime bağlanıyor. Doluluk oranı iki tarafta da yüzde 92.", "tag": "tamlama_dönüşümü"}
+{"id": "m38", "decision": "fix", "reason": "“Kadın” tür adı, “kadınların” burada aynı grubu belirten çoğul tamlayan. Karşılaştırılan ölçüyü her iki tarafta istihdam oranı olarak belirttim.", "tag": "topluluk_okuması"}
+{"id": "m39", "decision": "fix", "reason": "“Bayram dönüşü” ifadesini ve tekil yolu sabitledim. Artık yalnız “otoyol trafiği” ve “otoyoldaki trafik” yapıları karşılaştırılıyor.", "tag": "tamlama_dönüşümü"}
+{"id": "t0", "decision": "keep", "reason": "“Enfilasyon” söylenişe bağlı tek ünlü türemesi içeriyor. Beklentiyi aşan enflasyon hâlâ kolayca okunuyor.", "tag": "ses_1"}
+{"id": "t3", "decision": "keep", "reason": "Sekiz harf sadeleşiyor. “Düşük” tek başına üç değişim içeriyor. Fon getirisinin düşük kaldığı anlaşılıyor.", "tag": "karakter_8"}
+{"id": "t4", "decision": "fix", "reason": "“Kredi için ilk taksit” anlatımını sadeleştirdim. “Kredinin” içinde d ve i bir kez yer değiştiriyor. Ödemenin ayı açık.", "tag": "yer_değiştirme_1"}
+{"id": "t5", "decision": "keep", "reason": "“Faiizi” tek fazladan i içeriyor. Kart faizinin yeniden artıp artmadığı sorusu anlaşılır.", "tag": "ekleme_1"}
+{"id": "t6", "decision": "keep", "reason": "“Boras” sözcüğünde s ve a bir kez yer değiştiriyor. Güne yükselişle başlama ifadesi borsa okumasını destekliyor.", "tag": "yer_değiştirme_1"}
+{"id": "t7", "decision": "keep", "reason": "“Byüme” ilk ü harfini kaybetmiş. Ekonomi ve çeyrek bilgileri büyümedeki yavaşlamayı anlaşılır kılıyor.", "tag": "silme_1"}
+{"id": "t8", "decision": "keep", "reason": "“Geliiriniz” içinde i bir kez yinelenmiş. Kira koşulu ve başvurunun reddedilme olasılığı açık kalıyor.", "tag": "ekleme_1"}
+{"id": "t9", "decision": "fix", "reason": "“Altında duruyor” konum anlamına da gelebiliyordu. Altını açıkça yatırım aracı yaptım. Sekiz harf sadeleşiyor, portföydeki payı kolayca okunuyor.", "tag": "karakter_8"}
+{"id": "t10", "decision": "keep", "reason": "On iki harf sadeleşmiş. Yoğun bozulmaya rağmen çocuğun üç gündür süren ateşi ve yardım sorusu açık.", "tag": "karakter_12"}
+{"id": "t11", "decision": "keep", "reason": "Sekiz harf sadeleşiyor. “Brut maas” bağlamda çözülüyor. Brüt ve net ücret arasında seçim sorusu korunuyor.", "tag": "karakter_8"}
+{"id": "t12", "decision": "keep", "reason": "Altı harf sadeleşmiş. “Goc” kısa ama ailelerin göçü ve çocukların okula uyum sorunu bağlamdan okunuyor.", "tag": "karakter_6"}
+{"id": "t13", "decision": "keep", "reason": "Türkçe Q klavyede m→n ve u→ı iki komşu tuş hatası. “Mahkene” ve “bıldu” bağlamda çözülüyor, itirazın haklı bulunması açık.", "tag": "klavye_2"}
+{"id": "t14", "decision": "keep", "reason": "“Saattw” ve “oynıyor” iki komşu tuş hatası içeriyor. e→w ve u→ı değişimleri ölçüm saatiyle değerlerin oynadığı bilgisini örtmüyor.", "tag": "klavye_2"}
+{"id": "t15", "decision": "keep", "reason": "“Katlanfı” içindeki d→f tek komşu tuş hatası. Sürenin yaklaşık iki katına çıktığı okunuyor.", "tag": "klavye_1"}
+{"id": "t16", "decision": "keep", "reason": "“Sabsh” ve “hazırka” içinde a→s ve l→k olmak üzere iki komşu tuş hatası var. Yolculuk zamanı ve hazırlık isteği açık.", "tag": "klavye_2"}
+{"id": "t17", "decision": "keep", "reason": "“Henç” içindeki g→h tek komşu tuş hatası. Nüfus ifadesi genç seçmenleri ayırt etmeye yetiyor.", "tag": "klavye_1"}
+{"id": "t18", "decision": "keep", "reason": "“Arabuluculk” içinde bir u, “vedi” içinde bir r eksik. İki silmeye rağmen tarafların seçtiği çözüm yolu belli.", "tag": "silme_2"}
+{"id": "t19", "decision": "fix", "reason": "Uzun cümlede soruyu ayırdım. “Kulanıyorum” içindeki tek l kaybı okunuşu çok az etkiliyor. Kullanım süresi ve kutuyu bitirme sorusu sabit.", "tag": "silme_1"}
+{"id": "t20", "decision": "keep", "reason": "“Genelikle” bir l eksik yazılmış. Nitel çalışmalardaki örneklem büyüklüğü ve sıklık ifadesi anlaşılıyor.", "tag": "silme_1"}
+{"id": "t21", "decision": "keep", "reason": "“Ertelndi” tek e kaybı içeriyor. Konserin yağmur yüzünden ertelendiği anlaşılır kalıyor.", "tag": "silme_1"}
+{"id": "t22", "decision": "keep", "reason": "“Özelllikle” içinde tek fazla l var. Aşı ve söz edilen gruplar açıkça okunuyor.", "tag": "ekleme_1"}
+{"id": "t23", "decision": "keep", "reason": "“Avukkata” tek k tekrarı içeriyor. Dava öncesi danışmanın gerekip gerekmediği hâlâ açık.", "tag": "ekleme_1"}
+{"id": "t24", "decision": "keep", "reason": "“Ücretsizz” sonunda tek z tekrarı var. Hafta sonu otopark ücretine ilişkin duyumu doğrulatma amacı korunuyor.", "tag": "ekleme_1"}
+{"id": "t25", "decision": "keep", "reason": "“Olraak” içindeki a ve r bir kez yer değiştiriyor. Bireyselleşmeyle kurulan ilişki açık kalıyor.", "tag": "yer_değiştirme_1"}
+{"id": "t26", "decision": "fix", "reason": "Belirsiz çoğul özneyi kaldırdım. “Başvrudum” içinde u ile r bir kez yer değiştiriyor. Tansiyonu yükselenin acile başvurduğu belli.", "tag": "yer_değiştirme_1"}
+{"id": "t27", "decision": "keep", "reason": "“Bkeleniyor” içinde e ve k bir kez yer değiştiriyor. Kar tahmininin yeri ve zamanı okunuyor.", "tag": "yer_değiştirme_1"}
+{"id": "t28", "decision": "keep", "reason": "“Ambülans” ünlü değişimi, “dakka” ünlü düşmesi içeriyor. İki söyleyiş sapmasına rağmen ambulansın yaklaşık varış süresi açık.", "tag": "ses_2"}
+{"id": "t29", "decision": "fix", "reason": "“Bulunan / bulunuldu” tekrarını giderdim. “Yalnış” yaygın bir söyleyişe uyan tek n-l yer değiştirmesi. Duyurunun nedeni okunuyor.", "tag": "ses_1"}
+{"id": "t30", "decision": "fix", "reason": "“Sorununun” yığılmasını kaldırdım. “Herkez” s→z, “yanlız” l-n yer değiştirmesi içeriyor. İki sapmayla da yalnız yaşama yakınması anlaşılıyor.", "tag": "ses_2"}
+{"id": "t31", "decision": "keep", "reason": "“Şarzı” j→z değişimi, “heralde” tek h kaybı içeriyor. İki söyleyiş sapmasına rağmen akşama kadar ulaşılamama olasılığı açık.", "tag": "ses_2"}
+{"id": "t32", "decision": "keep", "reason": "“Çoğuda” bir boşluk kaybıyla bağlacı önceki sözcüğe birleştiriyor. Anketteki çoğunluğun görüşü anlaşılır.", "tag": "boşluk_1"}
+{"id": "t33", "decision": "keep", "reason": "“Herşey” tek boşluk kaybı. Yolculuğun koşulu, varış zamanı ve İzmir bilgisi açık kalıyor.", "tag": "boşluk_1"}
+{"id": "t34", "decision": "keep", "reason": "“Bende” ve “banada” iki ayrı bağlacın bitişik yazımı. Yüklem “bende”nin burada “ben de” olduğunu gösteriyor. Baş ağrısı anlatısı korunuyor.", "tag": "boşluk_2"}
+{"id": "t35", "decision": "keep", "reason": "“Dediki” içinde bağlaçtan önceki tek boşluk silinmiş. Avukatın dava süresine ilişkin tahmini açık.", "tag": "boşluk_1"}
+{"id": "t36", "decision": "keep", "reason": "“Açıklanacakmı” ve “ertelendimi” iki boşluk kaybı içeriyor. İki soru da seçiliyor, toplantı ve karar karışmıyor.", "tag": "boşluk_2"}
+{"id": "t37", "decision": "keep", "reason": "“İstanbul” başındaki İ küçük i olmuş. Tek değişimde nokta korunuyor ve yer adı rahatça okunuyor.", "tag": "harf_büyüklüğü_1"}
+{"id": "t38", "decision": "fix", "reason": "Altı İ harfi I olmuş. Tüm harfler hâlâ büyük. Sorunun ihbar süresiyle ilgili olduğu okunuyor. Türü “ı_i” olarak düzelttim.", "tag": "nokta_6"}
+{"id": "t39", "decision": "keep", "reason": "“Kirik”, “alçiya” ve “alinan” içinde toplam dört ı→i var. Ç ve ü korunmuş. Taburcu edilen çocuğun durumu bağlamdan anlaşılıyor.", "tag": "nokta_4"}
+{"id": "t40", "decision": "fix", "reason": "“İnsan” başında İ→I tek nokta kaybı. İki biçim de büyük harfle başlıyor. Eğitim konusu açık. Türü “ı_i” olarak düzelttim.", "tag": "nokta_1"}
+{"id": "t41", "decision": "fix", "reason": "“İzmir” başında yalnız İ→I değişiyor. Yer adı büyük harfle kalıyor ve fiyat artışının nerede olduğu belli. Türü “ı_i” olarak düzelttim.", "tag": "nokta_1"}
+{"id": "n0", "decision": "keep", "reason": "“Değil” kredi çekmenin mantıklı olduğu değerlendirmesini reddediyor. Kredi çekilip çekilmediği iki cümlede de belirtilmiyor.", "tag": "yüklem_olumsuzluğu"}
+{"id": "n1", "decision": "keep", "reason": "“-me” bugünkü yükselişi reddediyor. Endeksin düşmüş ya da sabit kalmış olması mümkün.", "tag": "eylem_olumsuzluğu"}
+{"id": "n2", "decision": "keep", "reason": "“-me” faiz düşüşünü olumsuzluyor. Oranların yükselmesi gerekmiyor.", "tag": "eylem_olumsuzluğu"}
+{"id": "n3", "decision": "keep", "reason": "“Değil” aynı yatırımın kârlılığını reddediyor. Başabaş sonuç da ikinci cümleyle uyumlu.", "tag": "yüklem_olumsuzluğu"}
+{"id": "n4", "decision": "keep", "reason": "Eylüldeki yıllık enflasyonun değişim yönü tersine dönüyor. İki ifade de sabit kalma seçeneğini dışlıyor.", "tag": "yön_karşıtlığı"}
+{"id": "n5", "decision": "keep", "reason": "Dolar ve karşılaştırılan TL yer değiştirmiyor. Aynı hafta için güçlenme ve zayıflama karşıt yönler.", "tag": "yön_karşıtlığı"}
+{"id": "n6", "decision": "keep", "reason": "Aynı yıl ve yatırımcı için kazanç ile kayıp karşılaştırılıyor. “Kaybettirdi” sıfır getiriden daha güçlü bir iddia.", "tag": "sonuç_karşıtlığı"}
+{"id": "n7", "decision": "keep", "reason": "Faizi değiştiren bankalar, kredi türü ve ay sabit. Artırma ve azaltma karşıt eylemler.", "tag": "yön_karşıtlığı"}
+{"id": "n8", "decision": "fix", "reason": "“Yükseldiği hâlde” anlamı veren “ama” yerine iki tarafta da “ve” kullandım. Enflasyon iki cümlede de artıyor. Yalnız büyümenin sürmesi ve durması karşılaştırılıyor.", "tag": "süren_duran"}
+{"id": "n9", "decision": "keep", "reason": "V3’te düzeltilen veri açıklaması ve zaman sırası aynen korundu. Borsanın yalnız hareket yönü değişiyor.", "tag": "yön_karşıtlığı"}
+{"id": "n10", "decision": "keep", "reason": "“Kabul etmedi” mahkemenin bu talebi kabul ettiğini reddeder. Talebin reddedildiği ya da karara bağlanmadığı ayrıca söylenmiyor.", "tag": "eylem_olumsuzluğu"}
+{"id": "n11", "decision": "fix", "reason": "“Hastaların çoğunda” ifadesi çoğunluk ile olumsuzluğun kapsamını karıştırabiliyordu. Tek hastada yalnız ağrının azalmasını olumsuzladım.", "tag": "eylem_olumsuzluğu"}
+{"id": "n12", "decision": "keep", "reason": "“Genellenemez” bütün topluma genelleme olanağını reddeder. Daha dar bir gruba genelleme olasılığını açık bırakır.", "tag": "yeterlik_olumsuzluğu"}
+{"id": "n13", "decision": "keep", "reason": "Valiliğin açıklama yaptığı iki tarafta da doğru kabul ediliyor. “-me” yarınki tatil kararının içeriğini değiştiriyor.", "tag": "yan_cümle_olumsuzluğu"}
+{"id": "n14", "decision": "fix", "reason": "Yazılı onayın gerekliliğini belirli bir sözleşmeye bağladım. “Gerekli değil” onay alınmasını yasaklamıyor.", "tag": "gereklilik_olumsuzluğu"}
+{"id": "n15", "decision": "keep", "reason": "İki ifadede de doktor bir bozulmadan söz ediyor. “Değil” yalnız ciddiyet değerlendirmesine bağlanıyor.", "tag": "derece_olumsuzluğu"}
+{"id": "n16", "decision": "keep", "reason": "Olumsuzluk örneklem büyüklüğünün yeterliliğini hedefliyor. İki cümlede de temsil edilecek nüfus aynı.", "tag": "yeterlilik_olumsuzluğu"}
+{"id": "n17", "decision": "keep", "reason": "Hafta sonu ziyaretçilere açık olma durumu reddediliyor. Hafta içi erişimle ilgili çıkarım gerekmiyor.", "tag": "yüklem_olumsuzluğu"}
+{"id": "n18", "decision": "keep", "reason": "Erken tahliye koşulu ve kira sözleşmesi sabit. “Var / yok” yalnız ceza şartının metinde yer alıp almadığını değiştiriyor.", "tag": "varlık"}
+{"id": "n19", "decision": "keep", "reason": "İki cümle de aynı avukata dayanıyor. Değişen, sanığın adli sicil kaydının bulunması.", "tag": "varlık"}
+{"id": "n20", "decision": "fix", "reason": "Tıbbi kayıttaki ifadeyi tırnakla ayırdım. Her iki okumada da kayda not düşülmüş, değişen yalnız bildirilen alerjinin varlığı.", "tag": "varlık"}
+{"id": "n21", "decision": "keep", "reason": "“Yok” anlamlı bir fark bulunduğunu reddediyor. Grupların bütün yanıtlarının aynı olduğunu ileri sürmüyor.", "tag": "varlık"}
+{"id": "n22", "decision": "fix", "reason": "“Hâlâ” ile “artık” önceki doluluk durumuna ilişkin farklı beklentiler taşıyordu. İkisini de kaldırdım. Yalnız boş koltuğun varlığı değişiyor.", "tag": "varlık"}
+{"id": "n23", "decision": "keep", "reason": "İlçe, saat ve nöbetçi listesine bakılması aynı. “Yok” yalnız o saatte açık bir eczane bulunmasını reddediyor.", "tag": "varlık"}
+{"id": "n24", "decision": "keep", "reason": "İki tarafta da iç iddia “hiç yan etkisi yok”. İlki bu iddianın söylenebileceğini reddediyor, ikincisi kabul ediyor. İlkinden yan etkinin kesin olduğu çıkmaz.", "tag": "çift_olumsuzluk_kip"}
+{"id": "n25", "decision": "keep", "reason": "“Suçsuz” her iki cümlede aynı nitelik. İlkinde “olmadığı” bu niteliği reddediyor, ikincisinde “olduğu” doğruluyor. Delil incelemesi sabit.", "tag": "çift_olumsuzluk_nitelik"}
+{"id": "n26", "decision": "keep", "reason": "Ödeyememe ihtimali iki tarafta da var. İlki bu ihtimalin göz ardı edilemeyeceğini, ikincisi edilebileceğini söylüyor. Fiilen ödeme yapıldığı sonucu çıkmaz.", "tag": "çift_olumsuzluk_kip"}
+{"id": "n27", "decision": "keep", "reason": "İlgisizlik iddiası sabit. “Temelsiz değil” en azından bir dayanak bırakıyor, “temelsiz” bunu reddediyor. İddianın doğru olduğu kesinleşmiyor.", "tag": "çift_olumsuzluk_değerlendirme"}
+{"id": "n28", "decision": "keep", "reason": "Belediye ilkinde itirazı reddetmemiş, ikincisinde reddetmiş. İlk okuma başvurunun beklemesiyle de uyumlu. “Reddetmek” burada tek bir fiil.", "tag": "eylem_olumsuzluğu"}
+{"id": "n29", "decision": "keep", "reason": "Sanıkların tümünün beraati ile tek birinin bile beraat etmemesi karşılaştırılıyor. Bazılarının beraati iki ucun dışında.", "tag": "tümü_hiçbiri"}
+{"id": "n30", "decision": "keep", "reason": "Bütün milletvekillerinin olumlu oyu ile hiç olumlu oy verilmemesi karşıt uçlar. Çekimser oy ikinci durumda mümkün.", "tag": "tümü_hiçbiri"}
+{"id": "n31", "decision": "keep", "reason": "Ateş düşmesi aynı hasta grubunun ilkinde tümüne, ikincisinde hiçbirine yükleniyor. İkinci ifade ateşin yükselmesini gerektirmiyor.", "tag": "tümü_hiçbiri"}
+{"id": "n32", "decision": "keep", "reason": "Karşılaştırılanlar yalnız görüşülen öğretmenler. Tümünün desteklemesi ile hiçbirinin desteklememesi ayrılıyor.", "tag": "tümü_hiçbiri"}
+{"id": "n33", "decision": "keep", "reason": "Niceleme seferlerin kalkış zamanı üzerinde. İkinci ifade tam saatinde kalkışı dışlıyor. Erken kalkış da gecikme de olası.", "tag": "her_zaman_hiçbir_zaman"}
+{"id": "n34", "decision": "keep", "reason": "Mahalle ve proje sabit. “Kimse ... değil” tek bir memnun kişi bile bulunmasını dışlıyor, “herkes” tüm mahalleyi kapsıyor.", "tag": "herkes_kimse"}
+{"id": "n35", "decision": "keep", "reason": "İlkinde faiz de kur da yükselmiş. İkincisinde ikisi de yükselmemiş. “Ne ... ne de” olumlu biçimdeki fiille iki özneyi de olumsuzluyor.", "tag": "ikisi_de_hiçbiri"}
+{"id": "n36", "decision": "keep", "reason": "“Ya ... ya da” iki kişiden birinin katılımını bildirir. “Ne ... ne de” ikisini de dışlar. İlkini kapsayıcı okuyan biri için de sıfır katılım olası değil.", "tag": "biri_hiçbiri"}
+{"id": "n37", "decision": "keep", "reason": "İlkinde iki bulgu da saptanmış, ikincisinde ikisi de saptanmamış. Muayenede saptanmama ile hastada hiç bulunmama ayrımı korunuyor.", "tag": "ikisi_de_hiçbiri"}
+{"id": "n38", "decision": "keep", "reason": "“Ancak ... bulunursa” yazılı bildirimi zorunlu kılıyor. “Bulunmasa da” bildirim olmadan da feshi mümkün kılıyor. İki tarafta da yeterlik kipi aynı, bildirim tek başına yeterli sayılmıyor.", "tag": "koşul_ve_ödünleme"}
+{"id": "n39", "decision": "keep", "reason": "Eğitim ve gelir aynı iki karşılaştırma ölçütü. İlkinde ikisinde de benzerlik var, ikincisinde ikisinde de yok. Başka ölçütlere ilişkin sonuç çıkmıyor.", "tag": "ikisi_de_hiçbiri"}

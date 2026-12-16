@@ -7,12 +7,45 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Planned
-- CLI interface for command-line evaluation
-- Parallel task execution
-- Additional encoder support (OpenAI, Cohere, custom APIs)
-- More export formats (Excel, LaTeX, HTML)
-- Web UI for interactive evaluation
+### Added
+- Model profiles (`configs/models.yaml`, `semeval.core.model_profiles`) with
+  pinned revisions, dtype and per-role prompts; `semeval eval --model <profile>`.
+  The wheel ships a copy of the profiles. A missing local model folder falls
+  back to the profile's `hf_id` at its pinned revision.
+- Run record in every saved result (`metadata.run`): encoder settings, data
+  sha256, batch size, Python and package versions.
+- Per-item scores for every task, including typo pairs, retrieval top scores
+  and grades, the rank of the first full (grade-2) answer per query, and a
+  `correct` flag for retrieval and analogies.
+- `semeval compare`: item-by-item comparison of saved results (discordant
+  counts, exact McNemar p, Wilson intervals); fails on differing data hashes
+  or item ids, warns for older files without a run record.
+- `semeval report`: Markdown or self-contained HTML report from saved results.
+- `EvaluationResult.load`, `semeval eval --batch-size`.
+
+### Changed
+- Cosine scores are computed in float32 even for float16 models; analogy
+  arithmetic is done in float32.
+- Retrieval ranks the whole corpus with one float32 cosine path (ties kept in
+  corpus order) instead of `sentence_transformers.util.semantic_search`.
+- Linguistic robustness encodes each distinct text once per run. Batch
+  composition differs from earlier versions, so float16 scores can move in the
+  last digits.
+- Fixed-threshold robustness rates are marked legacy
+  (`legacy_threshold_summary`, `legacy_*` export columns).
+- `semeval eval` exits with code 1 when a task fails.
+- `ReportGenerator` and `ModelComparator` now write the new report and paired
+  comparison.
+- Missing retrieval cutoffs are shown as `-` (or `None`) instead of 0.
+
+### Removed
+- Rating labels ("Excellent", "Good", ...), point rankings, "winner" marks and
+  recommendations from reports: the cut-offs had no basis.
+- `semeval eval --config` and `semeval validate --report` (never implemented).
+
+### Fixed
+- `from semeval.tasks import ...` as the first import failed with a circular
+  import.
 
 ---
 

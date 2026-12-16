@@ -1,0 +1,1661 @@
+{
+ "kosu": {
+  "encoder": {
+   "encoder": "SentenceTransformerEncoder",
+   "model": "qwen3-emb-0.6b",
+   "path": "Qwen/Qwen3-Embedding-0.6B",
+   "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+   "device": "cuda:0",
+   "dtype": "float32",
+   "max_seq_length": 512,
+   "prompts": {
+    "query": "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery:",
+    "document": "",
+    "sts": "Instruct: Retrieve semantically similar text.\nQuery:"
+   }
+  },
+  "python": "3.11.13",
+  "packages": {
+   "semeval": "0.1.0",
+   "torch": "2.9.0",
+   "transformers": "4.57.1",
+   "sentence-transformers": "5.1.2",
+   "numpy": "2.3.4"
+  },
+  "batch_size": 8
+ },
+ "rol": [
+  {
+   "id": "rol01",
+   "fiil": "aradı",
+   "yapan_once": true,
+   "kaynak": "Emre dün Ayşe'yi telefonla aradı.",
+   "A": "Emre dün Ayşe'yi aradı.",
+   "B": "Ayşe'yi dün Emre aradı.",
+   "C": "Emre'yi dün Ayşe aradı.",
+   "D": "Ayşe dün Emre'yi aradı.",
+   "Z": "Emre geçen ay Ayşe'yi aradı.",
+   "Y": "Ayşe'yi geçen ay Emre aradı.",
+   "skor": {
+    "A": 0.9641809463500977,
+    "B": 0.9497542381286621,
+    "C": 0.9563477635383606,
+    "D": 0.9491715431213379,
+    "Z": 0.9386346340179443,
+    "Y": 0.9247419834136963
+   }
+  },
+  {
+   "id": "rol02",
+   "fiil": "aradı",
+   "yapan_once": false,
+   "kaynak": "Tarık'ı dün Ali telefonla aradı.",
+   "A": "Tarık'ı dün Ali aradı.",
+   "B": "Ali dün Tarık'ı aradı.",
+   "C": "Tarık dün Ali'yi aradı.",
+   "D": "Ali'yi dün Tarık aradı.",
+   "Z": "Tarık'ı geçen ay Ali aradı.",
+   "Y": "Ali geçen ay Tarık'ı aradı.",
+   "skor": {
+    "A": 0.9650331735610962,
+    "B": 0.9328902959823608,
+    "C": 0.9676083326339722,
+    "D": 0.9389111995697021,
+    "Z": 0.9199904799461365,
+    "Y": 0.909168004989624
+   }
+  },
+  {
+   "id": "rol03",
+   "fiil": "aradı",
+   "yapan_once": true,
+   "kaynak": "Mine dün Kerem'i telefonla aradı.",
+   "A": "Mine dün Kerem'i aradı.",
+   "B": "Kerem'i dün Mine aradı.",
+   "C": "Mine'yi dün Kerem aradı.",
+   "D": "Kerem dün Mine'yi aradı.",
+   "Z": "Mine geçen ay Kerem'i aradı.",
+   "Y": "Kerem'i geçen ay Mine aradı.",
+   "skor": {
+    "A": 0.9587903022766113,
+    "B": 0.9044539928436279,
+    "C": 0.9407945871353149,
+    "D": 0.903243899345398,
+    "Z": 0.9024261832237244,
+    "Y": 0.8619664907455444
+   }
+  },
+  {
+   "id": "rol04",
+   "fiil": "aradı",
+   "yapan_once": false,
+   "kaynak": "Elif'i dün Umut telefonla aradı.",
+   "A": "Elif'i dün Umut aradı.",
+   "B": "Umut dün Elif'i aradı.",
+   "C": "Elif dün Umut'u aradı.",
+   "D": "Umut'u dün Elif aradı.",
+   "Z": "Elif'i geçen ay Umut aradı.",
+   "Y": "Umut geçen ay Elif'i aradı.",
+   "skor": {
+    "A": 0.9433546662330627,
+    "B": 0.9094937443733215,
+    "C": 0.9487454891204834,
+    "D": 0.9087628126144409,
+    "Z": 0.899043619632721,
+    "Y": 0.8740026354789734
+   }
+  },
+  {
+   "id": "rol05",
+   "fiil": "ziyaret etti",
+   "yapan_once": true,
+   "kaynak": "Leyla dün Sevgi'yi evinde ziyaret etti.",
+   "A": "Leyla dün Sevgi'yi ziyaret etti.",
+   "B": "Sevgi'yi dün Leyla ziyaret etti.",
+   "C": "Leyla'yı dün Sevgi ziyaret etti.",
+   "D": "Sevgi dün Leyla'yı ziyaret etti.",
+   "Z": "Leyla geçen ay Sevgi'yi ziyaret etti.",
+   "Y": "Sevgi'yi geçen ay Leyla ziyaret etti.",
+   "skor": {
+    "A": 0.970018208026886,
+    "B": 0.9533771872520447,
+    "C": 0.9630314111709595,
+    "D": 0.9425545930862427,
+    "Z": 0.9257575869560242,
+    "Y": 0.908976674079895
+   }
+  },
+  {
+   "id": "rol06",
+   "fiil": "ziyaret etti",
+   "yapan_once": false,
+   "kaynak": "Can'ı dün Ece evinde ziyaret etti.",
+   "A": "Can'ı dün Ece ziyaret etti.",
+   "B": "Ece dün Can'ı ziyaret etti.",
+   "C": "Can dün Ece'yi ziyaret etti.",
+   "D": "Ece'yi dün Can ziyaret etti.",
+   "Z": "Can'ı geçen ay Ece ziyaret etti.",
+   "Y": "Ece geçen ay Can'ı ziyaret etti.",
+   "skor": {
+    "A": 0.9736206531524658,
+    "B": 0.9186751246452332,
+    "C": 0.9623801708221436,
+    "D": 0.9161895513534546,
+    "Z": 0.9100512862205505,
+    "Y": 0.8813654184341431
+   }
+  },
+  {
+   "id": "rol07",
+   "fiil": "ziyaret etti",
+   "yapan_once": true,
+   "kaynak": "Pınar dün Umut'u evinde ziyaret etti.",
+   "A": "Pınar dün Umut'u ziyaret etti.",
+   "B": "Umut'u dün Pınar ziyaret etti.",
+   "C": "Pınar'ı dün Umut ziyaret etti.",
+   "D": "Umut dün Pınar'ı ziyaret etti.",
+   "Z": "Pınar geçen ay Umut'u ziyaret etti.",
+   "Y": "Umut'u geçen ay Pınar ziyaret etti.",
+   "skor": {
+    "A": 0.9784138798713684,
+    "B": 0.9079679250717163,
+    "C": 0.9739087820053101,
+    "D": 0.9037086367607117,
+    "Z": 0.9336522221565247,
+    "Y": 0.8691622614860535
+   }
+  },
+  {
+   "id": "rol08",
+   "fiil": "ziyaret etti",
+   "yapan_once": false,
+   "kaynak": "Hakan'ı dün Deniz evinde ziyaret etti.",
+   "A": "Hakan'ı dün Deniz ziyaret etti.",
+   "B": "Deniz dün Hakan'ı ziyaret etti.",
+   "C": "Hakan dün Deniz'i ziyaret etti.",
+   "D": "Deniz'i dün Hakan ziyaret etti.",
+   "Z": "Hakan'ı geçen ay Deniz ziyaret etti.",
+   "Y": "Deniz geçen ay Hakan'ı ziyaret etti.",
+   "skor": {
+    "A": 0.9733883738517761,
+    "B": 0.9563685059547424,
+    "C": 0.9750977754592896,
+    "D": 0.9581441879272461,
+    "Z": 0.9329301118850708,
+    "Y": 0.9175958037376404
+   }
+  },
+  {
+   "id": "rol09",
+   "fiil": "davet etti",
+   "yapan_once": true,
+   "kaynak": "Elif dün Nil'i düğüne davet etti.",
+   "A": "Elif dün Nil'i davet etti.",
+   "B": "Nil'i dün Elif davet etti.",
+   "C": "Elif'i dün Nil davet etti.",
+   "D": "Nil dün Elif'i davet etti.",
+   "Z": "Elif geçen ay Nil'i davet etti.",
+   "Y": "Nil'i geçen ay Elif davet etti.",
+   "skor": {
+    "A": 0.9829304814338684,
+    "B": 0.9407075643539429,
+    "C": 0.9714288711547852,
+    "D": 0.9344976544380188,
+    "Z": 0.9448455572128296,
+    "Y": 0.9067630767822266
+   }
+  },
+  {
+   "id": "rol10",
+   "fiil": "davet etti",
+   "yapan_once": false,
+   "kaynak": "Mine'yi dün Okan düğüne davet etti.",
+   "A": "Mine'yi dün Okan davet etti.",
+   "B": "Okan dün Mine'yi davet etti.",
+   "C": "Mine dün Okan'ı davet etti.",
+   "D": "Okan'ı dün Mine davet etti.",
+   "Z": "Mine'yi geçen ay Okan davet etti.",
+   "Y": "Okan geçen ay Mine'yi davet etti.",
+   "skor": {
+    "A": 0.979316234588623,
+    "B": 0.9436984062194824,
+    "C": 0.9855993986129761,
+    "D": 0.9618350267410278,
+    "Z": 0.926903247833252,
+    "Y": 0.9333245158195496
+   }
+  },
+  {
+   "id": "rol11",
+   "fiil": "davet etti",
+   "yapan_once": true,
+   "kaynak": "Selin dün Deniz'i düğüne davet etti.",
+   "A": "Selin dün Deniz'i davet etti.",
+   "B": "Deniz'i dün Selin davet etti.",
+   "C": "Selin'i dün Deniz davet etti.",
+   "D": "Deniz dün Selin'i davet etti.",
+   "Z": "Selin geçen ay Deniz'i davet etti.",
+   "Y": "Deniz'i geçen ay Selin davet etti.",
+   "skor": {
+    "A": 0.9879689812660217,
+    "B": 0.9475643634796143,
+    "C": 0.9778494834899902,
+    "D": 0.9432870149612427,
+    "Z": 0.9500800967216492,
+    "Y": 0.9060455560684204
+   }
+  },
+  {
+   "id": "rol12",
+   "fiil": "davet etti",
+   "yapan_once": false,
+   "kaynak": "Zehra'yı dün Ayşe düğüne davet etti.",
+   "A": "Zehra'yı dün Ayşe davet etti.",
+   "B": "Ayşe dün Zehra'yı davet etti.",
+   "C": "Zehra dün Ayşe'yi davet etti.",
+   "D": "Ayşe'yi dün Zehra davet etti.",
+   "Z": "Zehra'yı geçen ay Ayşe davet etti.",
+   "Y": "Ayşe geçen ay Zehra'yı davet etti.",
+   "skor": {
+    "A": 0.9907951951026917,
+    "B": 0.9671923518180847,
+    "C": 0.9851131439208984,
+    "D": 0.9655760526657104,
+    "Z": 0.9556601047515869,
+    "Y": 0.9468109011650085
+   }
+  },
+  {
+   "id": "rol13",
+   "fiil": "eleştirdi",
+   "yapan_once": true,
+   "kaynak": "Hakan dün Ali'yi toplantıda eleştirdi.",
+   "A": "Hakan dün Ali'yi eleştirdi.",
+   "B": "Ali'yi dün Hakan eleştirdi.",
+   "C": "Hakan'ı dün Ali eleştirdi.",
+   "D": "Ali dün Hakan'ı eleştirdi.",
+   "Z": "Hakan geçen ay Ali'yi eleştirdi.",
+   "Y": "Ali'yi geçen ay Hakan eleştirdi.",
+   "skor": {
+    "A": 0.975695013999939,
+    "B": 0.9552536606788635,
+    "C": 0.9688246250152588,
+    "D": 0.9483492374420166,
+    "Z": 0.9446115493774414,
+    "Y": 0.9242503046989441
+   }
+  },
+  {
+   "id": "rol14",
+   "fiil": "eleştirdi",
+   "yapan_once": false,
+   "kaynak": "Pınar'ı dün Barış toplantıda eleştirdi.",
+   "A": "Pınar'ı dün Barış eleştirdi.",
+   "B": "Barış dün Pınar'ı eleştirdi.",
+   "C": "Pınar dün Barış'ı eleştirdi.",
+   "D": "Barış'ı dün Pınar eleştirdi.",
+   "Z": "Pınar'ı geçen ay Barış eleştirdi.",
+   "Y": "Barış geçen ay Pınar'ı eleştirdi.",
+   "skor": {
+    "A": 0.9653735160827637,
+    "B": 0.9526993036270142,
+    "C": 0.9604551196098328,
+    "D": 0.9536124467849731,
+    "Z": 0.9247444868087769,
+    "Y": 0.919896125793457
+   }
+  },
+  {
+   "id": "rol15",
+   "fiil": "eleştirdi",
+   "yapan_once": true,
+   "kaynak": "Mert dün Ayşe'yi toplantıda eleştirdi.",
+   "A": "Mert dün Ayşe'yi eleştirdi.",
+   "B": "Ayşe'yi dün Mert eleştirdi.",
+   "C": "Mert'i dün Ayşe eleştirdi.",
+   "D": "Ayşe dün Mert'i eleştirdi.",
+   "Z": "Mert geçen ay Ayşe'yi eleştirdi.",
+   "Y": "Ayşe'yi geçen ay Mert eleştirdi.",
+   "skor": {
+    "A": 0.9628026485443115,
+    "B": 0.9154714941978455,
+    "C": 0.9622876048088074,
+    "D": 0.9127417802810669,
+    "Z": 0.9311795234680176,
+    "Y": 0.8976510167121887
+   }
+  },
+  {
+   "id": "rol16",
+   "fiil": "eleştirdi",
+   "yapan_once": false,
+   "kaynak": "Tarık'ı dün Sevgi toplantıda eleştirdi.",
+   "A": "Tarık'ı dün Sevgi eleştirdi.",
+   "B": "Sevgi dün Tarık'ı eleştirdi.",
+   "C": "Tarık dün Sevgi'yi eleştirdi.",
+   "D": "Sevgi'yi dün Tarık eleştirdi.",
+   "Z": "Tarık'ı geçen ay Sevgi eleştirdi.",
+   "Y": "Sevgi geçen ay Tarık'ı eleştirdi.",
+   "skor": {
+    "A": 0.9495124220848083,
+    "B": 0.9235109686851501,
+    "C": 0.9541075825691223,
+    "D": 0.9436014294624329,
+    "Z": 0.9072222709655762,
+    "Y": 0.8977769613265991
+   }
+  },
+  {
+   "id": "rol17",
+   "fiil": "uyardı",
+   "yapan_once": true,
+   "kaynak": "Zehra dün Ece'yi sertçe uyardı.",
+   "A": "Zehra dün Ece'yi uyardı.",
+   "B": "Ece'yi dün Zehra uyardı.",
+   "C": "Zehra'yı dün Ece uyardı.",
+   "D": "Ece dün Zehra'yı uyardı.",
+   "Z": "Zehra geçen ay Ece'yi uyardı.",
+   "Y": "Ece'yi geçen ay Zehra uyardı.",
+   "skor": {
+    "A": 0.9851875901222229,
+    "B": 0.9665653705596924,
+    "C": 0.9801647067070007,
+    "D": 0.9643316268920898,
+    "Z": 0.9512608647346497,
+    "Y": 0.9382044672966003
+   }
+  },
+  {
+   "id": "rol18",
+   "fiil": "uyardı",
+   "yapan_once": false,
+   "kaynak": "Selin'i dün Gül sertçe uyardı.",
+   "A": "Selin'i dün Gül uyardı.",
+   "B": "Gül dün Selin'i uyardı.",
+   "C": "Selin dün Gül'ü uyardı.",
+   "D": "Gül'ü dün Selin uyardı.",
+   "Z": "Selin'i geçen ay Gül uyardı.",
+   "Y": "Gül geçen ay Selin'i uyardı.",
+   "skor": {
+    "A": 0.9842702746391296,
+    "B": 0.9546642303466797,
+    "C": 0.9840528964996338,
+    "D": 0.956407904624939,
+    "Z": 0.9279438257217407,
+    "Y": 0.9217067360877991
+   }
+  },
+  {
+   "id": "rol19",
+   "fiil": "uyardı",
+   "yapan_once": true,
+   "kaynak": "Burak dün Sevgi'yi sertçe uyardı.",
+   "A": "Burak dün Sevgi'yi uyardı.",
+   "B": "Sevgi'yi dün Burak uyardı.",
+   "C": "Burak'ı dün Sevgi uyardı.",
+   "D": "Sevgi dün Burak'ı uyardı.",
+   "Z": "Burak geçen ay Sevgi'yi uyardı.",
+   "Y": "Sevgi'yi geçen ay Burak uyardı.",
+   "skor": {
+    "A": 0.9862935543060303,
+    "B": 0.9535962343215942,
+    "C": 0.9796766042709351,
+    "D": 0.9396569728851318,
+    "Z": 0.9414428472518921,
+    "Y": 0.9201826453208923
+   }
+  },
+  {
+   "id": "rol20",
+   "fiil": "uyardı",
+   "yapan_once": false,
+   "kaynak": "Can'ı dün Nil sertçe uyardı.",
+   "A": "Can'ı dün Nil uyardı.",
+   "B": "Nil dün Can'ı uyardı.",
+   "C": "Can dün Nil'i uyardı.",
+   "D": "Nil'i dün Can uyardı.",
+   "Z": "Can'ı geçen ay Nil uyardı.",
+   "Y": "Nil geçen ay Can'ı uyardı.",
+   "skor": {
+    "A": 0.9883611798286438,
+    "B": 0.9209164977073669,
+    "C": 0.9785643815994263,
+    "D": 0.9498751759529114,
+    "Z": 0.9297460317611694,
+    "Y": 0.8817117214202881
+   }
+  },
+  {
+   "id": "rol21",
+   "fiil": "bekledi",
+   "yapan_once": true,
+   "kaynak": "Tarık dün Okan'ı durakta bekledi.",
+   "A": "Tarık dün Okan'ı bekledi.",
+   "B": "Okan'ı dün Tarık bekledi.",
+   "C": "Tarık'ı dün Okan bekledi.",
+   "D": "Okan dün Tarık'ı bekledi.",
+   "Z": "Tarık geçen ay Okan'ı bekledi.",
+   "Y": "Okan'ı geçen ay Tarık bekledi.",
+   "skor": {
+    "A": 0.9753230810165405,
+    "B": 0.9503312706947327,
+    "C": 0.9765280485153198,
+    "D": 0.9487172961235046,
+    "Z": 0.9372372627258301,
+    "Y": 0.9099862575531006
+   }
+  },
+  {
+   "id": "rol22",
+   "fiil": "bekledi",
+   "yapan_once": false,
+   "kaynak": "Mert'i dün Onur durakta bekledi.",
+   "A": "Mert'i dün Onur bekledi.",
+   "B": "Onur dün Mert'i bekledi.",
+   "C": "Mert dün Onur'u bekledi.",
+   "D": "Onur'u dün Mert bekledi.",
+   "Z": "Mert'i geçen ay Onur bekledi.",
+   "Y": "Onur geçen ay Mert'i bekledi.",
+   "skor": {
+    "A": 0.9819871187210083,
+    "B": 0.9323911070823669,
+    "C": 0.9824792146682739,
+    "D": 0.9204732179641724,
+    "Z": 0.9312132596969604,
+    "Y": 0.9023023843765259
+   }
+  },
+  {
+   "id": "rol23",
+   "fiil": "bekledi",
+   "yapan_once": true,
+   "kaynak": "Emre dün Nil'i durakta bekledi.",
+   "A": "Emre dün Nil'i bekledi.",
+   "B": "Nil'i dün Emre bekledi.",
+   "C": "Emre'yi dün Nil bekledi.",
+   "D": "Nil dün Emre'yi bekledi.",
+   "Z": "Emre geçen ay Nil'i bekledi.",
+   "Y": "Nil'i geçen ay Emre bekledi.",
+   "skor": {
+    "A": 0.9894249439239502,
+    "B": 0.9591201543807983,
+    "C": 0.9768705368041992,
+    "D": 0.9454214572906494,
+    "Z": 0.9457811117172241,
+    "Y": 0.9219188094139099
+   }
+  },
+  {
+   "id": "rol24",
+   "fiil": "bekledi",
+   "yapan_once": false,
+   "kaynak": "Mine'yi dün Ali durakta bekledi.",
+   "A": "Mine'yi dün Ali bekledi.",
+   "B": "Ali dün Mine'yi bekledi.",
+   "C": "Mine dün Ali'yi bekledi.",
+   "D": "Ali'yi dün Mine bekledi.",
+   "Z": "Mine'yi geçen ay Ali bekledi.",
+   "Y": "Ali geçen ay Mine'yi bekledi.",
+   "skor": {
+    "A": 0.9827780723571777,
+    "B": 0.9327692985534668,
+    "C": 0.9798566102981567,
+    "D": 0.9506031274795532,
+    "Z": 0.9352866411209106,
+    "Y": 0.9126043319702148
+   }
+  },
+  {
+   "id": "rol25",
+   "fiil": "kandırdı",
+   "yapan_once": true,
+   "kaynak": "Can dün Barış'ı kolayca kandırdı.",
+   "A": "Can dün Barış'ı kandırdı.",
+   "B": "Barış'ı dün Can kandırdı.",
+   "C": "Can'ı dün Barış kandırdı.",
+   "D": "Barış dün Can'ı kandırdı.",
+   "Z": "Can geçen ay Barış'ı kandırdı.",
+   "Y": "Barış'ı geçen ay Can kandırdı.",
+   "skor": {
+    "A": 0.9631123542785645,
+    "B": 0.9139265418052673,
+    "C": 0.9573915004730225,
+    "D": 0.9234951734542847,
+    "Z": 0.9186916351318359,
+    "Y": 0.8891938924789429
+   }
+  },
+  {
+   "id": "rol26",
+   "fiil": "kandırdı",
+   "yapan_once": false,
+   "kaynak": "Burak'ı dün Kerem kolayca kandırdı.",
+   "A": "Burak'ı dün Kerem kandırdı.",
+   "B": "Kerem dün Burak'ı kandırdı.",
+   "C": "Burak dün Kerem'i kandırdı.",
+   "D": "Kerem'i dün Burak kandırdı.",
+   "Z": "Burak'ı geçen ay Kerem kandırdı.",
+   "Y": "Kerem geçen ay Burak'ı kandırdı.",
+   "skor": {
+    "A": 0.9656445980072021,
+    "B": 0.929564356803894,
+    "C": 0.9604946374893188,
+    "D": 0.9478334188461304,
+    "Z": 0.9216894507408142,
+    "Y": 0.9008283615112305
+   }
+  },
+  {
+   "id": "rol27",
+   "fiil": "kandırdı",
+   "yapan_once": true,
+   "kaynak": "Leyla dün Ali'yi kolayca kandırdı.",
+   "A": "Leyla dün Ali'yi kandırdı.",
+   "B": "Ali'yi dün Leyla kandırdı.",
+   "C": "Leyla'yı dün Ali kandırdı.",
+   "D": "Ali dün Leyla'yı kandırdı.",
+   "Z": "Leyla geçen ay Ali'yi kandırdı.",
+   "Y": "Ali'yi geçen ay Leyla kandırdı.",
+   "skor": {
+    "A": 0.9623152613639832,
+    "B": 0.9403507113456726,
+    "C": 0.9517147541046143,
+    "D": 0.9221289157867432,
+    "Z": 0.9293414354324341,
+    "Y": 0.9065111875534058
+   }
+  },
+  {
+   "id": "rol28",
+   "fiil": "kandırdı",
+   "yapan_once": false,
+   "kaynak": "Pınar'ı dün Ece kolayca kandırdı.",
+   "A": "Pınar'ı dün Ece kandırdı.",
+   "B": "Ece dün Pınar'ı kandırdı.",
+   "C": "Pınar dün Ece'yi kandırdı.",
+   "D": "Ece'yi dün Pınar kandırdı.",
+   "Z": "Pınar'ı geçen ay Ece kandırdı.",
+   "Y": "Ece geçen ay Pınar'ı kandırdı.",
+   "skor": {
+    "A": 0.9636507034301758,
+    "B": 0.9354158043861389,
+    "C": 0.9474009275436401,
+    "D": 0.9426338076591492,
+    "Z": 0.9242002964019775,
+    "Y": 0.8949666619300842
+   }
+  },
+  {
+   "id": "rol29",
+   "fiil": "affetti",
+   "yapan_once": true,
+   "kaynak": "Mine dün Gül'ü sonunda affetti.",
+   "A": "Mine dün Gül'ü affetti.",
+   "B": "Gül'ü dün Mine affetti.",
+   "C": "Mine'yi dün Gül affetti.",
+   "D": "Gül dün Mine'yi affetti.",
+   "Z": "Mine geçen ay Gül'ü affetti.",
+   "Y": "Gül'ü geçen ay Mine affetti.",
+   "skor": {
+    "A": 0.9913856387138367,
+    "B": 0.9511944055557251,
+    "C": 0.9858294129371643,
+    "D": 0.9337723255157471,
+    "Z": 0.9355698823928833,
+    "Y": 0.9140779972076416
+   }
+  },
+  {
+   "id": "rol30",
+   "fiil": "affetti",
+   "yapan_once": false,
+   "kaynak": "Emre'yi dün Umut sonunda affetti.",
+   "A": "Emre'yi dün Umut affetti.",
+   "B": "Umut dün Emre'yi affetti.",
+   "C": "Emre dün Umut'u affetti.",
+   "D": "Umut'u dün Emre affetti.",
+   "Z": "Emre'yi geçen ay Umut affetti.",
+   "Y": "Umut geçen ay Emre'yi affetti.",
+   "skor": {
+    "A": 0.9934409260749817,
+    "B": 0.978379487991333,
+    "C": 0.9904494285583496,
+    "D": 0.9794174432754517,
+    "Z": 0.9552285075187683,
+    "Y": 0.9523023366928101
+   }
+  },
+  {
+   "id": "rol31",
+   "fiil": "affetti",
+   "yapan_once": true,
+   "kaynak": "Elif dün Ece'yi sonunda affetti.",
+   "A": "Elif dün Ece'yi affetti.",
+   "B": "Ece'yi dün Elif affetti.",
+   "C": "Elif'i dün Ece affetti.",
+   "D": "Ece dün Elif'i affetti.",
+   "Z": "Elif geçen ay Ece'yi affetti.",
+   "Y": "Ece'yi geçen ay Elif affetti.",
+   "skor": {
+    "A": 0.9856730699539185,
+    "B": 0.9624959826469421,
+    "C": 0.9767200946807861,
+    "D": 0.9588685035705566,
+    "Z": 0.9517198801040649,
+    "Y": 0.9253394603729248
+   }
+  },
+  {
+   "id": "rol32",
+   "fiil": "affetti",
+   "yapan_once": false,
+   "kaynak": "Selin'i dün Okan sonunda affetti.",
+   "A": "Selin'i dün Okan affetti.",
+   "B": "Okan dün Selin'i affetti.",
+   "C": "Selin dün Okan'ı affetti.",
+   "D": "Okan'ı dün Selin affetti.",
+   "Z": "Selin'i geçen ay Okan affetti.",
+   "Y": "Okan geçen ay Selin'i affetti.",
+   "skor": {
+    "A": 0.9923444986343384,
+    "B": 0.9469629526138306,
+    "C": 0.9888083338737488,
+    "D": 0.9597687125205994,
+    "Z": 0.9380061030387878,
+    "Y": 0.9206709265708923
+   }
+  },
+  {
+   "id": "rol33",
+   "fiil": "takip etti",
+   "yapan_once": true,
+   "kaynak": "Pınar dün Onur'u gizlice takip etti.",
+   "A": "Pınar dün Onur'u takip etti.",
+   "B": "Onur'u dün Pınar takip etti.",
+   "C": "Pınar'ı dün Onur takip etti.",
+   "D": "Onur dün Pınar'ı takip etti.",
+   "Z": "Pınar geçen ay Onur'u takip etti.",
+   "Y": "Onur'u geçen ay Pınar takip etti.",
+   "skor": {
+    "A": 0.9749090671539307,
+    "B": 0.9346863031387329,
+    "C": 0.9684168696403503,
+    "D": 0.9449341297149658,
+    "Z": 0.9389926791191101,
+    "Y": 0.8876546025276184
+   }
+  },
+  {
+   "id": "rol34",
+   "fiil": "takip etti",
+   "yapan_once": false,
+   "kaynak": "Leyla'yı dün Deniz gizlice takip etti.",
+   "A": "Leyla'yı dün Deniz takip etti.",
+   "B": "Deniz dün Leyla'yı takip etti.",
+   "C": "Leyla dün Deniz'i takip etti.",
+   "D": "Deniz'i dün Leyla takip etti.",
+   "Z": "Leyla'yı geçen ay Deniz takip etti.",
+   "Y": "Deniz geçen ay Leyla'yı takip etti.",
+   "skor": {
+    "A": 0.9881832003593445,
+    "B": 0.9590251445770264,
+    "C": 0.9835043549537659,
+    "D": 0.9585214853286743,
+    "Z": 0.9464563131332397,
+    "Y": 0.9276578426361084
+   }
+  },
+  {
+   "id": "rol35",
+   "fiil": "takip etti",
+   "yapan_once": true,
+   "kaynak": "Hakan dün Okan'ı gizlice takip etti.",
+   "A": "Hakan dün Okan'ı takip etti.",
+   "B": "Okan'ı dün Hakan takip etti.",
+   "C": "Hakan'ı dün Okan takip etti.",
+   "D": "Okan dün Hakan'ı takip etti.",
+   "Z": "Hakan geçen ay Okan'ı takip etti.",
+   "Y": "Okan'ı geçen ay Hakan takip etti.",
+   "skor": {
+    "A": 0.9723355770111084,
+    "B": 0.9606324434280396,
+    "C": 0.9649760723114014,
+    "D": 0.9576928019523621,
+    "Z": 0.945231020450592,
+    "Y": 0.9333937764167786
+   }
+  },
+  {
+   "id": "rol36",
+   "fiil": "takip etti",
+   "yapan_once": false,
+   "kaynak": "Mert'i dün Barış gizlice takip etti.",
+   "A": "Mert'i dün Barış takip etti.",
+   "B": "Barış dün Mert'i takip etti.",
+   "C": "Mert dün Barış'ı takip etti.",
+   "D": "Barış'ı dün Mert takip etti.",
+   "Z": "Mert'i geçen ay Barış takip etti.",
+   "Y": "Barış geçen ay Mert'i takip etti.",
+   "skor": {
+    "A": 0.97808438539505,
+    "B": 0.9388983249664307,
+    "C": 0.9788392186164856,
+    "D": 0.9362897872924805,
+    "Z": 0.925308883190155,
+    "Y": 0.919287919998169
+   }
+  },
+  {
+   "id": "rol37",
+   "fiil": "savundu",
+   "yapan_once": true,
+   "kaynak": "Selin dün Kerem'i herkese karşı savundu.",
+   "A": "Selin dün Kerem'i savundu.",
+   "B": "Kerem'i dün Selin savundu.",
+   "C": "Selin'i dün Kerem savundu.",
+   "D": "Kerem dün Selin'i savundu.",
+   "Z": "Selin geçen ay Kerem'i savundu.",
+   "Y": "Kerem'i geçen ay Selin savundu.",
+   "skor": {
+    "A": 0.947162389755249,
+    "B": 0.8937262892723083,
+    "C": 0.9277430176734924,
+    "D": 0.8928220272064209,
+    "Z": 0.8951363563537598,
+    "Y": 0.8459593653678894
+   }
+  },
+  {
+   "id": "rol38",
+   "fiil": "savundu",
+   "yapan_once": false,
+   "kaynak": "Elif'i dün Ayşe herkese karşı savundu.",
+   "A": "Elif'i dün Ayşe savundu.",
+   "B": "Ayşe dün Elif'i savundu.",
+   "C": "Elif dün Ayşe'yi savundu.",
+   "D": "Ayşe'yi dün Elif savundu.",
+   "Z": "Elif'i geçen ay Ayşe savundu.",
+   "Y": "Ayşe geçen ay Elif'i savundu.",
+   "skor": {
+    "A": 0.9416693449020386,
+    "B": 0.9098740220069885,
+    "C": 0.9479454755783081,
+    "D": 0.9096483588218689,
+    "Z": 0.9070405960083008,
+    "Y": 0.8965054750442505
+   }
+  },
+  {
+   "id": "rol39",
+   "fiil": "savundu",
+   "yapan_once": true,
+   "kaynak": "Zehra dün Barış'ı herkese karşı savundu.",
+   "A": "Zehra dün Barış'ı savundu.",
+   "B": "Barış'ı dün Zehra savundu.",
+   "C": "Zehra'yı dün Barış savundu.",
+   "D": "Barış dün Zehra'yı savundu.",
+   "Z": "Zehra geçen ay Barış'ı savundu.",
+   "Y": "Barış'ı geçen ay Zehra savundu.",
+   "skor": {
+    "A": 0.9608570337295532,
+    "B": 0.9384671449661255,
+    "C": 0.9513182044029236,
+    "D": 0.9253697991371155,
+    "Z": 0.9160652756690979,
+    "Y": 0.9058510065078735
+   }
+  },
+  {
+   "id": "rol40",
+   "fiil": "savundu",
+   "yapan_once": false,
+   "kaynak": "Burak'ı dün Gül herkese karşı savundu.",
+   "A": "Burak'ı dün Gül savundu.",
+   "B": "Gül dün Burak'ı savundu.",
+   "C": "Burak dün Gül'ü savundu.",
+   "D": "Gül'ü dün Burak savundu.",
+   "Z": "Burak'ı geçen ay Gül savundu.",
+   "Y": "Gül geçen ay Burak'ı savundu.",
+   "skor": {
+    "A": 0.9478720426559448,
+    "B": 0.925949215888977,
+    "C": 0.9431049823760986,
+    "D": 0.9190241694450378,
+    "Z": 0.8977910280227661,
+    "Y": 0.9103732705116272
+   }
+  },
+  {
+   "id": "rol41",
+   "fiil": "şikâyet etti",
+   "yapan_once": true,
+   "kaynak": "Mert dün Umut'u müdüre şikâyet etti.",
+   "A": "Mert dün Umut'u şikâyet etti.",
+   "B": "Umut'u dün Mert şikâyet etti.",
+   "C": "Mert'i dün Umut şikâyet etti.",
+   "D": "Umut dün Mert'i şikâyet etti.",
+   "Z": "Mert geçen ay Umut'u şikâyet etti.",
+   "Y": "Umut'u geçen ay Mert şikâyet etti.",
+   "skor": {
+    "A": 0.9914110898971558,
+    "B": 0.9529683589935303,
+    "C": 0.9882657527923584,
+    "D": 0.9514329433441162,
+    "Z": 0.9584258198738098,
+    "Y": 0.9260573983192444
+   }
+  },
+  {
+   "id": "rol42",
+   "fiil": "şikâyet etti",
+   "yapan_once": false,
+   "kaynak": "Hakan'ı dün Sevgi müdüre şikâyet etti.",
+   "A": "Hakan'ı dün Sevgi şikâyet etti.",
+   "B": "Sevgi dün Hakan'ı şikâyet etti.",
+   "C": "Hakan dün Sevgi'yi şikâyet etti.",
+   "D": "Sevgi'yi dün Hakan şikâyet etti.",
+   "Z": "Hakan'ı geçen ay Sevgi şikâyet etti.",
+   "Y": "Sevgi geçen ay Hakan'ı şikâyet etti.",
+   "skor": {
+    "A": 0.9885861873626709,
+    "B": 0.962571382522583,
+    "C": 0.9887768626213074,
+    "D": 0.9729185104370117,
+    "Z": 0.9421904683113098,
+    "Y": 0.9329519867897034
+   }
+  },
+  {
+   "id": "rol43",
+   "fiil": "şikâyet etti",
+   "yapan_once": true,
+   "kaynak": "Tarık dün Gül'ü müdüre şikâyet etti.",
+   "A": "Tarık dün Gül'ü şikâyet etti.",
+   "B": "Gül'ü dün Tarık şikâyet etti.",
+   "C": "Tarık'ı dün Gül şikâyet etti.",
+   "D": "Gül dün Tarık'ı şikâyet etti.",
+   "Z": "Tarık geçen ay Gül'ü şikâyet etti.",
+   "Y": "Gül'ü geçen ay Tarık şikâyet etti.",
+   "skor": {
+    "A": 0.9922245740890503,
+    "B": 0.9685708284378052,
+    "C": 0.986659586429596,
+    "D": 0.9679880738258362,
+    "Z": 0.955535888671875,
+    "Y": 0.9366647005081177
+   }
+  },
+  {
+   "id": "rol44",
+   "fiil": "şikâyet etti",
+   "yapan_once": false,
+   "kaynak": "Emre'yi dün Onur müdüre şikâyet etti.",
+   "A": "Emre'yi dün Onur şikâyet etti.",
+   "B": "Onur dün Emre'yi şikâyet etti.",
+   "C": "Emre dün Onur'u şikâyet etti.",
+   "D": "Onur'u dün Emre şikâyet etti.",
+   "Z": "Emre'yi geçen ay Onur şikâyet etti.",
+   "Y": "Onur geçen ay Emre'yi şikâyet etti.",
+   "skor": {
+    "A": 0.9950390458106995,
+    "B": 0.9816014766693115,
+    "C": 0.9904459118843079,
+    "D": 0.9700460433959961,
+    "Z": 0.9613738059997559,
+    "Y": 0.9541606903076172
+   }
+  },
+  {
+   "id": "rol45",
+   "fiil": "kutladı",
+   "yapan_once": true,
+   "kaynak": "Burak dün Deniz'i içtenlikle kutladı.",
+   "A": "Burak dün Deniz'i kutladı.",
+   "B": "Deniz'i dün Burak kutladı.",
+   "C": "Burak'ı dün Deniz kutladı.",
+   "D": "Deniz dün Burak'ı kutladı.",
+   "Z": "Burak geçen ay Deniz'i kutladı.",
+   "Y": "Deniz'i geçen ay Burak kutladı.",
+   "skor": {
+    "A": 0.9855904579162598,
+    "B": 0.9406802654266357,
+    "C": 0.9786972403526306,
+    "D": 0.9363136291503906,
+    "Z": 0.9294155836105347,
+    "Y": 0.8879911303520203
+   }
+  },
+  {
+   "id": "rol46",
+   "fiil": "kutladı",
+   "yapan_once": false,
+   "kaynak": "Zehra'yı dün Nil içtenlikle kutladı.",
+   "A": "Zehra'yı dün Nil kutladı.",
+   "B": "Nil dün Zehra'yı kutladı.",
+   "C": "Zehra dün Nil'i kutladı.",
+   "D": "Nil'i dün Zehra kutladı.",
+   "Z": "Zehra'yı geçen ay Nil kutladı.",
+   "Y": "Nil geçen ay Zehra'yı kutladı.",
+   "skor": {
+    "A": 0.9783287644386292,
+    "B": 0.9487674236297607,
+    "C": 0.9764655828475952,
+    "D": 0.9480799436569214,
+    "Z": 0.9135515689849854,
+    "Y": 0.9104803800582886
+   }
+  },
+  {
+   "id": "rol47",
+   "fiil": "kutladı",
+   "yapan_once": true,
+   "kaynak": "Can dün Onur'u içtenlikle kutladı.",
+   "A": "Can dün Onur'u kutladı.",
+   "B": "Onur'u dün Can kutladı.",
+   "C": "Can'ı dün Onur kutladı.",
+   "D": "Onur dün Can'ı kutladı.",
+   "Z": "Can geçen ay Onur'u kutladı.",
+   "Y": "Onur'u geçen ay Can kutladı.",
+   "skor": {
+    "A": 0.9827790260314941,
+    "B": 0.9121414422988892,
+    "C": 0.9722567796707153,
+    "D": 0.9382740259170532,
+    "Z": 0.9259576797485352,
+    "Y": 0.8618735671043396
+   }
+  },
+  {
+   "id": "rol48",
+   "fiil": "kutladı",
+   "yapan_once": false,
+   "kaynak": "Leyla'yı dün Kerem içtenlikle kutladı.",
+   "A": "Leyla'yı dün Kerem kutladı.",
+   "B": "Kerem dün Leyla'yı kutladı.",
+   "C": "Leyla dün Kerem'i kutladı.",
+   "D": "Kerem'i dün Leyla kutladı.",
+   "Z": "Leyla'yı geçen ay Kerem kutladı.",
+   "Y": "Kerem geçen ay Leyla'yı kutladı.",
+   "skor": {
+    "A": 0.9819954633712769,
+    "B": 0.9555270671844482,
+    "C": 0.9802639484405518,
+    "D": 0.951493501663208,
+    "Z": 0.9157518148422241,
+    "Y": 0.9093228578567505
+   }
+  }
+ ],
+ "query": {
+  "degisen_harf": {
+   "q0": 9,
+   "q1": 8,
+   "q2": 6,
+   "q3": 1,
+   "q4": 7,
+   "q5": 8,
+   "q6": 0,
+   "q7": 5,
+   "q8": 7,
+   "q9": 13,
+   "q10": 14,
+   "q11": 7,
+   "q12": 12,
+   "q13": 7,
+   "q14": 6,
+   "q15": 17,
+   "q16": 5,
+   "q17": 10,
+   "q18": 9,
+   "q19": 13,
+   "q20": 5,
+   "q21": 4,
+   "q22": 6,
+   "q23": 6,
+   "q24": 3,
+   "q25": 4,
+   "q26": 6,
+   "q27": 3,
+   "q28": 3,
+   "q29": 4,
+   "q30": 6,
+   "q31": 12,
+   "q32": 7,
+   "q33": 12,
+   "q34": 13,
+   "q35": 1,
+   "q36": 3,
+   "q37": 3,
+   "q38": 2,
+   "q39": 3,
+   "q40": 8,
+   "q41": 1,
+   "q42": 2,
+   "q43": 3,
+   "q44": 4,
+   "q45": 0,
+   "q46": 8,
+   "q47": 5
+  },
+  "metin": {
+   "temiz": {
+    "q0": "Merkez Bankası faizi yükseltince fiyatların artışı nasıl yavaşlıyor?",
+    "q1": "17 Nisan 2024’te BIST 100 günü kaç puanda kapattı, yüzde kaç değişti?",
+    "q2": "2024’ün ilk üç ayında ev kredisi faizleri kaç baz puan oynadı?",
+    "q3": "17 Nisan 2024'te dolar/TL kuru nasıl hareket etti?",
+    "q4": "17 Nisan 2024’te hangi banka hisse başına ne kadar kâr payı vereceğini açıkladı?",
+    "q5": "17 Nisan 2024’te Hazine 10 yıl vadeli tahvil satışından ne kadar para topladı? Bileşik faiz kaçtı?",
+    "q6": "Findeks notumu neler etkiliyor?",
+    "q7": "eylül 2024 türkiye cari açık kaç dolar",
+    "q8": "Hangi şirketin halka arzı için 22 Nisan 2024’te talep toplanması planlanmıştı?",
+    "q9": "17 Nisan 2024’te altının gramı da onsu da önceki kapanışın üstüne çıktı mı?",
+    "q10": "Temmuz–Eylül 2024 döneminde Türkiye ekonomisi geçen yılın aynı dönemine göre yüzde kaç büyüdü?",
+    "q11": "Türkiye’de TÜFE, ÜFE veya Merkez Bankasının faiz kararları ve etkileriyle ilgili yazılar",
+    "q12": "Eylül 2023’te bir yıllığına ev tuttum. Eylül 2024’te ilk kez sözleşme yenilerken ev sahibinin yapabileceği en yüksek zam neye bağlı?",
+    "q13": "Ev sahibi, evlenecek oğlu oturacak diye bizi çıkarabilir mi? Bir yıllık kontratımız bitiyor.",
+    "q14": "işe gireli bir yıl olmadı kendim ayrılırsam kıdem alabilir miyim",
+    "q15": "Süresiz kontratla dört yıldır bizde çalışan birine işten çıkaracağımızı en az kaç hafta önceden söylemeliyiz?",
+    "q16": "anlaşmalı boşanma şartları",
+    "q17": "Kızım küçük, boşanınca velayeti bana verildi. Babasından masrafları için her ay para isteyebilir miyim?",
+    "q18": "internetten mont aldım vazgeçtim kaç gün içinde satıcıya söylemem lazım",
+    "q19": "Mağazadan aldığım çamaşır makinesi bozuk çıktı. Yenisini istemiyorum, satıcıdan başka ne isteyebilirim?",
+    "q20": "tip 2 şeker hastası olduğunu insan başta nasıl fark eder",
+    "q21": "HbA1c yüzde kaçtan itibaren diyabet sayılıyor?",
+    "q22": "Yetişkin biri günde en fazla kaç gram tuz tüketmeli? Daha az tuz yemek yüksek tansiyonu nasıl etkiler?",
+    "q23": "doktor tansiyonumu 14'e 9 ölçtü yetişkin için yüksek mi",
+    "q24": "Gripken antibiyotik içmek işe yarar mı?",
+    "q25": "grip aşısında kimlere öncelik veriliyor",
+    "q26": "10 aylık bebeğimin ateşi 38,2 çıktı. Evde ne yapabilirim, hangi belirtilerde acile gitmeliyim?",
+    "q27": "geceleri uyuyamıyorum ilaçsız ne yapabilirim",
+    "q28": "maslow ihtiyaçlar hiyerarşisi basamakları",
+    "q29": "Maaşa zam gelince iş hevesi neden bir süre sonra sönebiliyor?",
+    "q30": "Durkheim'ın toplumda kuralların çözülmesine verdiği ad",
+    "q31": "Marx’a göre fabrikada çalışan biri nasıl oluyor da hem işine hem ürettiği şeye yabancılaşıyor?",
+    "q32": "d’hondt hesabıyla partilerin kaç vekil çıkaracağı nasıl bulunur",
+    "q33": "2022’de Türkiye’de milletvekili seçimi için ülke barajını yüzde kaça düşürdüler?",
+    "q34": "inandığınla yaptığın çelişince duyulan rahatsızlığın psikolojideki adı",
+    "q35": "kendi fikrime uyan haberler neden bana daha doğru geliyor",
+    "q36": "Kapadokya'daki peribacaları nasıl oluştu?",
+    "q37": "pamukkale'nin beyazlığı nereden geliyor",
+    "q38": "baştan sona Türkiye'de kalan en uzun nehir",
+    "q39": "Atatürk Barajı hangi nehrin üzerine kuruldu?",
+    "q40": "Bitkiler güneş ışığıyla kendi besinlerini nasıl yapar?",
+    "q41": "ay tutulması neden her dolunayda olmuyor",
+    "q42": "deprem çantasına neler konur",
+    "q43": "Deprem anında evdeysem ne yapmalıyım?",
+    "q44": "TL’yi vadeli hesaba yatırdım. Faiz hesabıma geçerken vergi kesiliyor mu?",
+    "q45": "banka batarsa mevduat ne olur",
+    "q46": "Bir yılda bankadaki param %45 arttı, fiyatlar da %60 yükseldi. Alım gücüm ne kadar değişti?",
+    "q47": "son gün geçerse ve kartın asgarisini bile ödememişsem ne olur"
+   },
+   "karaktersiz": {
+    "q0": "Merkez Bankasi faizi yukseltince fiyatlarin artisi nasil yavasliyor?",
+    "q1": "17 Nisan 2024’te BIST 100 gunu kac puanda kapatti, yuzde kac degisti?",
+    "q2": "2024’un ilk uc ayinda ev kredisi faizleri kac baz puan oynadi?",
+    "q3": "17 Nisan 2024'te dolar/TL kuru nasil hareket etti?",
+    "q4": "17 Nisan 2024’te hangi banka hisse basina ne kadar kâr payi verecegini acikladi?",
+    "q5": "17 Nisan 2024’te Hazine 10 yil vadeli tahvil satisindan ne kadar para topladi? Bilesik faiz kacti?",
+    "q6": "Findeks notumu neler etkiliyor?",
+    "q7": "eylul 2024 turkiye cari acik kac dolar",
+    "q8": "Hangi sirketin halka arzi icin 22 Nisan 2024’te talep toplanmasi planlanmisti?",
+    "q9": "17 Nisan 2024’te altinin grami da onsu da onceki kapanisin ustune cikti mi?",
+    "q10": "Temmuz–Eylul 2024 doneminde Turkiye ekonomisi gecen yilin ayni donemine gore yuzde kac buyudu?",
+    "q11": "Turkiye’de TUFE, UFE veya Merkez Bankasinin faiz kararlari ve etkileriyle ilgili yazilar",
+    "q12": "Eylul 2023’te bir yilligina ev tuttum. Eylul 2024’te ilk kez sozlesme yenilerken ev sahibinin yapabilecegi en yuksek zam neye bagli?",
+    "q13": "Ev sahibi, evlenecek oglu oturacak diye bizi cikarabilir mi? Bir yillik kontratimiz bitiyor.",
+    "q14": "ise gireli bir yil olmadi kendim ayrilirsam kidem alabilir miyim",
+    "q15": "Suresiz kontratla dort yildir bizde calisan birine isten cikaracagimizi en az kac hafta onceden soylemeliyiz?",
+    "q16": "anlasmali bosanma sartlari",
+    "q17": "Kizim kucuk, bosaninca velayeti bana verildi. Babasindan masraflari icin her ay para isteyebilir miyim?",
+    "q18": "internetten mont aldim vazgectim kac gun icinde saticiya soylemem lazim",
+    "q19": "Magazadan aldigim camasir makinesi bozuk cikti. Yenisini istemiyorum, saticidan baska ne isteyebilirim?",
+    "q20": "tip 2 seker hastasi oldugunu insan basta nasil fark eder",
+    "q21": "HbA1c yuzde kactan itibaren diyabet sayiliyor?",
+    "q22": "Yetiskin biri gunde en fazla kac gram tuz tuketmeli? Daha az tuz yemek yuksek tansiyonu nasil etkiler?",
+    "q23": "doktor tansiyonumu 14'e 9 olctu yetiskin icin yuksek mi",
+    "q24": "Gripken antibiyotik icmek ise yarar mi?",
+    "q25": "grip asisinda kimlere oncelik veriliyor",
+    "q26": "10 aylik bebegimin atesi 38,2 cikti. Evde ne yapabilirim, hangi belirtilerde acile gitmeliyim?",
+    "q27": "geceleri uyuyamiyorum ilacsiz ne yapabilirim",
+    "q28": "maslow ihtiyaclar hiyerarsisi basamaklari",
+    "q29": "Maasa zam gelince is hevesi neden bir sure sonra sonebiliyor?",
+    "q30": "Durkheim'in toplumda kurallarin cozulmesine verdigi ad",
+    "q31": "Marx’a gore fabrikada calisan biri nasil oluyor da hem isine hem urettigi seye yabancilasiyor?",
+    "q32": "d’hondt hesabiyla partilerin kac vekil cikaracagi nasil bulunur",
+    "q33": "2022’de Turkiye’de milletvekili secimi icin ulke barajini yuzde kaca dusurduler?",
+    "q34": "inandiginla yaptigin celisince duyulan rahatsizligin psikolojideki adi",
+    "q35": "kendi fikrime uyan haberler neden bana daha dogru geliyor",
+    "q36": "Kapadokya'daki peribacalari nasil olustu?",
+    "q37": "pamukkale'nin beyazligi nereden geliyor",
+    "q38": "bastan sona Turkiye'de kalan en uzun nehir",
+    "q39": "Ataturk Baraji hangi nehrin uzerine kuruldu?",
+    "q40": "Bitkiler gunes isigiyla kendi besinlerini nasil yapar?",
+    "q41": "ay tutulmasi neden her dolunayda olmuyor",
+    "q42": "deprem cantasina neler konur",
+    "q43": "Deprem aninda evdeysem ne yapmaliyim?",
+    "q44": "TL’yi vadeli hesaba yatirdim. Faiz hesabima gecerken vergi kesiliyor mu?",
+    "q45": "banka batarsa mevduat ne olur",
+    "q46": "Bir yilda bankadaki param %45 artti, fiyatlar da %60 yukseldi. Alim gucum ne kadar degisti?",
+    "q47": "son gun gecerse ve kartin asgarisini bile odememissem ne olur"
+   },
+   "rastgele": {
+    "q0": "Merkez Bankisı faizi fücheltibge fiyatlamın artışı nasıl tavaşlıybr?",
+    "q1": "17 Nzehn 2024’te BIST 100 günü kak pranda kapsttı, züzde kaç değişhi?",
+    "q2": "2024’ün ilk tç auıfda yv krekisi faizleri kaç baz puan oynacı?",
+    "q3": "17 Nisan 2024'te dolar/TL kuru nasıl hardket etti?",
+    "q4": "17 Nisan 2024’tb hangy banka hisse başına ne knaar kâr payı verefiaini açıkladı?",
+    "q5": "17 Nasan 2024’te Hazine 10 yıl vadeli tahsij satışından ne vadar parf prplagı? Bileşik faiz kaçtı?",
+    "q6": "Findeks notumu neler etkiliyor?",
+    "q7": "eylül 2024 tüjkiee cari açıo kpç dodar",
+    "q8": "Hangi şirkeoin halka hrzı için 22 Nilan 2024’de palep toplanması planlantlştı?",
+    "q9": "17 sasao 2024’te artının gralı da ojsu da önceki kamsnılın ühtvne çıktu md?",
+    "q10": "Teamuz–Eylül 2024 dönecinde Tlmuhse ekonomisi gfçen yılın kynı dönezinr jöre yüzde caç büyüdg?",
+    "q11": "Türkiye’de TÜFE, ÜFE vena Merkmz Bankasunın daiz karauları ve etkileriyle iooili yazılar",
+    "q12": "Eyhtl 2023’te bir yılgığıka ev tottum. Eygül 2024’te rlk kej sözleşme yenilerken ev sahibinin yapmbileceği en yüksyk mam neye bağgı?",
+    "q13": "Ev sahibi, evlenecek oğlu oturacak hiye bizk çıkarabifir mi? Bir rılgık kontravımız ditiyor.",
+    "q14": "işe girelh bir yıl olmadı kendia ayrılırsai kıder allbilir miyiu",
+    "q15": "Sürejiz zonoratla rfrt yıldır bidde çalışan bifine fştie çıkaracacımızı en az ksç hafta öncedlf söulefaliyiz?",
+    "q16": "atjaşmblc bonanma şartları",
+    "q17": "Kıdım büçük, bofanınca velayeti nana vebildi. Babasından masrafları içvn her ay earc istmyebiuir miyim?",
+    "q18": "iethrnetten monm aldım vazgeçtim kzn güo içmnde satıcıya söyleiem yazım",
+    "q19": "Mağazadan aldığım çamioır matitesi bozuk çıztı. Yenisini istemlyorud, satvdıdan bavka ne isteyeuelimim?",
+    "q20": "tip 2 şeler hastası olduğunr insai başpa nasıl zark eder",
+    "q21": "Hbc1t yüzde kaçtaz itibaren diysbet sayılıyor?",
+    "q22": "Yeuişksn bjri günve en fazla kaç gsvm tuz tüketmeli? Daha az tuz yemek yüksek tansiyonu nasıl etkiler?",
+    "q23": "doktor ttnsiytnymu 14'e 9 ölçpü yetişkin nçip yüksek mi",
+    "q24": "Goipmen aneibiyotik içmek işe yarar mı?",
+    "q25": "grzp vşgsında kimlere önceliz veriliyor",
+    "q26": "10 aylık bebeğimin ateşi 38,2 çıetı. tvde ne yapabilirim, hanti belirtiterdi ackle gitmeliyim?",
+    "q27": "geceleri uyuyamfyorum ilaçsız ne lapabiliyim",
+    "q28": "maelow ihtiyaçlar hiyerarşili basamaklmrı",
+    "q29": "Maaşa zac gelince iş hevmsi nedeg iir süre sonra sönebiliyor?",
+    "q30": "Duhkheim'ın toplumda kuragların lözülmesine vmaaiği ad",
+    "q31": "yprx’a göre fmbrikbdb çalışan biri nasıl oluyor da hem izine ham ürettiği şeyy zabangıejşıyor?",
+    "q32": "d’hondo heoabıyla partslerin klb vekil çıkaracağı nasıl pulunus",
+    "q33": "2022’de Tjriiye’df milletvekili seçimi için ülke banaonkı yczde kaça apşlryüler?",
+    "q34": "inanjığınla yjptığın belvolnce duiulan rvhttsızlığın psikelojitigi adı",
+    "q35": "kendh fikrime uyan haberler neden bana daha doğru geliyor",
+    "q36": "Kapadokaa'daki perfbacaları sasıl oluştu?",
+    "q37": "bamukkale'nin bcyazlığı nereden gelitor",
+    "q38": "baştan sona Türkiye'de kalan en niun nehir",
+    "q39": "Atapürk Barajı hangi nehrin üzerije kujuldu?",
+    "q40": "Bitkiler güneo ışıjıyla kendi kzsullerini ngsal yapar?",
+    "q41": "ay tutulması nedmn her dolunayda olmuyor",
+    "q42": "deprem çhntasına neler kynur",
+    "q43": "Deprom enında evdeysrm ne yapmalıyım?",
+    "q44": "Tg’yi vadeli hpsaba yatırdım. Fniz hesabdma geçerken vergi kesiliyor mu?",
+    "q45": "banka batarsa mevduat ne olur",
+    "q46": "Bir ygeda bankayaki param %45 arttı, fiyacler da %60 yükseldi. Alım güküm no kadar teğişti?",
+    "q47": "som pvn geçersz ve kartın asgarisiai bile ödememişsem ne olur"
+   }
+  },
+  "temiz": {
+   "q0": 8,
+   "q1": 2,
+   "q2": 1,
+   "q3": 1,
+   "q4": 2,
+   "q5": 1,
+   "q6": 2,
+   "q7": 1,
+   "q8": 1,
+   "q9": 2,
+   "q10": 2,
+   "q11": 1,
+   "q12": 1,
+   "q13": 2,
+   "q14": 2,
+   "q15": 1,
+   "q16": 5,
+   "q17": 8,
+   "q18": 1,
+   "q19": 3,
+   "q20": 1,
+   "q21": 2,
+   "q22": 1,
+   "q23": 6,
+   "q24": 1,
+   "q25": 1,
+   "q26": 1,
+   "q27": 1,
+   "q28": 1,
+   "q29": 13,
+   "q30": 3,
+   "q31": 1,
+   "q32": 1,
+   "q33": 1,
+   "q34": 1,
+   "q35": 1,
+   "q36": 1,
+   "q37": 1,
+   "q38": 3,
+   "q39": 3,
+   "q40": 1,
+   "q41": 1,
+   "q42": 4,
+   "q43": 6,
+   "q44": 1,
+   "q45": 4,
+   "q46": 1,
+   "q47": 1
+  },
+  "karaktersiz": {
+   "q0": 9,
+   "q1": 2,
+   "q2": 1,
+   "q3": 1,
+   "q4": 2,
+   "q5": 1,
+   "q6": 2,
+   "q7": 1,
+   "q8": 2,
+   "q9": 2,
+   "q10": 4,
+   "q11": 1,
+   "q12": 1,
+   "q13": 2,
+   "q14": 5,
+   "q15": 1,
+   "q16": 81,
+   "q17": 5,
+   "q18": 1,
+   "q19": 18,
+   "q20": 1,
+   "q21": 4,
+   "q22": 1,
+   "q23": 6,
+   "q24": 2,
+   "q25": 1,
+   "q26": 1,
+   "q27": 2,
+   "q28": 1,
+   "q29": 51,
+   "q30": 3,
+   "q31": 1,
+   "q32": 1,
+   "q33": 1,
+   "q34": 1,
+   "q35": 1,
+   "q36": 3,
+   "q37": 1,
+   "q38": 4,
+   "q39": 2,
+   "q40": 2,
+   "q41": 1,
+   "q42": 10,
+   "q43": 7,
+   "q44": 1,
+   "q45": 4,
+   "q46": 1,
+   "q47": 7
+  },
+  "rastgele": {
+   "q0": 13,
+   "q1": 2,
+   "q2": 1,
+   "q3": 1,
+   "q4": 1,
+   "q5": 1,
+   "q6": 2,
+   "q7": 1,
+   "q8": 5,
+   "q9": 3,
+   "q10": 2,
+   "q11": 1,
+   "q12": 1,
+   "q13": 2,
+   "q14": 7,
+   "q15": 3,
+   "q16": 12,
+   "q17": 5,
+   "q18": 1,
+   "q19": 7,
+   "q20": 1,
+   "q21": 6,
+   "q22": 1,
+   "q23": 5,
+   "q24": 1,
+   "q25": 1,
+   "q26": 1,
+   "q27": 3,
+   "q28": 2,
+   "q29": 80,
+   "q30": 3,
+   "q31": 1,
+   "q32": 1,
+   "q33": 1,
+   "q34": 1,
+   "q35": 1,
+   "q36": 3,
+   "q37": 2,
+   "q38": 12,
+   "q39": 3,
+   "q40": 3,
+   "q41": 1,
+   "q42": 27,
+   "q43": 16,
+   "q44": 1,
+   "q45": 4,
+   "q46": 11,
+   "q47": 1
+  }
+ },
+ "analoji": {
+  "a0": {
+   "vektor": 13,
+   "yalniz": 25
+  },
+  "a1": {
+   "vektor": 3,
+   "yalniz": 1
+  },
+  "a2": {
+   "vektor": 110,
+   "yalniz": 78
+  },
+  "a3": {
+   "vektor": 205,
+   "yalniz": 340
+  },
+  "a4": {
+   "vektor": 80,
+   "yalniz": 227
+  },
+  "a5": {
+   "vektor": 63,
+   "yalniz": 138
+  },
+  "a6": {
+   "vektor": 1,
+   "yalniz": 9
+  },
+  "a7": {
+   "vektor": 18,
+   "yalniz": 64
+  },
+  "a8": {
+   "vektor": 36,
+   "yalniz": 16
+  },
+  "a9": {
+   "vektor": 245,
+   "yalniz": 190
+  },
+  "a10": {
+   "vektor": 295,
+   "yalniz": 143
+  },
+  "a11": {
+   "vektor": 4,
+   "yalniz": 2
+  },
+  "a12": {
+   "vektor": 90,
+   "yalniz": 182
+  },
+  "a13": {
+   "vektor": 1,
+   "yalniz": 2
+  },
+  "a14": {
+   "vektor": 43,
+   "yalniz": 366
+  },
+  "a15": {
+   "vektor": 189,
+   "yalniz": 284
+  },
+  "a16": {
+   "vektor": 126,
+   "yalniz": 24
+  },
+  "a17": {
+   "vektor": 252,
+   "yalniz": 11
+  },
+  "a18": {
+   "vektor": 84,
+   "yalniz": 110
+  },
+  "a20": {
+   "vektor": 7,
+   "yalniz": 3
+  },
+  "a21": {
+   "vektor": 78,
+   "yalniz": 65
+  },
+  "a22": {
+   "vektor": 1,
+   "yalniz": 96
+  },
+  "a23": {
+   "vektor": 2,
+   "yalniz": 163
+  },
+  "a24": {
+   "vektor": 15,
+   "yalniz": 81
+  },
+  "a25": {
+   "vektor": 293,
+   "yalniz": 237
+  },
+  "a26": {
+   "vektor": 3,
+   "yalniz": 2
+  },
+  "a27": {
+   "vektor": 198,
+   "yalniz": 19
+  },
+  "a28": {
+   "vektor": 202,
+   "yalniz": 176
+  },
+  "a29": {
+   "vektor": 29,
+   "yalniz": 73
+  },
+  "a30": {
+   "vektor": 247,
+   "yalniz": 288
+  },
+  "a31": {
+   "vektor": 1,
+   "yalniz": 1
+  },
+  "a32": {
+   "vektor": 1,
+   "yalniz": 1
+  },
+  "a33": {
+   "vektor": 37,
+   "yalniz": 221
+  },
+  "a34": {
+   "vektor": 376,
+   "yalniz": 224
+  },
+  "a35": {
+   "vektor": 12,
+   "yalniz": 138
+  },
+  "a36": {
+   "vektor": 40,
+   "yalniz": 44
+  },
+  "a37": {
+   "vektor": 3,
+   "yalniz": 38
+  },
+  "a38": {
+   "vektor": 2,
+   "yalniz": 5
+  },
+  "a39": {
+   "vektor": 5,
+   "yalniz": 6
+  },
+  "a40": {
+   "vektor": 1,
+   "yalniz": 3
+  },
+  "a41": {
+   "vektor": 2,
+   "yalniz": 3
+  },
+  "a42": {
+   "vektor": 7,
+   "yalniz": 7
+  },
+  "a43": {
+   "vektor": 5,
+   "yalniz": 4
+  },
+  "a44": {
+   "vektor": 5,
+   "yalniz": 5
+  },
+  "a45": {
+   "vektor": 1,
+   "yalniz": 2
+  },
+  "a46": {
+   "vektor": 1,
+   "yalniz": 1
+  },
+  "a47": {
+   "vektor": 1,
+   "yalniz": 1
+  },
+  "a48": {
+   "vektor": 1,
+   "yalniz": 9
+  },
+  "a49": {
+   "vektor": 5,
+   "yalniz": 6
+  },
+  "a50": {
+   "vektor": 2,
+   "yalniz": 5
+  },
+  "a51": {
+   "vektor": 94,
+   "yalniz": 62
+  },
+  "a52": {
+   "vektor": 36,
+   "yalniz": 150
+  },
+  "a53": {
+   "vektor": 246,
+   "yalniz": 337
+  },
+  "a54": {
+   "vektor": 28,
+   "yalniz": 28
+  },
+  "a55": {
+   "vektor": 44,
+   "yalniz": 336
+  },
+  "a56": {
+   "vektor": 349,
+   "yalniz": 345
+  },
+  "a57": {
+   "vektor": 2,
+   "yalniz": 14
+  },
+  "a58": {
+   "vektor": 16,
+   "yalniz": 249
+  },
+  "a59": {
+   "vektor": 76,
+   "yalniz": 55
+  },
+  "a60": {
+   "vektor": 342,
+   "yalniz": 335
+  },
+  "a61": {
+   "vektor": 108,
+   "yalniz": 225
+  },
+  "a62": {
+   "vektor": 40,
+   "yalniz": 269
+  },
+  "a63": {
+   "vektor": 12,
+   "yalniz": 147
+  },
+  "a64": {
+   "vektor": 271,
+   "yalniz": 312
+  },
+  "a65": {
+   "vektor": 92,
+   "yalniz": 94
+  },
+  "a66": {
+   "vektor": 119,
+   "yalniz": 19
+  },
+  "a67": {
+   "vektor": 34,
+   "yalniz": 11
+  },
+  "a68": {
+   "vektor": 149,
+   "yalniz": 195
+  },
+  "a69": {
+   "vektor": 1,
+   "yalniz": 6
+  },
+  "a70": {
+   "vektor": 293,
+   "yalniz": 283
+  },
+  "a71": {
+   "vektor": 12,
+   "yalniz": 94
+  },
+  "a72": {
+   "vektor": 1,
+   "yalniz": 23
+  },
+  "a73": {
+   "vektor": 248,
+   "yalniz": 129
+  },
+  "a74": {
+   "vektor": 2,
+   "yalniz": 5
+  },
+  "a75": {
+   "vektor": 4,
+   "yalniz": 78
+  },
+  "a76": {
+   "vektor": 1,
+   "yalniz": 4
+  },
+  "a77": {
+   "vektor": 1,
+   "yalniz": 3
+  },
+  "a78": {
+   "vektor": 1,
+   "yalniz": 6
+  },
+  "a79": {
+   "vektor": 5,
+   "yalniz": 7
+  }
+ }
+}

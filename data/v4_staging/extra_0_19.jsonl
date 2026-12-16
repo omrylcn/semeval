@@ -1,0 +1,311 @@
+{"id": "q0/c4", "grade": 0, "reason": "Maliye politikası ve alım gücü üzerinden gidiyor. TCMB faiz artışından enflasyona etki zinciri yok."}
+{"id": "q0/c13", "grade": 0, "reason": "Konut kredisi faizindeki değişimle sınırlı. Enflasyona nasıl yansıdığı açıklanmıyor."}
+{"id": "q0/c20", "grade": 0, "reason": "Avrupa Merkez Bankası ve kur ilişkisi var, TCMB ve fiyatlar arasındaki aktarım yok."}
+{"id": "q0/c33", "grade": 0, "reason": "Rezerv veya para birimi bilgisi, politika faizindeki artışın fiyatlara etkisini açıklamıyor."}
+{"id": "q0/c42", "grade": 0, "reason": "Beklenen enflasyonun mevduat faizine yansımasını araştırıyor. Sorgudaki nedensellik ters yönde."}
+{"id": "q0/c148", "grade": 0, "reason": "Rezerv veya para birimi bilgisi, politika faizindeki artışın fiyatlara etkisini açıklamıyor."}
+{"id": "q1/c15", "grade": 0, "reason": "Sayılar endeks kapanışını veya günlük borsa değişimini ölçmüyor."}
+{"id": "q1/c19", "grade": 0, "reason": "Aynı günün piyasa bülteni farklı bir varlığı izliyor. BIST 100 değeri yok."}
+{"id": "q1/c21", "grade": 0, "reason": "Aynı günün piyasa bülteni farklı bir varlığı izliyor. BIST 100 değeri yok."}
+{"id": "q1/c24", "grade": 0, "reason": "Piyasa göstergesi BIST 100 dışında. İstenen kapanışa ilişkin veri yok."}
+{"id": "q1/c26", "grade": 0, "reason": "Piyasa göstergesi BIST 100 dışında. İstenen kapanışa ilişkin veri yok."}
+{"id": "q1/c48", "grade": 0, "reason": "Belge borsa verisi içermiyor. İstenen günün puanı ve getirisi yok."}
+{"id": "q1/c107", "grade": 0, "reason": "Belge borsa verisi içermiyor. İstenen günün puanı ve getirisi yok."}
+{"id": "q1/c146", "grade": 0, "reason": "Geçmiş yılların sektör getirisi araştırması, 17 Nisan 2024 kapanışını vermiyor."}
+{"id": "q1/c147", "grade": 0, "reason": "Bilanço düzeltmesi endeks kapanışına kanıt sağlamıyor."}
+{"id": "q1/c170", "grade": 0, "reason": "Halka arz sonrası şirket performansı BIST 100 günlük getirisiyle örtüşmüyor."}
+{"id": "q1/c203", "grade": 0, "reason": "Belge borsa verisi içermiyor. İstenen günün puanı ve getirisi yok."}
+{"id": "q1/c216", "grade": 0, "reason": "Sayılar endeks kapanışını veya günlük borsa değişimini ölçmüyor."}
+{"id": "q1/c229", "grade": 0, "reason": "Belge borsa verisi içermiyor. İstenen günün puanı ve getirisi yok."}
+{"id": "q1/c230", "grade": 0, "reason": "Belge borsa verisi içermiyor. İstenen günün puanı ve getirisi yok."}
+{"id": "q1/c245", "grade": 0, "reason": "Belge borsa verisi içermiyor. İstenen günün puanı ve getirisi yok."}
+{"id": "q1/c261", "grade": 0, "reason": "Sayılar endeks kapanışını veya günlük borsa değişimini ölçmüyor."}
+{"id": "q1/c282", "grade": 0, "reason": "Piyasa göstergesi BIST 100 dışında. İstenen kapanışa ilişkin veri yok."}
+{"id": "q1/c304", "grade": 0, "reason": "Belge borsa verisi içermiyor. İstenen günün puanı ve getirisi yok."}
+{"id": "q2/c17", "grade": 0, "reason": "İhtiyaç veya taşıt kredisi verisi konut kredisindeki değişimi vermiyor."}
+{"id": "q2/c25", "grade": 0, "reason": "Tahvil faizi konut kredisi faizi yerine kullanılamıyor."}
+{"id": "q2/c26", "grade": 0, "reason": "Tahvil faizi konut kredisi faizi yerine kullanılamıyor."}
+{"id": "q2/c27", "grade": 0, "reason": "Tahvil faizi konut kredisi faizi yerine kullanılamıyor."}
+{"id": "q2/c35", "grade": 0, "reason": "Konut talebinin faize tepkisini anlatıyor. İlk çeyrek için baz puan bilgisi yok."}
+{"id": "q2/c37", "grade": 0, "reason": "İhtiyaç veya taşıt kredisi verisi konut kredisindeki değişimi vermiyor."}
+{"id": "q2/c38", "grade": 0, "reason": "Mevduat getirisi veya kesintisi, istenen kredi türünden ayrı."}
+{"id": "q2/c40", "grade": 0, "reason": "Mevduat getirisi veya kesintisi, istenen kredi türünden ayrı."}
+{"id": "q2/c41", "grade": 0, "reason": "Mevduat getirisi veya kesintisi, istenen kredi türünden ayrı."}
+{"id": "q2/c48", "grade": 0, "reason": "Kira sözleşmesine ilişkin koşullar kredi faizinin seyrini göstermiyor."}
+{"id": "q2/c49", "grade": 0, "reason": "Kira sözleşmesine ilişkin koşullar kredi faizinin seyrini göstermiyor."}
+{"id": "q2/c141", "grade": 0, "reason": "Konut kredisini erken kapatma bedeli, faiz değişiminin ölçüsü değil."}
+{"id": "q2/c181", "grade": 0, "reason": "Kira sözleşmesine ilişkin koşullar kredi faizinin seyrini göstermiyor."}
+{"id": "q2/c192", "grade": 0, "reason": "Kira sözleşmesine ilişkin koşullar kredi faizinin seyrini göstermiyor."}
+{"id": "q2/c278", "grade": 0, "reason": "Mevduat getirisi veya kesintisi, istenen kredi türünden ayrı."}
+{"id": "q2/c280", "grade": 0, "reason": "Bankacılık haberi ilk çeyrekteki konut kredisi oranlarını vermiyor."}
+{"id": "q2/c281", "grade": 0, "reason": "Bankacılık haberi ilk çeyrekteki konut kredisi oranlarını vermiyor."}
+{"id": "q2/c283", "grade": 0, "reason": "Mevduat getirisi veya kesintisi, istenen kredi türünden ayrı."}
+{"id": "q3/c0", "grade": 0, "reason": "Merkez bankası faiz kararından 17 Nisan dolar/TL hareketi çıkarılamıyor."}
+{"id": "q3/c7", "grade": 0, "reason": "Pay piyasası bilgisi dolar/TL değişimini vermiyor."}
+{"id": "q3/c8", "grade": 0, "reason": "Pay piyasası bilgisi dolar/TL değişimini vermiyor."}
+{"id": "q3/c9", "grade": 0, "reason": "Pay piyasası bilgisi dolar/TL değişimini vermiyor."}
+{"id": "q3/c12", "grade": 0, "reason": "Pay piyasası bilgisi dolar/TL değişimini vermiyor."}
+{"id": "q3/c20", "grade": 0, "reason": "Tarih aynı ama avro/TL değerinden dolar/TL hareketi çıkarılamıyor."}
+{"id": "q3/c21", "grade": 0, "reason": "Aynı tarihte altının iki farklı birimde fiyatları var. Dolar/TL hareketi raporlanmıyor."}
+{"id": "q3/c22", "grade": 0, "reason": "Döviz hesaplarındaki toplam bakiye kur hareketini göstermiyor."}
+{"id": "q3/c24", "grade": 0, "reason": "Dolarla fiyatlanan başka bir varlığın getirisi dolar/TL değişimi sayılmıyor."}
+{"id": "q3/c26", "grade": 0, "reason": "Dolarla fiyatlanan başka bir varlığın getirisi dolar/TL değişimi sayılmıyor."}
+{"id": "q3/c130", "grade": 0, "reason": "Döviz kuru veya işlem günü bilgisi bulunmuyor."}
+{"id": "q3/c144", "grade": 0, "reason": "Merkez bankası faiz kararından 17 Nisan dolar/TL hareketi çıkarılamıyor."}
+{"id": "q3/c175", "grade": 0, "reason": "Dolarla fiyatlanan başka bir varlığın getirisi dolar/TL değişimi sayılmıyor."}
+{"id": "q3/c226", "grade": 0, "reason": "Döviz kuru veya işlem günü bilgisi bulunmuyor."}
+{"id": "q3/c282", "grade": 0, "reason": "Kasım ayı reel efektif kur endeksi günlük ikili kuru vermiyor."}
+{"id": "q4/c7", "grade": 0, "reason": "Gediz Bankası için başka tarihli hisse performansı var. Kâr payı duyurusu yok."}
+{"id": "q4/c13", "grade": 0, "reason": "Kredi ürünleriyle ilgili bilgi, bankanın temettü kararını vermiyor."}
+{"id": "q4/c14", "grade": 0, "reason": "Kredi ürünleriyle ilgili bilgi, bankanın temettü kararını vermiyor."}
+{"id": "q4/c16", "grade": 0, "reason": "Kredi ürünleriyle ilgili bilgi, bankanın temettü kararını vermiyor."}
+{"id": "q4/c17", "grade": 0, "reason": "Kredi ürünleriyle ilgili bilgi, bankanın temettü kararını vermiyor."}
+{"id": "q4/c28", "grade": 0, "reason": "Banka portföyü veya sektör verisi var. Hisse başına dağıtım açıklaması yok."}
+{"id": "q4/c37", "grade": 0, "reason": "Kredi ürünleriyle ilgili bilgi, bankanın temettü kararını vermiyor."}
+{"id": "q4/c38", "grade": 0, "reason": "Hesap ve banka işlemleri temettü duyurusunu içermiyor."}
+{"id": "q4/c39", "grade": 0, "reason": "Hesap ve banka işlemleri temettü duyurusunu içermiyor."}
+{"id": "q4/c47", "grade": 0, "reason": "Varsayımsal verim hesabında banka adı ve duyuru tarihi yer almıyor."}
+{"id": "q4/c141", "grade": 0, "reason": "Kredi ürünleriyle ilgili bilgi, bankanın temettü kararını vermiyor."}
+{"id": "q4/c164", "grade": 0, "reason": "Kredi ürünleriyle ilgili bilgi, bankanın temettü kararını vermiyor."}
+{"id": "q4/c174", "grade": 0, "reason": "Banka portföyü veya sektör verisi var. Hisse başına dağıtım açıklaması yok."}
+{"id": "q4/c277", "grade": 0, "reason": "Hesap ve banka işlemleri temettü duyurusunu içermiyor."}
+{"id": "q4/c278", "grade": 0, "reason": "Hesap ve banka işlemleri temettü duyurusunu içermiyor."}
+{"id": "q4/c279", "grade": 0, "reason": "Aracı kurum güvencesi dağıtım duyurusu içermiyor."}
+{"id": "q4/c280", "grade": 0, "reason": "Banka portföyü veya sektör verisi var. Hisse başına dağıtım açıklaması yok."}
+{"id": "q4/c281", "grade": 0, "reason": "Hesap ve banka işlemleri temettü duyurusunu içermiyor."}
+{"id": "q5/c0", "grade": 0, "reason": "Politika faizi veya fiyat göstergesi ihalenin bileşik faizini vermiyor."}
+{"id": "q5/c1", "grade": 0, "reason": "Politika faizi veya fiyat göstergesi ihalenin bileşik faizini vermiyor."}
+{"id": "q5/c8", "grade": 0, "reason": "Halka arz değerlemesi Hazine borçlanmasından ayrı."}
+{"id": "q5/c22", "grade": 0, "reason": "Döviz hesapları ve swap işlemleri tahvil ihalesini yanıtlamıyor."}
+{"id": "q5/c23", "grade": 0, "reason": "Döviz hesapları ve swap işlemleri tahvil ihalesini yanıtlamıyor."}
+{"id": "q5/c26", "grade": 0, "reason": "2034 vadeli dolar tahvili getirisi var, 17 Nisan ihale sonucu yok."}
+{"id": "q5/c27", "grade": 0, "reason": "Özel şirket tahvillerine ait oran kullanılıyor."}
+{"id": "q5/c28", "grade": 0, "reason": "Portföylerdeki DİBS payı belirli bir ihale tutarını göstermiyor."}
+{"id": "q5/c34", "grade": 0, "reason": "Bütçe hedefine ilişkin öngörü ihale sonucu içermiyor."}
+{"id": "q5/c54", "grade": 0, "reason": "Borçlanma veya tahvil verisi bulunmuyor."}
+{"id": "q5/c61", "grade": 0, "reason": "Borçlanma veya tahvil verisi bulunmuyor."}
+{"id": "q5/c146", "grade": 0, "reason": "Hisse senedi piyasasına odaklanıyor. İstenen ihale sonucu kapsam dışında."}
+{"id": "q5/c170", "grade": 0, "reason": "Hisse senedi piyasasına odaklanıyor. İstenen ihale sonucu kapsam dışında."}
+{"id": "q5/c257", "grade": 0, "reason": "Borçlanma veya tahvil verisi bulunmuyor."}
+{"id": "q6/c11", "grade": 0, "reason": "Kurumsal finans veya piyasa ölçütleri bireysel puan bileşenlerini vermiyor."}
+{"id": "q6/c14", "grade": 0, "reason": "Kart borcunun ödenmesinde güçlükten söz ediyor. Kredi notuna etkisi belirtilmemiş."}
+{"id": "q6/c18", "grade": 0, "reason": "Ürünün işleyişi ve koşulları açıklanmış. Findeks puanıyla ilişki kurulmamış."}
+{"id": "q6/c27", "grade": 0, "reason": "Kurumsal finans veya piyasa ölçütleri bireysel puan bileşenlerini vermiyor."}
+{"id": "q6/c28", "grade": 0, "reason": "Kurumsal finans veya piyasa ölçütleri bireysel puan bileşenlerini vermiyor."}
+{"id": "q6/c41", "grade": 0, "reason": "Mevduat getirisi hesabı bireysel kredi notuna ilişkin ölçüt vermiyor."}
+{"id": "q6/c141", "grade": 0, "reason": "Ürünün işleyişi ve koşulları açıklanmış. Findeks puanıyla ilişki kurulmamış."}
+{"id": "q6/c150", "grade": 0, "reason": "Kurumsal finans veya piyasa ölçütleri bireysel puan bileşenlerini vermiyor."}
+{"id": "q6/c152", "grade": 0, "reason": "Ürünün işleyişi ve koşulları açıklanmış. Findeks puanıyla ilişki kurulmamış."}
+{"id": "q6/c273", "grade": 0, "reason": "Toplanma alanı sorgulaması kredi notundan bağımsız."}
+{"id": "q6/c280", "grade": 0, "reason": "Sektördeki batık kredi oranı bireysel not hesabını açıklamıyor."}
+{"id": "q6/c283", "grade": 0, "reason": "Mevduat getirisi hesabı bireysel kredi notuna ilişkin ölçüt vermiyor."}
+{"id": "q6/c284", "grade": 0, "reason": "Asgari ödeme tutarının hesabı var. Ödemenin nota etkisine değinilmiyor."}
+{"id": "q7/c3", "grade": 0, "reason": "Merkez bankası politikası veya takvimi Türkiye'nin aylık cari açığını vermiyor."}
+{"id": "q7/c19", "grade": 0, "reason": "Döviz cinsinden tutar veya getiri, cari işlemler açığına karşılık gelmiyor."}
+{"id": "q7/c22", "grade": 0, "reason": "Döviz cinsinden tutar veya getiri, cari işlemler açığına karşılık gelmiyor."}
+{"id": "q7/c26", "grade": 0, "reason": "Döviz cinsinden tutar veya getiri, cari işlemler açığına karşılık gelmiyor."}
+{"id": "q7/c32", "grade": 0, "reason": "Eylül 2024 ortak tarih. Verilen istatistik işsizlik oranı."}
+{"id": "q7/c33", "grade": 0, "reason": "Döviz cinsinden tutar veya getiri, cari işlemler açığına karşılık gelmiyor."}
+{"id": "q7/c34", "grade": 0, "reason": "Bütçe açığı cari işlemler açığından farklı."}
+{"id": "q7/c86", "grade": 0, "reason": "Sağlık metninde cari denge istatistiği yok."}
+{"id": "q7/c87", "grade": 0, "reason": "Sağlık metninde cari denge istatistiği yok."}
+{"id": "q7/c110", "grade": 0, "reason": "Sosyal bilimler araştırması aylık cari açık yayımlamıyor."}
+{"id": "q7/c114", "grade": 0, "reason": "Etkinlik ya da sektör haberi Eylül cari denge verisini içermiyor."}
+{"id": "q7/c133", "grade": 0, "reason": "Etkinlik ya da sektör haberi Eylül cari denge verisini içermiyor."}
+{"id": "q7/c144", "grade": 0, "reason": "Merkez bankası politikası veya takvimi Türkiye'nin aylık cari açığını vermiyor."}
+{"id": "q7/c145", "grade": 0, "reason": "Merkez bankası politikası veya takvimi Türkiye'nin aylık cari açığını vermiyor."}
+{"id": "q7/c151", "grade": 0, "reason": "Finansal işlem veya ürün açıklaması cari açık tutarı vermiyor."}
+{"id": "q7/c160", "grade": 0, "reason": "Finansal işlem veya ürün açıklaması cari açık tutarı vermiyor."}
+{"id": "q7/c161", "grade": 0, "reason": "Hazine iç borçlanma planı cari işlemler dengesiyle karışmamalı."}
+{"id": "q7/c164", "grade": 0, "reason": "Finansal işlem veya ürün açıklaması cari açık tutarı vermiyor."}
+{"id": "q7/c176", "grade": 0, "reason": "Etkinlik ya da sektör haberi Eylül cari denge verisini içermiyor."}
+{"id": "q7/c182", "grade": 0, "reason": "Konut sözleşmesi ya da aidat ödemesi makroekonomik açığı açıklamıyor."}
+{"id": "q7/c251", "grade": 0, "reason": "Sosyal bilimler araştırması aylık cari açık yayımlamıyor."}
+{"id": "q7/c252", "grade": 0, "reason": "Sosyal bilimler araştırması aylık cari açık yayımlamıyor."}
+{"id": "q7/c254", "grade": 0, "reason": "Etkinlik ya da sektör haberi Eylül cari denge verisini içermiyor."}
+{"id": "q7/c274", "grade": 0, "reason": "Deprem sırasında araç içi davranış metninde ekonomi verisi yok."}
+{"id": "q7/c282", "grade": 0, "reason": "Kasım ayı kur endeksi Eylül cari açık tutarına kanıt sağlamıyor."}
+{"id": "q7/c293", "grade": 0, "reason": "Sosyal bilimler araştırması aylık cari açık yayımlamıyor."}
+{"id": "q7/c301", "grade": 0, "reason": "Konut sözleşmesi ya da aidat ödemesi makroekonomik açığı açıklamıyor."}
+{"id": "q8/c9", "grade": 0, "reason": "Adı geçen banka temettü açıklıyor. Halka arz talebi toplanmıyor."}
+{"id": "q8/c11", "grade": 0, "reason": "Şirket veya borsa ölçütleri var, 22 Nisan'da talep toplayacak şirket adı yok."}
+{"id": "q8/c12", "grade": 0, "reason": "Şirket veya borsa ölçütleri var, 22 Nisan'da talep toplayacak şirket adı yok."}
+{"id": "q8/c27", "grade": 0, "reason": "Tahvil ihracı ve işlemleri şirket paylarının halka arz takvimini vermiyor."}
+{"id": "q8/c46", "grade": 0, "reason": "Dağıtım yöntemi açıklanıyor, başlangıç günü ve şirket adı verilmiyor."}
+{"id": "q8/c150", "grade": 0, "reason": "Şirket veya borsa ölçütleri var, 22 Nisan'da talep toplayacak şirket adı yok."}
+{"id": "q8/c158", "grade": 0, "reason": "Kâr payı vergisi halka arz takvimini içermiyor."}
+{"id": "q8/c161", "grade": 0, "reason": "Tahvil ihracı ve işlemleri şirket paylarının halka arz takvimini vermiyor."}
+{"id": "q8/c162", "grade": 0, "reason": "Tahvil ihracı ve işlemleri şirket paylarının halka arz takvimini vermiyor."}
+{"id": "q8/c174", "grade": 0, "reason": "Sektör verisi belirli şirketin arz tarihini göstermiyor."}
+{"id": "q8/c280", "grade": 0, "reason": "Sektör verisi belirli şirketin arz tarihini göstermiyor."}
+{"id": "q9/c0", "grade": 0, "reason": "Faiz ve enflasyon bilgisi iki altın fiyatının günlük hareketini vermiyor."}
+{"id": "q9/c1", "grade": 0, "reason": "Faiz ve enflasyon bilgisi iki altın fiyatının günlük hareketini vermiyor."}
+{"id": "q9/c2", "grade": 0, "reason": "Faiz ve enflasyon bilgisi iki altın fiyatının günlük hareketini vermiyor."}
+{"id": "q9/c5", "grade": 0, "reason": "Faiz ve enflasyon bilgisi iki altın fiyatının günlük hareketini vermiyor."}
+{"id": "q9/c13", "grade": 0, "reason": "Kredi verilerinden gram ve ons fiyatları karşılaştırılamıyor."}
+{"id": "q9/c15", "grade": 0, "reason": "Kredi verilerinden gram ve ons fiyatları karşılaştırılamıyor."}
+{"id": "q9/c19", "grade": 0, "reason": "Aynı günün dolar kuru var. Gram ve ons için fiyat bilgisi eksik."}
+{"id": "q9/c24", "grade": 0, "reason": "Başka piyasa göstergelerinin seyri altın fiyatlarının değişimini göstermiyor."}
+{"id": "q9/c26", "grade": 0, "reason": "Başka piyasa göstergelerinin seyri altın fiyatlarının değişimini göstermiyor."}
+{"id": "q9/c29", "grade": 0, "reason": "Başka piyasa göstergelerinin seyri altın fiyatlarının değişimini göstermiyor."}
+{"id": "q9/c35", "grade": 0, "reason": "Faiz ve enflasyon bilgisi iki altın fiyatının günlük hareketini vermiyor."}
+{"id": "q9/c45", "grade": 0, "reason": "Ons birimi ortak olsa da gümüşün haftalık performansı anlatılıyor."}
+{"id": "q9/c282", "grade": 0, "reason": "Başka piyasa göstergelerinin seyri altın fiyatlarının değişimini göstermiyor."}
+{"id": "q10/c5", "grade": 0, "reason": "Başka bir ekonomik veya demografik gösterge veriliyor. Yıllık GSYH değişimi yok."}
+{"id": "q10/c6", "grade": 0, "reason": "Finansal ürün veya piyasa verisi ülke ekonomisinin büyüme oranını karşılamıyor."}
+{"id": "q10/c7", "grade": 0, "reason": "Finansal ürün veya piyasa verisi ülke ekonomisinin büyüme oranını karşılamıyor."}
+{"id": "q10/c11", "grade": 0, "reason": "Finansal ürün veya piyasa verisi ülke ekonomisinin büyüme oranını karşılamıyor."}
+{"id": "q10/c12", "grade": 0, "reason": "Finansal ürün veya piyasa verisi ülke ekonomisinin büyüme oranını karşılamıyor."}
+{"id": "q10/c15", "grade": 0, "reason": "Finansal ürün veya piyasa verisi ülke ekonomisinin büyüme oranını karşılamıyor."}
+{"id": "q10/c19", "grade": 0, "reason": "Finansal ürün veya piyasa verisi ülke ekonomisinin büyüme oranını karşılamıyor."}
+{"id": "q10/c30", "grade": 0, "reason": "Başka bir ekonomik veya demografik gösterge veriliyor. Yıllık GSYH değişimi yok."}
+{"id": "q10/c32", "grade": 0, "reason": "Başka bir ekonomik veya demografik gösterge veriliyor. Yıllık GSYH değişimi yok."}
+{"id": "q10/c34", "grade": 0, "reason": "Başka bir ekonomik veya demografik gösterge veriliyor. Yıllık GSYH değişimi yok."}
+{"id": "q10/c41", "grade": 0, "reason": "Finansal ürün veya piyasa verisi ülke ekonomisinin büyüme oranını karşılamıyor."}
+{"id": "q10/c46", "grade": 0, "reason": "Finansal ürün veya piyasa verisi ülke ekonomisinin büyüme oranını karşılamıyor."}
+{"id": "q10/c87", "grade": 0, "reason": "Sağlık veya afet konulu metinde GSYH bilgisi yok."}
+{"id": "q10/c101", "grade": 0, "reason": "Kuramsal açıklama, 2024 üçüncü çeyrek büyümesini ölçmüyor."}
+{"id": "q10/c137", "grade": 0, "reason": "Sağlık veya afet konulu metinde GSYH bilgisi yok."}
+{"id": "q10/c138", "grade": 0, "reason": "Kuramsal açıklama, 2024 üçüncü çeyrek büyümesini ölçmüyor."}
+{"id": "q10/c142", "grade": 0, "reason": "Başka bir ekonomik veya demografik gösterge veriliyor. Yıllık GSYH değişimi yok."}
+{"id": "q10/c154", "grade": 0, "reason": "Başka bir ekonomik veya demografik gösterge veriliyor. Yıllık GSYH değişimi yok."}
+{"id": "q10/c165", "grade": 0, "reason": "Büyüme performansı not ölçütleri arasında anılıyor, istenen dönem ve oran yok."}
+{"id": "q10/c167", "grade": 0, "reason": "Başka bir ekonomik veya demografik gösterge veriliyor. Yıllık GSYH değişimi yok."}
+{"id": "q10/c168", "grade": 0, "reason": "Başka bir ekonomik veya demografik gösterge veriliyor. Yıllık GSYH değişimi yok."}
+{"id": "q10/c169", "grade": 0, "reason": "Dönem ve karşılaştırma aynı olsa da yüzde 7 turizm gelirlerindeki artış."}
+{"id": "q10/c188", "grade": 0, "reason": "Eğitim gideri taahhüdü büyüme verisi sunmuyor."}
+{"id": "q10/c240", "grade": 0, "reason": "Kuramsal açıklama, 2024 üçüncü çeyrek büyümesini ölçmüyor."}
+{"id": "q10/c273", "grade": 0, "reason": "Sağlık veya afet konulu metinde GSYH bilgisi yok."}
+{"id": "q10/c280", "grade": 0, "reason": "Dönem aynı fakat belirtilen oran takipteki alacakların payı."}
+{"id": "q10/c282", "grade": 0, "reason": "Başka bir ekonomik veya demografik gösterge veriliyor. Yıllık GSYH değişimi yok."}
+{"id": "q10/c283", "grade": 0, "reason": "Finansal ürün veya piyasa verisi ülke ekonomisinin büyüme oranını karşılamıyor."}
+{"id": "q10/c284", "grade": 0, "reason": "Finansal ürün veya piyasa verisi ülke ekonomisinin büyüme oranını karşılamıyor."}
+{"id": "q10/c292", "grade": 0, "reason": "Kuramsal açıklama, 2024 üçüncü çeyrek büyümesini ölçmüyor."}
+{"id": "q11/c19", "grade": 0, "reason": "Piyasanın faiz kararını beklediği söyleniyor. Karar, politika içeriği veya enflasyon verisi sunulmuyor."}
+{"id": "q11/c20", "grade": 0, "reason": "Faiz kararını alan kurum TCMB dışında. Türkiye'nin fiyat endeksleri açıklanmıyor."}
+{"id": "q11/c33", "grade": 0, "reason": "Brüt ve net rezervler veriliyor. Faiz politikasıyla bağ kurulmamış."}
+{"id": "q11/c42", "grade": 0, "reason": "Mevduat faizi ile enflasyonun uzun dönemli ilişkisi araştırılıyor. TÜFE veya ÜFE değeri ve TCMB politika değerlendirmesi yok."}
+{"id": "q11/c155", "grade": 0, "reason": "Faiz kararını alan kurum TCMB dışında. Türkiye'nin fiyat endeksleri açıklanmıyor."}
+{"id": "q11/c168", "grade": 0, "reason": "TCMB'nin istatistik derlemesi cari işlemlere ilişkin. Enflasyon ve faiz kapsamı dışında."}
+{"id": "q12/c1", "grade": 0, "reason": "Fiyat endeksinin aylık veya yıllık değeri, konut yenilemesinde uygulanacak yasal ölçütü tanımlamıyor."}
+{"id": "q12/c5", "grade": 0, "reason": "Fiyat endeksinin aylık veya yıllık değeri, konut yenilemesinde uygulanacak yasal ölçütü tanımlamıyor."}
+{"id": "q12/c13", "grade": 0, "reason": "Konut kredisine ait oranlar kira artış sınırı olarak kullanılamıyor."}
+{"id": "q12/c30", "grade": 0, "reason": "Cari açık veya değerli metal verisi konut kirasının artış ölçütünü içermiyor."}
+{"id": "q12/c45", "grade": 0, "reason": "Cari açık veya değerli metal verisi konut kirasının artış ölçütünü içermiyor."}
+{"id": "q12/c57", "grade": 0, "reason": "İş sözleşmesinin koşulları konut yenilemesinden ayrı."}
+{"id": "q12/c58", "grade": 0, "reason": "İş sözleşmesinin koşulları konut yenilemesinden ayrı."}
+{"id": "q12/c85", "grade": 0, "reason": "Konut sözleşmesi veya kira artışı ölçütü ele alınmıyor."}
+{"id": "q12/c109", "grade": 0, "reason": "Konut sözleşmesi veya kira artışı ölçütü ele alınmıyor."}
+{"id": "q12/c131", "grade": 0, "reason": "Konut sözleşmesi veya kira artışı ölçütü ele alınmıyor."}
+{"id": "q12/c152", "grade": 0, "reason": "Konut kredisine ait oranlar kira artış sınırı olarak kullanılamıyor."}
+{"id": "q12/c163", "grade": 0, "reason": "Kira sertifikası bir finansman ürünü, konut kirası artışını açıklamıyor."}
+{"id": "q12/c173", "grade": 0, "reason": "Cari açık veya değerli metal verisi konut kirasının artış ölçütünü içermiyor."}
+{"id": "q12/c175", "grade": 0, "reason": "Cari açık veya değerli metal verisi konut kirasının artış ölçütünü içermiyor."}
+{"id": "q12/c192", "grade": 0, "reason": "Kiracının bildirim süresi ve sözleşmenin uzaması var. Zam sınırının hesabı açıklanmıyor."}
+{"id": "q12/c229", "grade": 0, "reason": "Konut sözleşmesi veya kira artışı ölçütü ele alınmıyor."}
+{"id": "q12/c268", "grade": 0, "reason": "Konut sözleşmesi veya kira artışı ölçütü ele alınmıyor."}
+{"id": "q12/c285", "grade": 0, "reason": "İlk yıl sınırı kredi kartı limitine ilişkin."}
+{"id": "q13/c61", "grade": 0, "reason": "Aile hukukuna ilişkin hükümler, ev sahibinin altsoyu için tahliye şartlarını vermiyor."}
+{"id": "q13/c62", "grade": 0, "reason": "Aile hukukuna ilişkin hükümler, ev sahibinin altsoyu için tahliye şartlarını vermiyor."}
+{"id": "q13/c64", "grade": 0, "reason": "Aile hukukuna ilişkin hükümler, ev sahibinin altsoyu için tahliye şartlarını vermiyor."}
+{"id": "q13/c65", "grade": 0, "reason": "Aile hukukuna ilişkin hükümler, ev sahibinin altsoyu için tahliye şartlarını vermiyor."}
+{"id": "q13/c87", "grade": 0, "reason": "Sağlık metninde kiraya veren veya tahliye koşulu yok."}
+{"id": "q13/c160", "grade": 0, "reason": "Banka ürünleri ihtiyaç nedeniyle tahliyeyi açıklamıyor."}
+{"id": "q13/c182", "grade": 0, "reason": "Site aidatı anlaşmazlığı konut ihtiyacına dayalı tahliyeden ayrı."}
+{"id": "q13/c188", "grade": 0, "reason": "Bir yıllık süre işçinin eğitim gideriyle ilgili."}
+{"id": "q13/c193", "grade": 0, "reason": "Evlenme ehliyeti açıklanıyor. Oğlun konut ihtiyacının kiracıya etkisi yok."}
+{"id": "q13/c194", "grade": 0, "reason": "Aile hukukuna ilişkin hükümler, ev sahibinin altsoyu için tahliye şartlarını vermiyor."}
+{"id": "q13/c195", "grade": 0, "reason": "Aile hukukuna ilişkin hükümler, ev sahibinin altsoyu için tahliye şartlarını vermiyor."}
+{"id": "q13/c196", "grade": 0, "reason": "Aile hukukuna ilişkin hükümler, ev sahibinin altsoyu için tahliye şartlarını vermiyor."}
+{"id": "q13/c198", "grade": 0, "reason": "Aile hukukuna ilişkin hükümler, ev sahibinin altsoyu için tahliye şartlarını vermiyor."}
+{"id": "q13/c213", "grade": 0, "reason": "Sağlık metninde kiraya veren veya tahliye koşulu yok."}
+{"id": "q13/c224", "grade": 0, "reason": "Sağlık metninde kiraya veren veya tahliye koşulu yok."}
+{"id": "q13/c285", "grade": 0, "reason": "Banka ürünleri ihtiyaç nedeniyle tahliyeyi açıklamıyor."}
+{"id": "q13/c288", "grade": 0, "reason": "Aile hukukuna ilişkin hükümler, ev sahibinin altsoyu için tahliye şartlarını vermiyor."}
+{"id": "q14/c21", "grade": 0, "reason": "Fiyat, getiri veya para birimi bilgileri kıdem hakkını açıklamıyor."}
+{"id": "q14/c41", "grade": 0, "reason": "Fiyat, getiri veya para birimi bilgileri kıdem hakkını açıklamıyor."}
+{"id": "q14/c49", "grade": 0, "reason": "Kiracı ile mülk sahibi arasındaki hükümler iş sözleşmesinden ayrı."}
+{"id": "q14/c50", "grade": 0, "reason": "Kiracı ile mülk sahibi arasındaki hükümler iş sözleşmesinden ayrı."}
+{"id": "q14/c52", "grade": 0, "reason": "Kiracı ile mülk sahibi arasındaki hükümler iş sözleşmesinden ayrı."}
+{"id": "q14/c53", "grade": 0, "reason": "Kiracı ile mülk sahibi arasındaki hükümler iş sözleşmesinden ayrı."}
+{"id": "q14/c57", "grade": 0, "reason": "Fesih bildirim süresine ilişkin kıdem basamakları, kıdem tazminatına hak kazanmayı açıklamıyor."}
+{"id": "q14/c141", "grade": 0, "reason": "Tazminat kredi borcunun erken ödenmesiyle ilgili."}
+{"id": "q14/c148", "grade": 0, "reason": "Fiyat, getiri veya para birimi bilgileri kıdem hakkını açıklamıyor."}
+{"id": "q14/c184", "grade": 0, "reason": "Kiracı ile mülk sahibi arasındaki hükümler iş sözleşmesinden ayrı."}
+{"id": "q14/c234", "grade": 0, "reason": "Sessiz istifa örneğinde çalışan işten ayrılmıyor. Tazminat koşulu yok."}
+{"id": "q14/c287", "grade": 0, "reason": "İhbar tazminatı hesabında kıdemle karşılaştırma var. İstifa ve bir yıl koşulları yok."}
+{"id": "q15/c1", "grade": 0, "reason": "Ekonomi ve finans metinlerindeki süre ya da oranlar işçinin ihbar süresini vermiyor."}
+{"id": "q15/c28", "grade": 0, "reason": "Ekonomi ve finans metinlerindeki süre ya da oranlar işçinin ihbar süresini vermiyor."}
+{"id": "q15/c29", "grade": 0, "reason": "Ekonomi ve finans metinlerindeki süre ya da oranlar işçinin ihbar süresini vermiyor."}
+{"id": "q15/c31", "grade": 0, "reason": "Ekonomi ve finans metinlerindeki süre ya da oranlar işçinin ihbar süresini vermiyor."}
+{"id": "q15/c52", "grade": 0, "reason": "Bildirim ve ihtar süreleri kira ilişkisine ait."}
+{"id": "q15/c53", "grade": 0, "reason": "Bildirim ve ihtar süreleri kira ilişkisine ait."}
+{"id": "q15/c60", "grade": 0, "reason": "İşsizlik ödeneği başvuru süresi fesih öncesindeki ihbar süresinden farklı."}
+{"id": "q15/c134", "grade": 0, "reason": "Arabuluculuk ve dava süreleri işten çıkarma öncesi bildirimi açıklamıyor."}
+{"id": "q15/c156", "grade": 0, "reason": "Ekonomi ve finans metinlerindeki süre ya da oranlar işçinin ihbar süresini vermiyor."}
+{"id": "q15/c160", "grade": 0, "reason": "Ekonomi ve finans metinlerindeki süre ya da oranlar işçinin ihbar süresini vermiyor."}
+{"id": "q15/c188", "grade": 0, "reason": "Eğitim gideri taahhüdü işverene ait ihbar süresini vermiyor."}
+{"id": "q15/c254", "grade": 0, "reason": "Haftalık süre kayak sezonuna ait."}
+{"id": "q15/c283", "grade": 0, "reason": "Ekonomi ve finans metinlerindeki süre ya da oranlar işçinin ihbar süresini vermiyor."}
+{"id": "q16/c0", "grade": 0, "reason": "Ekonomik veya finansal bilgi evliliğin sonlandırılma koşullarını vermiyor."}
+{"id": "q16/c1", "grade": 0, "reason": "Ekonomik veya finansal bilgi evliliğin sonlandırılma koşullarını vermiyor."}
+{"id": "q16/c2", "grade": 0, "reason": "Ekonomik veya finansal bilgi evliliğin sonlandırılma koşullarını vermiyor."}
+{"id": "q16/c51", "grade": 0, "reason": "Konut sözleşmesinin sona ermesi aile hukuku dışında."}
+{"id": "q16/c55", "grade": 0, "reason": "İş ilişkisinin sonuçları ve dava usulü anlaşmalı boşanma şartlarını kapsamıyor."}
+{"id": "q16/c60", "grade": 0, "reason": "İş ilişkisinin sonuçları ve dava usulü anlaşmalı boşanma şartlarını kapsamıyor."}
+{"id": "q16/c63", "grade": 0, "reason": "Nafaka türleri açıklanıyor. Boşanmanın anlaşmalı görülmesi için gerekenler belirtilmemiş."}
+{"id": "q16/c66", "grade": 0, "reason": "Cayma bildirimi tüketici sözleşmesine ilişkin."}
+{"id": "q16/c134", "grade": 0, "reason": "İş ilişkisinin sonuçları ve dava usulü anlaşmalı boşanma şartlarını kapsamıyor."}
+{"id": "q16/c153", "grade": 0, "reason": "Ekonomik veya finansal bilgi evliliğin sonlandırılma koşullarını vermiyor."}
+{"id": "q16/c184", "grade": 0, "reason": "Konut sözleşmesinin sona ermesi aile hukuku dışında."}
+{"id": "q16/c188", "grade": 0, "reason": "İş ilişkisinin sonuçları ve dava usulü anlaşmalı boşanma şartlarını kapsamıyor."}
+{"id": "q16/c198", "grade": 0, "reason": "Çocuğun soyadı veya ortak velayet, anlaşmalı boşanmanın kabul koşullarını açıklamıyor."}
+{"id": "q16/c288", "grade": 0, "reason": "Çocuğun soyadı veya ortak velayet, anlaşmalı boşanmanın kabul koşullarını açıklamıyor."}
+{"id": "q17/c40", "grade": 0, "reason": "Finansal işlem ya da faiz bilgisi eski eşin gider katkısına değinmiyor."}
+{"id": "q17/c50", "grade": 0, "reason": "Kira ve konut uyuşmazlıkları çocuğun bakım giderlerinden ayrı."}
+{"id": "q17/c51", "grade": 0, "reason": "Kira ve konut uyuşmazlıkları çocuğun bakım giderlerinden ayrı."}
+{"id": "q17/c52", "grade": 0, "reason": "Kira ve konut uyuşmazlıkları çocuğun bakım giderlerinden ayrı."}
+{"id": "q17/c55", "grade": 0, "reason": "İşçilik alacağı veya gideri çocuğun aylık bakım ödemesiyle ilgili değil."}
+{"id": "q17/c62", "grade": 0, "reason": "Boşanma süreci veya kararın kaydı açıklanıyor. Çocuk için aylık katkı yok."}
+{"id": "q17/c135", "grade": 0, "reason": "Mirasın reddi boşanma sonrası gider paylaşımını vermiyor."}
+{"id": "q17/c141", "grade": 0, "reason": "Finansal işlem ya da faiz bilgisi eski eşin gider katkısına değinmiyor."}
+{"id": "q17/c143", "grade": 0, "reason": "Velayet veya çocuk giderleri hakkında bilgi yok."}
+{"id": "q17/c148", "grade": 0, "reason": "Finansal işlem ya da faiz bilgisi eski eşin gider katkısına değinmiyor."}
+{"id": "q17/c184", "grade": 0, "reason": "Kira ve konut uyuşmazlıkları çocuğun bakım giderlerinden ayrı."}
+{"id": "q17/c185", "grade": 0, "reason": "Kira ve konut uyuşmazlıkları çocuğun bakım giderlerinden ayrı."}
+{"id": "q17/c188", "grade": 0, "reason": "İşçilik alacağı veya gideri çocuğun aylık bakım ödemesiyle ilgili değil."}
+{"id": "q17/c194", "grade": 0, "reason": "Boşanma süreci veya kararın kaydı açıklanıyor. Çocuk için aylık katkı yok."}
+{"id": "q17/c195", "grade": 0, "reason": "Boşanma süreci veya kararın kaydı açıklanıyor. Çocuk için aylık katkı yok."}
+{"id": "q17/c276", "grade": 0, "reason": "Velayet veya çocuk giderleri hakkında bilgi yok."}
+{"id": "q17/c283", "grade": 0, "reason": "Finansal işlem ya da faiz bilgisi eski eşin gider katkısına değinmiyor."}
+{"id": "q18/c40", "grade": 0, "reason": "Vadeli hesabın erken kapatılma süresi cayma bildiriminden farklı."}
+{"id": "q18/c52", "grade": 0, "reason": "Kiraya veya aidata ilişkin süreler internetten alışverişe uygulanmıyor."}
+{"id": "q18/c57", "grade": 0, "reason": "İş hukukuna ilişkin süreler satıcıya yapılacak bildirimi açıklamıyor."}
+{"id": "q18/c58", "grade": 0, "reason": "İş hukukuna ilişkin süreler satıcıya yapılacak bildirimi açıklamıyor."}
+{"id": "q18/c59", "grade": 0, "reason": "İş hukukuna ilişkin süreler satıcıya yapılacak bildirimi açıklamıyor."}
+{"id": "q18/c60", "grade": 0, "reason": "İş hukukuna ilişkin süreler satıcıya yapılacak bildirimi açıklamıyor."}
+{"id": "q18/c103", "grade": 0, "reason": "Mesafeli satış veya hazır giysi iade süresi ele alınmıyor."}
+{"id": "q18/c134", "grade": 0, "reason": "İş hukukuna ilişkin süreler satıcıya yapılacak bildirimi açıklamıyor."}
+{"id": "q18/c135", "grade": 0, "reason": "Mirasın reddi için süre açıklanıyor."}
+{"id": "q18/c143", "grade": 0, "reason": "Mesafeli satış veya hazır giysi iade süresi ele alınmıyor."}
+{"id": "q18/c182", "grade": 0, "reason": "Kiraya veya aidata ilişkin süreler internetten alışverişe uygulanmıyor."}
+{"id": "q18/c184", "grade": 0, "reason": "Kiraya veya aidata ilişkin süreler internetten alışverişe uygulanmıyor."}
+{"id": "q18/c224", "grade": 0, "reason": "Mesafeli satış veya hazır giysi iade süresi ele alınmıyor."}
+{"id": "q18/c286", "grade": 0, "reason": "Kart harcamasına itiraz, satıcıya cayma bildiriminden ayrı."}
+{"id": "q18/c300", "grade": 0, "reason": "İnternette satış denetimi var. Cayma bildirimine ait gün sayısı yok."}
+{"id": "q19/c21", "grade": 0, "reason": "Bankacılık ve piyasa bilgileri arızalı ürünün satıcısından istenebilecekleri vermiyor."}
+{"id": "q19/c36", "grade": 0, "reason": "Bankacılık ve piyasa bilgileri arızalı ürünün satıcısından istenebilecekleri vermiyor."}
+{"id": "q19/c49", "grade": 0, "reason": "Konut kira ilişkisinde tarafların hakları, ayıplı mal taleplerinden ayrı."}
+{"id": "q19/c50", "grade": 0, "reason": "Konut kira ilişkisinde tarafların hakları, ayıplı mal taleplerinden ayrı."}
+{"id": "q19/c52", "grade": 0, "reason": "Konut kira ilişkisinde tarafların hakları, ayıplı mal taleplerinden ayrı."}
+{"id": "q19/c148", "grade": 0, "reason": "Bankacılık ve piyasa bilgileri arızalı ürünün satıcısından istenebilecekleri vermiyor."}
+{"id": "q19/c184", "grade": 0, "reason": "Konut kira ilişkisinde tarafların hakları, ayıplı mal taleplerinden ayrı."}
+{"id": "q19/c185", "grade": 0, "reason": "Konut kira ilişkisinde tarafların hakları, ayıplı mal taleplerinden ayrı."}
+{"id": "q19/c186", "grade": 0, "reason": "Düğün salonunda iptal bedeli tartışılıyor. Arızalı ürünün alternatif hakları yok."}
+{"id": "q19/c199", "grade": 0, "reason": "Mağazadan alışveriş ortak olsa da örnekte ürün ayıpsız. Arıza halinde seçimlik hakları vermiyor."}
+{"id": "q19/c201", "grade": 0, "reason": "Kargo hasarının belgelenmesi anlatılıyor. Satıcıdan değişime alternatif talepler belirtilmemiş."}
+{"id": "q19/c275", "grade": 0, "reason": "Sarsıntı sonrası davranış metni tüketici haklarını içermiyor."}
+{"id": "q19/c280", "grade": 0, "reason": "Bankacılık ve piyasa bilgileri arızalı ürünün satıcısından istenebilecekleri vermiyor."}
+{"id": "q19/c281", "grade": 0, "reason": "Bankacılık ve piyasa bilgileri arızalı ürünün satıcısından istenebilecekleri vermiyor."}
+{"id": "q19/c286", "grade": 0, "reason": "Kart harcamasına itiraz, arızalı ürün nedeniyle satıcıya yöneltilen talep değil."}
+{"id": "q19/c293", "grade": 0, "reason": "Yanlış haber dolaşımı tüketici haklarıyla ilgili değil."}

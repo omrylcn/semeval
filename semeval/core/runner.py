@@ -4,16 +4,15 @@ This module provides the main runner class that executes multiple
 evaluation tasks and aggregates their results.
 """
 
+import hashlib
+import json
+import platform
 import time
+from importlib.metadata import PackageNotFoundError, version
+from pathlib import Path
 from typing import Any, Dict, List, Optional
 
-from ..tasks import (
-    InformationRetrieval,
-    LinguisticRobustness,
-    SemanticSimilarity,
-    TaskResult,
-    VectorArithmetic,
-)
+from ..tasks.base import TaskResult
 from .base_encoder import BaseEncoder
 from .base_loader import BaseDataLoader
 from .config import SemEvalSettings, load_settings
@@ -22,6 +21,37 @@ from .loaders import JSONDataLoader
 from .logging import get_logger, log_execution_time
 
 logger = get_logger("semeval")
+
+
+def _task_registry():
+    """Task classes by name (imported late: tasks import core modules)."""
+    from ..tasks.registry import TASK_REGISTRY
+
+    return TASK_REGISTRY
+
+
+def run_record(
+    encoder: BaseEncoder, data_source: Optional[str] = None, **extra: Any
+) -> Dict[str, Any]:
+    """Everything needed to tell how a result was produced."""
+    packages = {}
+    for name in ("semeval", "torch", "transformers", "sentence-transformers", "numpy"):
+        try:
+            packages[name] = version(name)
+        except PackageNotFoundError:
+            packages[name] = None
+    describe = getattr(encoder, "describe", None)
+    record = {
+        "encoder": describe() if callable(describe) else {"model": encoder.model_name},
+        "python": platform.python_version(),
+        "packages": packages,
+        **extra,
+    }
+    if data_source is not None and Path(data_source).is_file():
+        record["data_sha256"] = hashlib.sha256(
+            Path(data_source).read_bytes()
+        ).hexdigest()
+    return record
 
 
 class EvaluationResult:
@@ -98,6 +128,53 @@ class EvaluationResult:
             }
 
         return summary
+
+    def to_dict(self) -> Dict[str, Any]:
+        """Full result, including per-item scores, as plain data."""
+        return {
+            "metadata": self.metadata,
+            "total_runtime": self.total_runtime,
+            "task_results": [r.model_dump() for r in self.task_results],
+        }
+
+    def save(self, path: str, format: str = "json") -> Path:
+        """Write the full result to disk.
+
+        Parameters
+        ----------
+        path : str
+            Output file path. Parent directories are created.
+        format : str
+            Only ``"json"`` is supported.
+
+        Returns
+        -------
+        Path
+            The written file.
+        """
+        if format != "json":
+            raise ValueError(
+                f"Unsupported format '{format}'. Only 'json' is supported."
+            )
+        out = Path(path)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        with open(out, "w", encoding="utf-8") as f:
+            json.dump(self.to_dict(), f, ensure_ascii=False, indent=2, default=str)
+        logger.info(f"Saved evaluation result to {out}")
+        return out
+
+    @classmethod
+    def load(cls, path: str) -> "EvaluationResult":
+        """Read a result written by :meth:`save`."""
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+        if not isinstance(data, dict) or "task_results" not in data:
+            raise ValueError(f"{path} is not a saved evaluation result")
+        return cls(
+            metadata=data.get("metadata", {}),
+            task_results=[TaskResult(**t) for t in data["task_results"]],
+            total_runtime=data.get("total_runtime", 0.0),
+        )
 
     def __repr__(self) -> str:
         """String representation."""
@@ -209,13 +286,57 @@ class TaskRunner:
         else:
             logger.debug(message)
 
-    def run(self, data_source: str) -> EvaluationResult:
-        """Run all available tasks on the provided data.
+    # Short names accepted by the CLI ``--tasks`` option.
+    TASK_ALIASES = {
+        "ir": "information_retrieval",
+        "retrieval": "information_retrieval",
+        "similarity": "semantic_similarity",
+        "sts": "semantic_similarity",
+        "robustness": "linguistic_robustness",
+        "arithmetic": "vector_arithmetic",
+        "analogy": "vector_arithmetic",
+    }
+
+    @classmethod
+    def resolve_task_names(cls, names: Optional[List[str]]) -> Optional[List[str]]:
+        """Map short task names to registry names; reject unknown ones."""
+        if names is None:
+            return None
+        resolved = []
+        for name in names:
+            full = cls.TASK_ALIASES.get(name, name)
+            if full not in _task_registry():
+                valid = sorted(set(_task_registry()) | set(cls.TASK_ALIASES))
+                raise TaskConfigError(
+                    f"Unknown task name: {name}. Valid names: {', '.join(valid)}",
+                    task_name=name,
+                )
+            resolved.append(full)
+        return resolved
+
+    def _build_task(self, task_name: str, task_data: Any):
+        """Instantiate a registered task with this runner's settings."""
+        task_class = _task_registry()[task_name]
+        return task_class(
+            encoder=self.encoder,
+            task_data=task_data,
+            device=self.device,
+            verbose=self.verbose,
+            batch_size=self.settings.model.batch_size,
+        )
+
+    def run(
+        self, data_source: str, tasks: Optional[List[str]] = None
+    ) -> EvaluationResult:
+        """Run the tasks present in the data file.
 
         Parameters
         ----------
         data_source : str
             Path to test data file
+        tasks : list of str, optional
+            Task names (or short aliases) to run. Default: every task that is
+            present in the data and enabled.
 
         Returns
         -------
@@ -228,23 +349,22 @@ class TaskRunner:
             If data file not found
         DataValidationError
             If data validation fails
-        TaskExecutionError
-            If task execution fails
+        TaskConfigError
+            If an unknown task name is requested
 
         Examples
         --------
         >>> runner = TaskRunner(encoder=encoder, verbose=True)
-        >>> result = runner.run("data/test_data.json")
-        >>> print(result.get_summary())
+        >>> result = runner.run("data/test_data.json", tasks=["ir"])
+        >>> result.save("results/run.json")
         """
+        selected = self.resolve_task_names(tasks)
         self._log("=" * 70)
         self._log("Starting Evaluation")
         self._log("=" * 70)
         logger.info(f"Starting evaluation with data source: {data_source}")
-
         start_time = time.time()
 
-        # Load test data
         self._log(f"Loading test data from: {data_source}")
         try:
             with log_execution_time(logger, "data_loading"):
@@ -255,132 +375,59 @@ class TaskRunner:
 
         self._log(f"Model: {self.encoder.model_name}")
         self._log(f"Embedding dimension: {self.encoder.get_embedding_dim()}")
+        enabled = test_data.get_enabled_tasks()
         logger.info(
             f"Loaded test data (model: {self.encoder.model_name}, "
-            f"dim: {self.encoder.get_embedding_dim()}, "
-            f"enabled_tasks: {', '.join(test_data.get_enabled_tasks())})"
+            f"dim: {self.encoder.get_embedding_dim()}, enabled_tasks: {', '.join(enabled)})"
         )
+        if selected is not None:
+            missing = [t for t in selected if t not in enabled]
+            if missing:
+                self._log(
+                    f"Requested tasks not present or not enabled in data: {', '.join(missing)}",
+                    level="WARNING",
+                )
 
-        # Run available tasks
-        task_results = []
-
-        # Information Retrieval
-        if test_data.tasks.information_retrieval is not None:
+        task_results: List[TaskResult] = []
+        for task_name in _task_registry():
+            if task_name not in enabled:
+                continue
+            if selected is not None and task_name not in selected:
+                continue
+            title = task_name.replace("_", " ").title()
             self._log("\n" + "=" * 70)
-            self._log("Running Information Retrieval Task")
+            self._log(f"Running {title} Task")
             self._log("=" * 70)
-            logger.info("Starting Information Retrieval task")
-
-            try:
-                task = InformationRetrieval(
-                    encoder=self.encoder,
-                    task_data=test_data.tasks.information_retrieval,
-                    device=self.device,
-                    verbose=self.verbose,
-                )
-                with log_execution_time(logger, "information_retrieval_task"):
-                    result = task.run()
-                task_results.append(result)
-                logger.info(
-                    f"Information Retrieval task completed (status: {result.status})"
-                )
-            except Exception as e:
-                logger.error(f"Information Retrieval task failed: {str(e)}")
-                self._log(f"Task failed: {str(e)}", level="ERROR")
-                # Continue with other tasks instead of failing completely
-
-        # Semantic Similarity
-        if test_data.tasks.semantic_similarity is not None:
-            self._log("\n" + "=" * 70)
-            self._log("Running Semantic Similarity Task")
-            self._log("=" * 70)
-            logger.info("Starting Semantic Similarity task")
-
-            try:
-                task = SemanticSimilarity(
-                    encoder=self.encoder,
-                    task_data=test_data.tasks.semantic_similarity,
-                    device=self.device,
-                    verbose=self.verbose,
-                )
-                with log_execution_time(logger, "semantic_similarity_task"):
-                    result = task.run()
-                task_results.append(result)
-                logger.info(
-                    f"Semantic Similarity task completed (status: {result.status})"
-                )
-            except Exception as e:
-                logger.error(f"Semantic Similarity task failed: {str(e)}")
-                self._log(f"Task failed: {str(e)}", level="ERROR")
-
-        # Linguistic Robustness
-        if test_data.tasks.linguistic_robustness is not None:
-            self._log("\n" + "=" * 70)
-            self._log("Running Linguistic Robustness Task")
-            self._log("=" * 70)
-            logger.info("Starting Linguistic Robustness task")
-
-            try:
-                task = LinguisticRobustness(
-                    encoder=self.encoder,
-                    task_data=test_data.tasks.linguistic_robustness,
-                    device=self.device,
-                    verbose=self.verbose,
-                )
-                with log_execution_time(logger, "linguistic_robustness_task"):
-                    result = task.run()
-                task_results.append(result)
-                logger.info(
-                    f"Linguistic Robustness task completed (status: {result.status})"
-                )
-            except Exception as e:
-                logger.error(f"Linguistic Robustness task failed: {str(e)}")
-                self._log(f"Task failed: {str(e)}", level="ERROR")
-
-        # Vector Arithmetic
-        if test_data.tasks.vector_arithmetic is not None:
-            self._log("\n" + "=" * 70)
-            self._log("Running Vector Arithmetic Task")
-            self._log("=" * 70)
-            logger.info("Starting Vector Arithmetic task")
-
-            try:
-                task = VectorArithmetic(
-                    encoder=self.encoder,
-                    task_data=test_data.tasks.vector_arithmetic,
-                    device=self.device,
-                    verbose=self.verbose,
-                )
-                with log_execution_time(logger, "vector_arithmetic_task"):
-                    result = task.run()
-                task_results.append(result)
-                logger.info(
-                    f"Vector Arithmetic task completed (status: {result.status})"
-                )
-            except Exception as e:
-                logger.error(f"Vector Arithmetic task failed: {str(e)}")
-                self._log(f"Task failed: {str(e)}", level="ERROR")
+            logger.info(f"Starting {title} task")
+            task = self._build_task(task_name, getattr(test_data.tasks, task_name))
+            with log_execution_time(logger, f"{task_name}_task"):
+                # Tasks catch their own errors and return status="failed",
+                # so a failure is recorded instead of silently dropped.
+                result = task.run()
+            task_results.append(result)
+            logger.info(f"{title} task finished (status: {result.status})")
+            if not result.is_success():
+                self._log(f"Task failed: {result.error_message}", level="ERROR")
 
         total_runtime = time.time() - start_time
-
         self._log("\n" + "=" * 70)
         self._log(f"Evaluation Completed in {total_runtime:.2f}s")
         self._log("=" * 70)
-
         logger.info(
             f"Evaluation completed in {total_runtime:.2f}s "
             f"(total_tasks: {len(task_results)}, "
-            f"successful: {sum(1 for r in task_results if r.status == 'completed')})"
+            f"successful: {sum(1 for r in task_results if r.is_success())})"
         )
 
-        # Create evaluation result
-        evaluation_result = EvaluationResult(
-            metadata=test_data.metadata.model_dump(),
-            task_results=task_results,
-            total_runtime=total_runtime,
+        metadata = test_data.metadata.model_dump()
+        metadata["model"] = self.encoder.model_name
+        metadata["data_source"] = str(data_source)
+        metadata["run"] = run_record(
+            self.encoder, data_source, batch_size=self.settings.model.batch_size
         )
-
-        return evaluation_result
+        return EvaluationResult(
+            metadata=metadata, task_results=task_results, total_runtime=total_runtime
+        )
 
     def run_task(self, task_name: str, data_source: str) -> TaskResult:
         """Run a specific task only.
@@ -388,7 +435,7 @@ class TaskRunner:
         Parameters
         ----------
         task_name : str
-            Name of the task to run
+            Name (or short alias) of the task to run
         data_source : str
             Path to test data file
 
@@ -402,7 +449,7 @@ class TaskRunner:
         TaskConfigError
             If task not available in data or unknown task name
         TaskExecutionError
-            If task execution fails
+            If the task reports a failure
 
         Examples
         --------
@@ -411,125 +458,29 @@ class TaskRunner:
         >>> print(f"NDCG@10: {result.get_metric('cosine-NDCG@10'):.4f}")
         """
         logger.info(f"Running single task: {task_name} (source: {data_source})")
+        (resolved,) = self.resolve_task_names([task_name])
 
-        # Load test data
         try:
             test_data = self.data_loader.load(data_source)
         except Exception as e:
             logger.error(f"Failed to load test data: {str(e)}")
             raise
 
-        # Run specific task
-        if task_name == "information_retrieval":
-            if test_data.tasks.information_retrieval is None:
-                logger.error(f"Task {task_name} not available in test data")
-                raise TaskConfigError(
-                    "Information Retrieval task not available in test data",
-                    task_name=task_name,
-                )
-
-            try:
-                task = InformationRetrieval(
-                    encoder=self.encoder,
-                    task_data=test_data.tasks.information_retrieval,
-                    device=self.device,
-                    verbose=self.verbose,
-                )
-                with log_execution_time(logger, f"{task_name}_execution"):
-                    result = task.run()
-                logger.info(
-                    f"Task {task_name} completed successfully (status: {result.status})"
-                )
-                return result
-            except Exception as e:
-                logger.error(f"Task {task_name} execution failed: {str(e)}")
-                raise TaskExecutionError(
-                    f"Task execution failed: {str(e)}", task_name=task_name
-                ) from e
-
-        elif task_name == "semantic_similarity":
-            if test_data.tasks.semantic_similarity is None:
-                logger.error(f"Task {task_name} not available in test data")
-                raise TaskConfigError(
-                    "Semantic Similarity task not available in test data",
-                    task_name=task_name,
-                )
-
-            try:
-                task = SemanticSimilarity(
-                    encoder=self.encoder,
-                    task_data=test_data.tasks.semantic_similarity,
-                    device=self.device,
-                    verbose=self.verbose,
-                )
-                with log_execution_time(logger, f"{task_name}_execution"):
-                    result = task.run()
-                logger.info(
-                    f"Task {task_name} completed successfully (status: {result.status})"
-                )
-                return result
-            except Exception as e:
-                logger.error(f"Task {task_name} execution failed: {str(e)}")
-                raise TaskExecutionError(
-                    f"Task execution failed: {str(e)}", task_name=task_name
-                ) from e
-
-        elif task_name == "linguistic_robustness":
-            if test_data.tasks.linguistic_robustness is None:
-                logger.error(f"Task {task_name} not available in test data")
-                raise TaskConfigError(
-                    "Linguistic Robustness task not available in test data",
-                    task_name=task_name,
-                )
-
-            try:
-                task = LinguisticRobustness(
-                    encoder=self.encoder,
-                    task_data=test_data.tasks.linguistic_robustness,
-                    device=self.device,
-                    verbose=self.verbose,
-                )
-                with log_execution_time(logger, f"{task_name}_execution"):
-                    result = task.run()
-                logger.info(
-                    f"Task {task_name} completed successfully (status: {result.status})"
-                )
-                return result
-            except Exception as e:
-                logger.error(f"Task {task_name} execution failed: {str(e)}")
-                raise TaskExecutionError(
-                    f"Task execution failed: {str(e)}", task_name=task_name
-                ) from e
-
-        elif task_name == "vector_arithmetic":
-            if test_data.tasks.vector_arithmetic is None:
-                logger.error(f"Task {task_name} not available in test data")
-                raise TaskConfigError(
-                    "Vector Arithmetic task not available in test data",
-                    task_name=task_name,
-                )
-
-            try:
-                task = VectorArithmetic(
-                    encoder=self.encoder,
-                    task_data=test_data.tasks.vector_arithmetic,
-                    device=self.device,
-                    verbose=self.verbose,
-                )
-                with log_execution_time(logger, f"{task_name}_execution"):
-                    result = task.run()
-                logger.info(
-                    f"Task {task_name} completed successfully (status: {result.status})"
-                )
-                return result
-            except Exception as e:
-                logger.error(f"Task {task_name} execution failed: {str(e)}")
-                raise TaskExecutionError(
-                    f"Task execution failed: {str(e)}", task_name=task_name
-                ) from e
-
-        else:
-            logger.error(f"Unknown task name: {task_name}")
+        task_data = getattr(test_data.tasks, resolved, None)
+        if task_data is None:
+            logger.error(f"Task {resolved} not available in test data")
             raise TaskConfigError(
-                f"Unknown task name: {task_name}", task_name=task_name
+                f"{resolved.replace('_', ' ').title()} task not available in test data",
+                task_name=resolved,
             )
+
+        task = self._build_task(resolved, task_data)
+        with log_execution_time(logger, f"{resolved}_execution"):
+            result = task.run()
+        if not result.is_success():
+            logger.error(f"Task {resolved} execution failed: {result.error_message}")
+            raise TaskExecutionError(
+                f"Task execution failed: {result.error_message}", task_name=resolved
+            )
+        logger.info(f"Task {resolved} completed successfully (status: {result.status})")
+        return result

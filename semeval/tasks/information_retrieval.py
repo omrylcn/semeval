@@ -5,13 +5,17 @@ a model's ability to rank relevant documents higher than irrelevant ones.
 """
 
 import time
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
-from sentence_transformers import util
-from sentence_transformers.evaluation import InformationRetrievalEvaluator
+import torch
 
 from ..core.schemas import InformationRetrievalData
+from ..metrics.ir_metrics import aggregate_metrics, compute_ranking_metrics
+from ..metrics.similarity_metrics import cosine
 from .base import BaseTask, TaskResult
+
+# Relevance grade of a full answer (0 = not, 1 = partly, 2 = fully relevant).
+FULL_GRADE = 2
 
 
 class InformationRetrieval(BaseTask):
@@ -35,8 +39,6 @@ class InformationRetrieval(BaseTask):
     ----------
     task_data : InformationRetrievalData
         Task configuration and data
-    evaluator : InformationRetrievalEvaluator, optional
-        Sentence Transformers evaluator (only for SentenceTransformer models)
 
     Examples
     --------
@@ -63,10 +65,10 @@ class InformationRetrieval(BaseTask):
         task_data: InformationRetrievalData,
         device: Optional[str] = None,
         verbose: bool = False,
+        batch_size: int = 32,
     ):
         """Initialize Information Retrieval task."""
-        super().__init__(encoder, task_data, device, verbose)
-        self.evaluator = None
+        super().__init__(encoder, task_data, device, verbose, batch_size)
 
     def get_task_name(self) -> str:
         """Return task name.
@@ -78,173 +80,95 @@ class InformationRetrieval(BaseTask):
         """
         return "information_retrieval"
 
-    def _use_sentence_transformers_evaluator(self) -> bool:
-        """Check if we can use SentenceTransformers evaluator.
+    def _k_values(self) -> List[int]:
+        """All cutoffs requested in the task config."""
+        cfg = self.task_data.config
+        ks = set(cfg.ndcg_at_k) | set(cfg.mrr_at_k) | set(cfg.map_at_k)
+        ks |= set(cfg.precision_at_k or []) | set(cfg.recall_at_k or [])
+        return sorted(ks)
 
-        Returns
-        -------
-        bool
-            True if encoder has a 'model' attribute (SentenceTransformer)
-        """
-        return hasattr(self.encoder, "model") and hasattr(self.encoder.model, "encode")
+    def _evaluate(self) -> Tuple[Dict[str, Any], List[Dict[str, Any]]]:
+        """Encode, search and score every query with the same metric code.
 
-    def _prepare_evaluator_data(self) -> tuple:
-        """Prepare data in format expected by InformationRetrievalEvaluator.
+        One code path for every encoder type keeps scores comparable and
+        keeps graded relevance (1 vs 2) in NDCG.
 
         Returns
         -------
         tuple
-            (queries, corpus, relevant_docs) in evaluator format
+            (aggregated metrics, per-query records)
         """
-        # Convert relevant_docs from {qid: {did: score}} to {qid: set(did)}
-        # Only include docs with score > 0
-        relevant_docs = {}
-        for query_id, docs in self.task_data.relevant_docs.items():
-            relevant_docs[query_id] = {
-                doc_id for doc_id, score in docs.items() if score > 0
-            }
-
-        return (self.task_data.queries, self.task_data.corpus, relevant_docs)
-
-    def _run_with_sentence_transformers(self) -> Dict[str, Any]:
-        """Run evaluation using SentenceTransformers InformationRetrievalEvaluator.
-
-        Returns
-        -------
-        dict
-            Evaluation metrics
-        """
-        self._log("Using SentenceTransformers InformationRetrievalEvaluator")
-
-        queries, corpus, relevant_docs = self._prepare_evaluator_data()
-
-        # Create evaluator
-        # Only pass supported parameters
-        evaluator_params = {}
-        if self.task_data.config.ndcg_at_k:
-            evaluator_params["ndcg_at_k"] = self.task_data.config.ndcg_at_k
-        if self.task_data.config.map_at_k:
-            evaluator_params["map_at_k"] = self.task_data.config.map_at_k
-        if self.task_data.config.mrr_at_k:
-            evaluator_params["mrr_at_k"] = self.task_data.config.mrr_at_k
-
-        evaluator = InformationRetrievalEvaluator(
-            queries=queries,
-            corpus=corpus,
-            relevant_docs=relevant_docs,
-            name="ir_eval",
-            show_progress_bar=self.verbose,
-            **evaluator_params,
-        )
-
-        # Run evaluation
-        # Note: evaluator returns accuracy (1.0) and writes results to CSV
-        # We need to call it and then read back the metrics
-        import os
-        import tempfile
-
-        with tempfile.TemporaryDirectory() as tmpdir:
-            # Run evaluator (it will write to CSV)
-            _ = evaluator(self.encoder.model, output_path=tmpdir)
-
-            # Read back the CSV to get all metrics
-            csv_path = os.path.join(
-                tmpdir, "Information-Retrieval_evaluation_ir_eval_results.csv"
-            )
-
-            if os.path.exists(csv_path):
-                import csv
-
-                with open(csv_path, "r") as f:
-                    reader = csv.DictReader(f)
-                    rows = list(reader)
-                    if rows:
-                        # Last row contains the metrics
-                        metrics = {
-                            k: float(v)
-                            for k, v in rows[-1].items()
-                            if k not in ["epoch", "steps"]
-                        }
-                        return metrics
-
-        # Fallback: return empty metrics
-        return {}
-
-    def _run_with_manual_search(self) -> Dict[str, Any]:
-        """Run evaluation using manual semantic search.
-
-        This is used when encoder is not a SentenceTransformer model.
-
-        Returns
-        -------
-        dict
-            Evaluation metrics
-        """
-        self._log("Using manual semantic search")
-
-        # Encode corpus
-        self._log(f"Encoding corpus ({len(self.task_data.corpus)} documents)...")
         corpus_ids = list(self.task_data.corpus.keys())
         corpus_texts = [self.task_data.corpus[doc_id] for doc_id in corpus_ids]
+        query_ids = list(self.task_data.queries.keys())
+        query_texts = [self.task_data.queries[qid] for qid in query_ids]
 
+        self._log(f"Encoding corpus ({len(corpus_ids)} documents)...")
         corpus_embeddings = self.encoder.encode(
             corpus_texts,
             convert_to_tensor=True,
             show_progress_bar=self.verbose,
-            batch_size=32,
+            batch_size=self.batch_size,
+            role="document",
         )
-
-        # Encode queries
-        self._log(f"Encoding queries ({len(self.task_data.queries)} queries)...")
-        query_ids = list(self.task_data.queries.keys())
-        query_texts = [self.task_data.queries[qid] for qid in query_ids]
-
+        self._log(f"Encoding queries ({len(query_ids)} queries)...")
         query_embeddings = self.encoder.encode(
             query_texts,
             convert_to_tensor=True,
             show_progress_bar=self.verbose,
-            batch_size=32,
+            batch_size=self.batch_size,
+            role="query",
         )
 
-        # Perform semantic search
-        self._log("Performing semantic search...")
-        all_hits = util.semantic_search(
-            query_embeddings,
-            corpus_embeddings,
-            top_k=max(self.task_data.config.ndcg_at_k),
-        )
-
-        # Calculate metrics for each query
-        from ..metrics.ir_metrics import aggregate_metrics, compute_ranking_metrics
-
+        k_values = self._k_values()
+        max_k = max(k_values)
         all_query_metrics = []
+        per_query = []
+        # Rank the whole corpus (float32 cosine, ties kept in corpus order) so
+        # the rank of the first full answer is known even beyond max_k.
+        for start in range(0, len(query_ids), 256):
+            scores = cosine(
+                query_embeddings[start : start + 256], corpus_embeddings
+            ).cpu()
+            order = torch.sort(scores, dim=1, descending=True, stable=True)
+            for row, query_id in enumerate(query_ids[start : start + 256]):
+                ranking = [corpus_ids[i] for i in order.indices[row].tolist()]
+                relevant_docs = self.task_data.relevant_docs.get(query_id, {})
+                metrics = compute_ranking_metrics(
+                    retrieved_doc_ids=ranking[:max_k],
+                    relevant_doc_ids=relevant_docs,
+                    k_values=k_values,
+                )
+                all_query_metrics.append(metrics)
+                full_rank = next(
+                    (
+                        pos
+                        for pos, doc_id in enumerate(ranking, 1)
+                        if relevant_docs.get(doc_id, 0) == FULL_GRADE
+                    ),
+                    None,
+                )
+                per_query.append(
+                    {
+                        "id": query_id,
+                        "top_ids": ranking[:10],
+                        "top_scores": order.values[row, :10].tolist(),
+                        "top_grades": [relevant_docs.get(d, 0) for d in ranking[:10]],
+                        # Rank of the first grade-2 document; None if the
+                        # query has none. "correct" means it is ranked first.
+                        "first_full_rank": full_rank,
+                        "correct": full_rank == 1,
+                        **metrics,
+                    }
+                )
 
-        for query_id, hits in zip(query_ids, all_hits):
-            # Get retrieved doc IDs in order
-            retrieved_doc_ids = [corpus_ids[hit["corpus_id"]] for hit in hits]
-
-            # Get relevant docs for this query
-            relevant_docs = self.task_data.relevant_docs.get(query_id, {})
-
-            # Compute metrics
-            metrics = compute_ranking_metrics(
-                retrieved_doc_ids=retrieved_doc_ids,
-                relevant_doc_ids=relevant_docs,
-                k_values=self.task_data.config.ndcg_at_k,
-            )
-
-            all_query_metrics.append(metrics)
-
-        # Aggregate across all queries
-        aggregated_metrics = aggregate_metrics(all_query_metrics)
-
-        # Rename to match sentence_transformers format
-        renamed_metrics = {}
-        for metric_name, value in aggregated_metrics.items():
-            # Convert "ndcg@10" to "cosine-NDCG@10" for compatibility
-            renamed_metrics[f"cosine-{metric_name.upper().replace('@', '@')}"] = value
-
-        return renamed_metrics
+        aggregated = aggregate_metrics(all_query_metrics)
+        # Key names kept from the earlier SentenceTransformers-based output
+        # ("cosine-NDCG@10") because reports and comparators read them.
+        renamed = {
+            f"cosine-{name.upper()}": value for name, value in aggregated.items()
+        }
+        return renamed, per_query
 
     def run(self) -> TaskResult:
         """Execute the Information Retrieval evaluation task.
@@ -275,11 +199,7 @@ class InformationRetrieval(BaseTask):
         start_time = time.time()
 
         try:
-            # Choose evaluation method based on encoder type
-            if self._use_sentence_transformers_evaluator():
-                metrics = self._run_with_sentence_transformers()
-            else:
-                metrics = self._run_with_manual_search()
+            metrics, per_query = self._evaluate()
 
             runtime = time.time() - start_time
 
@@ -291,6 +211,7 @@ class InformationRetrieval(BaseTask):
                 status="success",
                 metrics=metrics,
                 runtime_seconds=runtime,
+                item_scores=per_query,
                 metadata={
                     "corpus_size": len(self.task_data.corpus),
                     "query_count": len(self.task_data.queries),
@@ -319,71 +240,28 @@ class InformationRetrieval(BaseTask):
 
     @staticmethod
     def get_export_columns(result: TaskResult) -> Dict[str, Any]:
-        """Get IR-specific export columns."""
+        """Get IR-specific export columns (None when a cutoff was not computed)."""
         metrics = result.metrics
-        return {
-            "ndcg@10": round(metrics.get("cosine-NDCG@10", 0), 4),
-            "mrr@10": round(metrics.get("cosine-MRR@10", 0), 4),
-            "map@10": round(metrics.get("cosine-MAP@10", 0), 4),
-            "precision@10": round(metrics.get("cosine-PRECISION@10", 0), 4),
-            "recall@10": round(metrics.get("cosine-RECALL@10", 0), 4),
-        }
+        columns = {}
+        for name in ("ndcg", "mrr", "map", "precision", "recall"):
+            value = metrics.get(f"cosine-{name.upper()}@10")
+            columns[f"{name}@10"] = None if value is None else round(value, 4)
+        return columns
 
     @staticmethod
     def format_markdown_report(result: TaskResult) -> List[str]:
-        """Format IR results as markdown."""
+        """Format IR results as markdown. Cutoffs that were not computed show '-'."""
         import pandas as pd
 
         metrics = result.metrics
-        lines = []
-
-        lines.append("#### Performance Metrics")
-        lines.append("")
-
-        # Create DataFrame for metrics table
-        data = {
-            "Metric": ["NDCG", "MRR", "MAP"],
-            "@1": [
-                metrics.get("cosine-NDCG@1", 0),
-                metrics.get("cosine-MRR@1", 0),
-                metrics.get("cosine-MAP@1", 0),
-            ],
-            "@3": [
-                metrics.get("cosine-NDCG@3", 0),
-                metrics.get("cosine-MRR@3", 0),
-                metrics.get("cosine-MAP@3", 0),
-            ],
-            "@5": [
-                metrics.get("cosine-NDCG@5", 0),
-                metrics.get("cosine-MRR@5", 0),
-                metrics.get("cosine-MAP@5", 0),
-            ],
-            "@10": [
-                metrics.get("cosine-NDCG@10", 0),
-                metrics.get("cosine-MRR@10", 0),
-                metrics.get("cosine-MAP@10", 0),
-            ],
-        }
-        df = pd.DataFrame(data)
-
-        # Format numbers to 4 decimals
-        for col in ["@1", "@3", "@5", "@10"]:
-            df[col] = df[col].apply(lambda x: f"{x:.4f}")
-
-        lines.append(df.to_markdown(index=False))
-        lines.append("")
-        lines.append("#### Analysis")
-        lines.append("")
-
-        # Performance interpretation
-        ndcg_10 = metrics.get("cosine-NDCG@10", 0)
-        if ndcg_10 >= 0.8:
-            lines.append("- 🟢 **Excellent** retrieval performance (NDCG@10 ≥ 0.8)")
-        elif ndcg_10 >= 0.7:
-            lines.append("- 🟢 **Good** retrieval performance (NDCG@10 ≥ 0.7)")
-        elif ndcg_10 >= 0.5:
-            lines.append("- 🟡 **Moderate** retrieval performance (NDCG@10 ≥ 0.5)")
-        else:
-            lines.append("- 🔴 **Poor** retrieval performance (NDCG@10 < 0.5)")
-
-        return lines
+        ks = sorted(
+            {int(key.rsplit("@", 1)[1]) for key in metrics if key.startswith("cosine-")}
+        )
+        rows = []
+        for name in ("NDCG", "MRR", "MAP", "PRECISION", "RECALL"):
+            row = {"Metric": name}
+            for k in ks:
+                value = metrics.get(f"cosine-{name}@{k}")
+                row[f"@{k}"] = "-" if value is None else f"{value:.4f}"
+            rows.append(row)
+        return ["#### Ranking Metrics", "", pd.DataFrame(rows).to_markdown(index=False)]

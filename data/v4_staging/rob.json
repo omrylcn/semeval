@@ -1,0 +1,975 @@
+{
+  "name": "Linguistic Robustness (Morphology, Typo, Negation)",
+  "enabled": true,
+  "morphology": [
+    {
+      "id": "m0",
+      "original": "Bankadaki mevduatı vadesinden önce çektim.",
+      "modified": "Bankadaki mevduatımı vadesinden önce çektim.",
+      "category": "iyelik",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m1",
+      "original": "Bankanın onayladığı kredi hesaba yarın yatacak.",
+      "modified": "Bankanın onayladığı kredim hesaba yarın yatacak.",
+      "category": "iyelik",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m2",
+      "original": "Şirketin hissesi bugün borsada değer kazandı.",
+      "modified": "Şirketin hisseleri bugün borsada değer kazandı.",
+      "category": "çoğul",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m3",
+      "original": "Hazine bu ay yeni tahvil ihraç edecek.",
+      "modified": "Hazine bu ay yeni tahviller ihraç edecek.",
+      "category": "çoğul",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m4",
+      "original": "Kredi kartı borcumu bankanın şubesinden ödedim.",
+      "modified": "Kredi kartı borcumu bankanın şubesinde ödedim.",
+      "category": "hal_eki",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m5",
+      "original": "Bu yıl borsada epey para kazandım.",
+      "modified": "Bu yıl borsadan epey para kazandım.",
+      "category": "hal_eki",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m6",
+      "original": "Merkez Bankası enflasyon seyrini yakından izliyor.",
+      "modified": "Merkez Bankası enflasyonun seyrini yakından izliyor.",
+      "category": "ilgi",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m7",
+      "original": "Ekonomistler büyüme kalitesini sorgulamaya başladı.",
+      "modified": "Ekonomistler büyümenin kalitesini sorgulamaya başladı.",
+      "category": "ilgi",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m8",
+      "original": "Şirketin hisse fiyatı bugün sert düştü.",
+      "modified": "Şirketin hissesinin fiyatı bugün sert düştü.",
+      "category": "karmaşık",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m9",
+      "original": "Merkez Bankası kararı piyasaları rahatlattı.",
+      "modified": "Merkez Bankasının kararı piyasaları rahatlattı.",
+      "category": "karmaşık",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m10",
+      "original": "Dünkü duruşmada tanık ifadesi tutanağa geçirildi, karar ise ertelendi.",
+      "modified": "Dünkü duruşmada tanık ifadeleri tutanağa geçirildi, karar ise ertelendi.",
+      "category": "çoğul",
+      "domain": "hukuk",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m11",
+      "original": "Hastanın tahlil sonucu yarın öğleden sonra çıkacak.",
+      "modified": "Hastanın tahlil sonuçları yarın öğleden sonra çıkacak.",
+      "category": "çoğul",
+      "domain": "sağlık",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m12",
+      "original": "Saha çalışmasında görüştüğümüz göçmen aile Konya'ya yerleşmiş.",
+      "modified": "Saha çalışmasında görüştüğümüz göçmen aileler Konya'ya yerleşmiş.",
+      "category": "çoğul",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m13",
+      "original": "Yoğun kar yağışı yüzünden sabahki vapur seferi iptal edildi.",
+      "modified": "Yoğun kar yağışı yüzünden sabahki vapur seferleri iptal edildi.",
+      "category": "çoğul",
+      "domain": "genel",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m14",
+      "original": "Dava dosyasını yarın öğleden önce adliyeden alacağım.",
+      "modified": "Dava dosyamı yarın öğleden önce adliyeden alacağım.",
+      "category": "iyelik",
+      "domain": "hukuk",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m15",
+      "original": "Tansiyon ilacı eczanede kalmış, yarın gidip alacağım.",
+      "modified": "Tansiyon ilacım eczanede kalmış, yarın gidip alacağım.",
+      "category": "iyelik",
+      "domain": "sağlık",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m16",
+      "original": "Yüksek lisans tezi kuşaklar arası değer değişimini inceliyor.",
+      "modified": "Yüksek lisans tezim kuşaklar arası değer değişimini inceliyor.",
+      "category": "iyelik",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m17",
+      "original": "Arabanın lastiği şehir dışına çıkarken yolda patladı.",
+      "modified": "Arabamın lastiği şehir dışına çıkarken yolda patladı.",
+      "category": "iyelik",
+      "domain": "genel",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m18",
+      "original": "Avukat dün mahkemeye dilekçe sundu ve ek süre istedi.",
+      "modified": "Avukat dün mahkemeye dilekçeyi sundu ve ek süre istedi.",
+      "category": "hal_eki",
+      "domain": "hukuk",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m19",
+      "original": "Bu yıl geçen yıldan daha fazla grip vakası görüldü.",
+      "modified": "Bu yıl geçen yıla göre daha fazla grip vakası görüldü.",
+      "category": "hal_eki",
+      "domain": "sağlık",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m20",
+      "original": "Katılımcılardan bazıları demografik soruları boş bıraktı.",
+      "modified": "Katılımcıların bazıları demografik soruları boş bıraktı.",
+      "category": "hal_eki",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m21",
+      "original": "Annemle akşam telefonda uzun uzun konuştuk.",
+      "modified": "Annemle akşam telefonla uzun uzun konuştuk.",
+      "category": "hal_eki",
+      "domain": "genel",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m22",
+      "original": "Mahkeme kararı geçen hafta taraflara tebliğ edildi.",
+      "modified": "Mahkemenin kararı geçen hafta taraflara tebliğ edildi.",
+      "category": "ilgi",
+      "domain": "hukuk",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m23",
+      "original": "Geçen aydan beri hastane bahçesinde de sigara içmek yasak.",
+      "modified": "Geçen aydan beri hastanenin bahçesinde de sigara içmek yasak.",
+      "category": "ilgi",
+      "domain": "sağlık",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m24",
+      "original": "Çamlıköy nüfusu son yirmi yılda yarı yarıya azaldı.",
+      "modified": "Çamlıköy'ün nüfusu son yirmi yılda yarı yarıya azaldı.",
+      "category": "ilgi",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m25",
+      "original": "Apartman kapısı gece yarısından sonra kilitleniyor.",
+      "modified": "Apartmanın kapısı gece yarısından sonra kilitleniyor.",
+      "category": "ilgi",
+      "domain": "genel",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m26",
+      "original": "Bu mağaza her pazar sabah onda açılır.",
+      "modified": "Bu mağaza her pazar sabah onda açılıyor.",
+      "category": "zaman_kipi",
+      "domain": "genel",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m27",
+      "original": "Avukatımdan öğrendim, duruşma 14 Mart'a ertelendi.",
+      "modified": "Avukatımdan öğrendim, duruşma 14 Mart'a ertelenmiş.",
+      "category": "zaman_kipi",
+      "domain": "hukuk",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m28",
+      "original": "Kliniğimizde her kış grip vakaları artar.",
+      "modified": "Kliniğimizde her kış grip vakaları artıyor.",
+      "category": "zaman_kipi",
+      "domain": "sağlık",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m29",
+      "original": "Kente göç eden ailelerde çocuk sayısı bir iki kuşak içinde düşer.",
+      "modified": "Kente göç eden ailelerde çocuk sayısı bir iki kuşak içinde düşüyor.",
+      "category": "zaman_kipi",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m30",
+      "original": "Bu perşembe PPK toplantısının ardından faiz kararı saat 14.00'te açıklanıyor.",
+      "modified": "Bu perşembe PPK toplantısının ardından faiz kararı saat 14.00'te açıklanacak.",
+      "category": "zaman_kipi",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m31",
+      "original": "Kira artışında yasal bir üst sınır var mı?",
+      "modified": "Kira artışında yasal bir üst sınır var mıdır?",
+      "category": "soru_eki",
+      "domain": "hukuk",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m32",
+      "original": "Doktorun yazdığı ilacı aç karnına mı almalıyım?",
+      "modified": "Doktorun yazdığı ilacı aç karnına almalı mıyım?",
+      "category": "soru_eki",
+      "domain": "sağlık",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m33",
+      "original": "Vadeli hesabı erken bozarsam faizin tamamı mı yanar?",
+      "modified": "Vadeli hesabı erken bozarsam faizin tamamı yanar mı?",
+      "category": "soru_eki",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m34",
+      "original": "İç göç büyükşehirlerdeki kira artışını hızlandırıyor mu?",
+      "modified": "İç göç büyükşehirlerdeki kira artışını hızlandırıyor mudur?",
+      "category": "soru_eki",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m35",
+      "original": "Yarınki tren seferleri iptal mi edildi?",
+      "modified": "Yarınki tren seferleri iptal edildi mi?",
+      "category": "soru_eki",
+      "domain": "genel",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m36",
+      "original": "Sözleşme maddesi iki tarafın onayıyla geçen ay değiştirildi.",
+      "modified": "Sözleşmedeki madde iki tarafın onayıyla geçen ay değiştirildi.",
+      "category": "karmaşık",
+      "domain": "hukuk",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m37",
+      "original": "Kış aylarında yoğun bakım ünitesinin doluluk oranı yüzde 92'ye çıktı.",
+      "modified": "Kış aylarında yoğun bakım ünitesindeki doluluk oranı yüzde 92'ye çıktı.",
+      "category": "karmaşık",
+      "domain": "sağlık",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m38",
+      "original": "Kadın istihdam oranı son on yılda arttı ama hâlâ OECD ortalamasının altında.",
+      "modified": "Kadınların istihdam oranı son on yılda arttı ama hâlâ OECD ortalamasının altında.",
+      "category": "karmaşık",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "m39",
+      "original": "Bayram dönüşü otoyol trafiği akşam saatlerinde yoğunlaştı.",
+      "modified": "Bayram dönüşü otoyoldaki trafik akşam saatlerinde yoğunlaştı.",
+      "category": "karmaşık",
+      "domain": "genel",
+      "expected_similarity": "high"
+    }
+  ],
+  "typo": [
+    {
+      "id": "t0",
+      "correct": "Enflasyon bu ay beklentilerin üzerinde geldi.",
+      "typo": "Enfilasyon bu ay beklentilerin üzerinde geldi.",
+      "type": "türkçe_ses",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t3",
+      "correct": "Yatırım fonlarında getiri bu yıl düşük kaldı.",
+      "typo": "Yatirim fonlarinda getiri bu yil dusuk kaldi.",
+      "type": "türkçe_karakter",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t4",
+      "correct": "Bankadan aldığım kredinin ilk ödemesini gelecek ay yapacağım.",
+      "typo": "Bankadan aldığım kreidnin ilk ödemesini gelecek ay yapacağım.",
+      "type": "harf_değişimi",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t5",
+      "correct": "Kredi kartı faizi yine arttı mı?",
+      "typo": "Kredi kartı faiizi yine arttı mı?",
+      "type": "fazla_harf",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t6",
+      "correct": "Borsa bugün güne yükselişle başladı.",
+      "typo": "Boras bugün güne yükselişle başladı.",
+      "type": "harf_değişimi",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t7",
+      "correct": "Ekonomide büyüme üçüncü çeyrekte yavaşladı.",
+      "typo": "Ekonomide byüme üçüncü çeyrekte yavaşladı.",
+      "type": "eksik_harf",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t8",
+      "correct": "Aylık geliriniz kira ödemesini karşılamıyorsa başvurunuz reddedilebilir.",
+      "typo": "Aylık geliiriniz kira ödemesini karşılamıyorsa başvurunuz reddedilebilir.",
+      "type": "fazla_harf",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t9",
+      "correct": "Portföyümün yarısını altın oluşturuyor.",
+      "typo": "Portfoyumun yarisini altin olusturuyor.",
+      "type": "türkçe_karakter",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t10",
+      "correct": "Çocuğumun ateşi üç gündür düşmüyor, ne yapmalıyım?",
+      "typo": "Cocugumun atesi uc gundur dusmuyor, ne yapmaliyim?",
+      "type": "türkçe_karakter",
+      "domain": "sağlık",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t11",
+      "correct": "Kıdem tazminatı hesaplanırken brüt maaş mı esas alınıyor, net mi?",
+      "typo": "Kidem tazminati hesaplanirken brut maas mi esas aliniyor, net mi?",
+      "type": "türkçe_karakter",
+      "domain": "hukuk",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t12",
+      "correct": "Göç eden ailelerin çocukları okula uyum sağlamakta zorlanıyor.",
+      "typo": "Goc eden ailelerin cocuklari okula uyum saglamakta zorlaniyor.",
+      "type": "türkçe_karakter",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t13",
+      "correct": "Mahkeme, davalının süre aşımı itirazını haklı buldu.",
+      "typo": "Mahkene, davalının süre aşımı itirazını haklı bıldu.",
+      "type": "klavye",
+      "domain": "hukuk",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t14",
+      "correct": "Tansiyonumu her sabah aynı saatte ölçüyorum ama değerler çok oynuyor.",
+      "typo": "Tansiyonumu her sabah aynı saattw ölçüyorum ama değerler çok oynıyor.",
+      "type": "klavye",
+      "domain": "sağlık",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t15",
+      "correct": "Gençlerin sosyal medyada geçirdiği süre pandemiden sonra neredeyse ikiye katlandı.",
+      "typo": "Gençlerin sosyal medyada geçirdiği süre pandemiden sonra neredeyse ikiye katlanfı.",
+      "type": "klavye",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t16",
+      "correct": "Yarın sabah erkenden yola çıkacağız, eşyaları akşamdan hazırla.",
+      "typo": "Yarın sabsh erkenden yola çıkacağız, eşyaları akşamdan hazırka.",
+      "type": "klavye",
+      "domain": "genel",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t17",
+      "correct": "Seçmen katılım oranı genç nüfusta daha düşük kaldı.",
+      "typo": "Seçmen katılım oranı henç nüfusta daha düşük kaldı.",
+      "type": "klavye",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t18",
+      "correct": "Taraflar uyuşmazlığı arabuluculuk yoluyla çözmeye karar verdi.",
+      "typo": "Taraflar uyuşmazlığı arabuluculk yoluyla çözmeye karar vedi.",
+      "type": "eksik_harf",
+      "domain": "hukuk",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t19",
+      "correct": "Antibiyotiği üç gündür kullanıyorum ve kendimi iyi hissediyorum. Kutuyu bitirmem şart mı?",
+      "typo": "Antibiyotiği üç gündür kulanıyorum ve kendimi iyi hissediyorum. Kutuyu bitirmem şart mı?",
+      "type": "eksik_harf",
+      "domain": "sağlık",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t20",
+      "correct": "Nitel araştırmalarda örneklem genellikle küçük tutulur.",
+      "typo": "Nitel araştırmalarda örneklem genelikle küçük tutulur.",
+      "type": "eksik_harf",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t21",
+      "correct": "Bu akşamki konser yağmur nedeniyle ertelendi.",
+      "typo": "Bu akşamki konser yağmur nedeniyle ertelndi.",
+      "type": "eksik_harf",
+      "domain": "genel",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t22",
+      "correct": "Grip aşısı özellikle yaşlılar ve kronik hastalar için önerilir.",
+      "typo": "Grip aşısı özelllikle yaşlılar ve kronik hastalar için önerilir.",
+      "type": "fazla_harf",
+      "domain": "sağlık",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t23",
+      "correct": "Boşanma davası açmak için önce bir avukata danışmak gerekir mi?",
+      "typo": "Boşanma davası açmak için önce bir avukkata danışmak gerekir mi?",
+      "type": "fazla_harf",
+      "domain": "hukuk",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t24",
+      "correct": "Şehir merkezindeki otoparklar hafta sonu ücretsiz olacakmış, duyan var mı?",
+      "typo": "Şehir merkezindeki otoparklar hafta sonu ücretsizz olacakmış, duyan var mı?",
+      "type": "fazla_harf",
+      "domain": "genel",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t25",
+      "correct": "Sosyologlar bu değişimi bireyselleşmenin bir sonucu olarak yorumluyor.",
+      "typo": "Sosyologlar bu değişimi bireyselleşmenin bir sonucu olraak yorumluyor.",
+      "type": "harf_değişimi",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t26",
+      "correct": "Tansiyonum yükselince acil servise başvurdum.",
+      "typo": "Tansiyonum yükselince acil servise başvrudum.",
+      "type": "harf_değişimi",
+      "domain": "sağlık",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t27",
+      "correct": "Yarın sabah Ankara'da kuvvetli kar yağışı bekleniyor.",
+      "typo": "Yarın sabah Ankara'da kuvvetli kar yağışı bkeleniyor.",
+      "type": "harf_değişimi",
+      "domain": "genel",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t28",
+      "correct": "Kazadan sonra ambulans yaklaşık on dakika içinde olay yerine ulaştı.",
+      "typo": "Kazadan sonra ambülans yaklaşık on dakka içinde olay yerine ulaştı.",
+      "type": "türkçe_ses",
+      "domain": "sağlık",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t29",
+      "correct": "Tanık hakkında yanlış beyanda bulunduğu gerekçesiyle suç duyurusu yapıldı.",
+      "typo": "Tanık hakkında yalnış beyanda bulunduğu gerekçesiyle suç duyurusu yapıldı.",
+      "type": "türkçe_ses",
+      "domain": "hukuk",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t30",
+      "correct": "Görüşmeye katılan herkes en çok yalnız yaşamaktan yakındı.",
+      "typo": "Görüşmeye katılan herkez en çok yanlız yaşamaktan yakındı.",
+      "type": "türkçe_ses",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t31",
+      "correct": "Telefonumun şarjı bitti, herhalde akşama kadar ulaşamazsın.",
+      "typo": "Telefonumun şarzı bitti, heralde akşama kadar ulaşamazsın.",
+      "type": "türkçe_ses",
+      "domain": "genel",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t32",
+      "correct": "Ankete katılanların çoğu da bu görüşü paylaşıyor.",
+      "typo": "Ankete katılanların çoğuda bu görüşü paylaşıyor.",
+      "type": "bitişik_ayrı",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t33",
+      "correct": "Her şey yolunda giderse yarın akşam İzmir'de olacağız.",
+      "typo": "Herşey yolunda giderse yarın akşam İzmir'de olacağız.",
+      "type": "bitişik_ayrı",
+      "domain": "genel",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t34",
+      "correct": "Ben de aynı ilacı kullanıyorum, bana da baş ağrısı yaptı.",
+      "typo": "Bende aynı ilacı kullanıyorum, banada baş ağrısı yaptı.",
+      "type": "bitişik_ayrı",
+      "domain": "sağlık",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t35",
+      "correct": "Avukatım dedi ki dava en az iki yıl sürebilir.",
+      "typo": "Avukatım dediki dava en az iki yıl sürebilir.",
+      "type": "bitişik_ayrı",
+      "domain": "hukuk",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t36",
+      "correct": "Faiz kararı bugün açıklanacak mı, yoksa toplantı ertelendi mi?",
+      "typo": "Faiz kararı bugün açıklanacakmı, yoksa toplantı ertelendimi?",
+      "type": "bitişik_ayrı",
+      "domain": "finans",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t37",
+      "correct": "İstanbul'daki metro hattı hafta sonu bakım nedeniyle kapalı olacak.",
+      "typo": "istanbul'daki metro hattı hafta sonu bakım nedeniyle kapalı olacak.",
+      "type": "büyük_küçük",
+      "domain": "genel",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t38",
+      "correct": "İŞ SÖZLEŞMESİNİN FESHİNDE İHBAR SÜRESİ NASIL HESAPLANIR?",
+      "typo": "IŞ SÖZLEŞMESININ FESHINDE IHBAR SÜRESI NASIL HESAPLANIR?",
+      "type": "ı_i",
+      "domain": "hukuk",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t39",
+      "correct": "Kırık kolu alçıya alınan çocuk bugün taburcu oldu.",
+      "typo": "Kirik kolu alçiya alinan çocuk bugün taburcu oldu.",
+      "type": "ı_i",
+      "domain": "sağlık",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t40",
+      "correct": "İnsan hakları eğitimi lise müfredatına eklendi.",
+      "typo": "Insan hakları eğitimi lise müfredatına eklendi.",
+      "type": "ı_i",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "high"
+    },
+    {
+      "id": "t41",
+      "correct": "Bu yıl İzmir'deki konut fiyatları hızla yükseldi.",
+      "typo": "Bu yıl Izmir'deki konut fiyatları hızla yükseldi.",
+      "type": "ı_i",
+      "domain": "finans",
+      "expected_similarity": "high"
+    }
+  ],
+  "negation": [
+    {
+      "id": "n0",
+      "sentence1": "Kredi çekmek mantıklı bir karar.",
+      "sentence2": "Kredi çekmek mantıklı bir karar değil.",
+      "type": "değil",
+      "domain": "finans",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n1",
+      "sentence1": "Borsa İstanbul'da ana endeks bugün yükseldi.",
+      "sentence2": "Borsa İstanbul'da ana endeks bugün yükselmedi.",
+      "type": "olumsuzluk_eki",
+      "domain": "finans",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n2",
+      "sentence1": "Faiz oranları düştü.",
+      "sentence2": "Faiz oranları düşmedi.",
+      "type": "olumsuzluk_eki",
+      "domain": "finans",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n3",
+      "sentence1": "Bu yatırım kârlı.",
+      "sentence2": "Bu yatırım kârlı değil.",
+      "type": "değil",
+      "domain": "finans",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n4",
+      "sentence1": "Yıllık enflasyon eylülde yükseldi.",
+      "sentence2": "Yıllık enflasyon eylülde düştü.",
+      "type": "zıt_kelime",
+      "domain": "finans",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n5",
+      "sentence1": "Dolar bu hafta TL karşısında güçlendi.",
+      "sentence2": "Dolar bu hafta TL karşısında zayıfladı.",
+      "type": "zıt_kelime",
+      "domain": "finans",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n6",
+      "sentence1": "Borsa bu yıl yatırımcısına kazandırdı.",
+      "sentence2": "Borsa bu yıl yatırımcısına kaybettirdi.",
+      "type": "zıt_kelime",
+      "domain": "finans",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n7",
+      "sentence1": "Bankalar konut kredisi faizini bu ay artırdı.",
+      "sentence2": "Bankalar konut kredisi faizini bu ay azalttı.",
+      "type": "zıt_kelime",
+      "domain": "finans",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n8",
+      "sentence1": "Enflasyon arttı ve ekonomik büyüme sürdü.",
+      "sentence2": "Enflasyon arttı ve ekonomik büyüme durdu.",
+      "type": "zıt_kelime",
+      "domain": "finans",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n9",
+      "sentence1": "Veriler açıklandıktan sonra borsa yükseldi.",
+      "sentence2": "Veriler açıklandıktan sonra borsa düştü.",
+      "type": "zıt_kelime",
+      "domain": "finans",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n10",
+      "sentence1": "Mahkeme, davacının manevi tazminat talebini kabul etti.",
+      "sentence2": "Mahkeme, davacının manevi tazminat talebini kabul etmedi.",
+      "type": "olumsuzluk_eki",
+      "domain": "hukuk",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n11",
+      "sentence1": "Yeni tedavi yöntemi hastanın ağrısını azalttı.",
+      "sentence2": "Yeni tedavi yöntemi hastanın ağrısını azaltmadı.",
+      "type": "olumsuzluk_eki",
+      "domain": "sağlık",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n12",
+      "sentence1": "Bu araştırmanın bulguları tüm topluma genellenebilir.",
+      "sentence2": "Bu araştırmanın bulguları tüm topluma genellenemez.",
+      "type": "olumsuzluk_eki",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n13",
+      "sentence1": "Valilik, okulların yarın tatil edileceğini açıkladı.",
+      "sentence2": "Valilik, okulların yarın tatil edilmeyeceğini açıkladı.",
+      "type": "olumsuzluk_eki",
+      "domain": "genel",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n14",
+      "sentence1": "Bu sözleşmeye göre kira artışı için kiracının yazılı onayı gerekli.",
+      "sentence2": "Bu sözleşmeye göre kira artışı için kiracının yazılı onayı gerekli değil.",
+      "type": "değil",
+      "domain": "hukuk",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n15",
+      "sentence1": "Doktora göre hastanın böbrek fonksiyonlarındaki bozulma ciddi.",
+      "sentence2": "Doktora göre hastanın böbrek fonksiyonlarındaki bozulma ciddi değil.",
+      "type": "değil",
+      "domain": "sağlık",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n16",
+      "sentence1": "Anketin örneklemi ülke nüfusunu temsil edecek kadar geniş.",
+      "sentence2": "Anketin örneklemi ülke nüfusunu temsil edecek kadar geniş değil.",
+      "type": "değil",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n17",
+      "sentence1": "Yeni açılan kütüphane hafta sonları ziyaretçilere açık.",
+      "sentence2": "Yeni açılan kütüphane hafta sonları ziyaretçilere açık değil.",
+      "type": "değil",
+      "domain": "genel",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n18",
+      "sentence1": "Bu kira sözleşmesinde erken tahliye hâlinde ceza şartı var.",
+      "sentence2": "Bu kira sözleşmesinde erken tahliye hâlinde ceza şartı yok.",
+      "type": "yok",
+      "domain": "hukuk",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n19",
+      "sentence1": "Avukatın söylediğine göre sanığın adli sicil kaydı var.",
+      "sentence2": "Avukatın söylediğine göre sanığın adli sicil kaydı yok.",
+      "type": "yok",
+      "domain": "hukuk",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n20",
+      "sentence1": "Epikrize “Hastanın penisiline alerjisi var” diye not düşülmüş.",
+      "sentence2": "Epikrize “Hastanın penisiline alerjisi yok” diye not düşülmüş.",
+      "type": "yok",
+      "domain": "sağlık",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n21",
+      "sentence1": "Araştırmada kadın ve erkek katılımcıların yanıtları arasında anlamlı bir fark var.",
+      "sentence2": "Araştırmada kadın ve erkek katılımcıların yanıtları arasında anlamlı bir fark yok.",
+      "type": "yok",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n22",
+      "sentence1": "Akşamki Ankara treninde boş koltuk var.",
+      "sentence2": "Akşamki Ankara treninde boş koltuk yok.",
+      "type": "yok",
+      "domain": "genel",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n23",
+      "sentence1": "Gece ikide ilçede açık eczane var, nöbetçi listesine baktım.",
+      "sentence2": "Gece ikide ilçede açık eczane yok, nöbetçi listesine baktım.",
+      "type": "yok",
+      "domain": "genel",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n24",
+      "sentence1": "Bu ilacın hiç yan etkisi olmadığı söylenemez.",
+      "sentence2": "Bu ilacın hiç yan etkisi olmadığı söylenebilir.",
+      "type": "çift_olumsuzluk",
+      "domain": "sağlık",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n25",
+      "sentence1": "Duruşmadaki deliller incelendiğinde sanığın suçsuz olmadığı anlaşıldı.",
+      "sentence2": "Duruşmadaki deliller incelendiğinde sanığın suçsuz olduğu anlaşıldı.",
+      "type": "çift_olumsuzluk",
+      "domain": "hukuk",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n26",
+      "sentence1": "Şirketin borçlarını ödeyememe ihtimali göz ardı edilemez.",
+      "sentence2": "Şirketin borçlarını ödeyememe ihtimali göz ardı edilebilir.",
+      "type": "çift_olumsuzluk",
+      "domain": "finans",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n27",
+      "sentence1": "Uzmanlara göre gençlerin siyasete ilgisiz olduğu iddiası temelsiz değil.",
+      "sentence2": "Uzmanlara göre gençlerin siyasete ilgisiz olduğu iddiası temelsiz.",
+      "type": "çift_olumsuzluk",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n28",
+      "sentence1": "Belediye, mahalle sakinlerinin itirazını reddetmedi.",
+      "sentence2": "Belediye, mahalle sakinlerinin itirazını reddetti.",
+      "type": "olumsuzluk_eki",
+      "domain": "genel",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n29",
+      "sentence1": "Yolsuzluk davasında yargılanan sanıkların hepsi beraat etti.",
+      "sentence2": "Yolsuzluk davasında yargılanan sanıkların hiçbiri beraat etmedi.",
+      "type": "niceleyici",
+      "domain": "hukuk",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n30",
+      "sentence1": "Kanun teklifine bütün milletvekilleri olumlu oy verdi.",
+      "sentence2": "Kanun teklifine hiçbir milletvekili olumlu oy vermedi.",
+      "type": "niceleyici",
+      "domain": "hukuk",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n31",
+      "sentence1": "Klinik çalışmaya katılan hastaların tamamında ateş düştü.",
+      "sentence2": "Klinik çalışmaya katılan hastaların hiçbirinde ateş düşmedi.",
+      "type": "niceleyici",
+      "domain": "sağlık",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n32",
+      "sentence1": "Görüşülen öğretmenlerin hepsi yeni müfredatı destekliyor.",
+      "sentence2": "Görüşülen öğretmenlerin hiçbiri yeni müfredatı desteklemiyor.",
+      "type": "niceleyici",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n33",
+      "sentence1": "Bu otobüs her zaman tam saatinde kalkar.",
+      "sentence2": "Bu otobüs hiçbir zaman tam saatinde kalkmaz.",
+      "type": "niceleyici",
+      "domain": "genel",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n34",
+      "sentence1": "Mahallede herkes yeni park projesinden memnun.",
+      "sentence2": "Mahallede kimse yeni park projesinden memnun değil.",
+      "type": "niceleyici",
+      "domain": "genel",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n35",
+      "sentence1": "Geçen hafta hem faiz hem de döviz kuru yükseldi.",
+      "sentence2": "Geçen hafta ne faiz ne de döviz kuru yükseldi.",
+      "type": "bağlaç",
+      "domain": "finans",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n36",
+      "sentence1": "Toplantıya ya genel müdür ya da yardımcısı katılacak.",
+      "sentence2": "Toplantıya ne genel müdür ne de yardımcısı katılacak.",
+      "type": "bağlaç",
+      "domain": "genel",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n37",
+      "sentence1": "Muayenede hem ateş hem de döküntü tespit edildi.",
+      "sentence2": "Muayenede ne ateş ne de döküntü tespit edildi.",
+      "type": "bağlaç",
+      "domain": "sağlık",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n38",
+      "sentence1": "Kiracı ancak yazılı bildirimde bulunursa sözleşmeyi feshedebilir.",
+      "sentence2": "Kiracı yazılı bildirimde bulunmasa da sözleşmeyi feshedebilir.",
+      "type": "bağlaç",
+      "domain": "hukuk",
+      "expected_similarity": "low"
+    },
+    {
+      "id": "n39",
+      "sentence1": "Katılımcılar hem eğitim hem de gelir düzeyi bakımından benzerdi.",
+      "sentence2": "Katılımcılar ne eğitim ne de gelir düzeyi bakımından benzerdi.",
+      "type": "bağlaç",
+      "domain": "sosyal bilimler",
+      "expected_similarity": "low"
+    }
+  ],
+  "config": {
+    "morphology_threshold": 0.85,
+    "typo_threshold": 0.75,
+    "negation_threshold": 0.5
+  }
+}

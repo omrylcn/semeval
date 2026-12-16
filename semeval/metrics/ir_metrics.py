@@ -1,9 +1,10 @@
 """Information Retrieval metrics.
 
-Simplified IR metrics for when we can't use SentenceTransformers evaluator.
+Graded-relevance ranking metrics computed per query. Every encoder goes
+through these functions, so scores are comparable across encoder types.
 """
 
-from typing import Dict, List
+from typing import Dict, List, Optional
 
 import numpy as np
 
@@ -30,12 +31,15 @@ def compute_ranking_metrics(
     # Convert to relevance list
     relevances = [relevant_doc_ids.get(doc_id, 0) for doc_id in retrieved_doc_ids]
     total_relevant = len([s for s in relevant_doc_ids.values() if s > 0])
+    # The ideal ranking comes from every judged document, not only the
+    # retrieved ones; otherwise missing a relevant document inflates NDCG.
+    ideal_relevances = [s for s in relevant_doc_ids.values() if s > 0]
 
     metrics = {}
 
     for k in k_values:
         # NDCG@k
-        metrics[f"ndcg@{k}"] = _ndcg_at_k(relevances, k)
+        metrics[f"ndcg@{k}"] = _ndcg_at_k(relevances, k, ideal_relevances)
         # MRR@k
         metrics[f"mrr@{k}"] = _mrr_at_k(relevances, k)
         # Precision@k
@@ -75,10 +79,18 @@ def _dcg_at_k(relevances: List[int], k: int) -> float:
     return sum(rel / np.log2(idx + 2) for idx, rel in enumerate(relevances))
 
 
-def _ndcg_at_k(relevances: List[int], k: int) -> float:
-    """NDCG@k."""
+def _ndcg_at_k(
+    relevances: List[int], k: int, ideal_relevances: Optional[List[int]] = None
+) -> float:
+    """NDCG@k.
+
+    ``ideal_relevances`` holds the grades of all relevant documents for the
+    query. When omitted, the ideal is built from ``relevances`` alone, which is
+    only correct if every relevant document appears in ``relevances``.
+    """
     dcg = _dcg_at_k(relevances, k)
-    ideal = sorted(relevances, reverse=True)
+    ideal_source = relevances if ideal_relevances is None else ideal_relevances
+    ideal = sorted(ideal_source, reverse=True)
     idcg = _dcg_at_k(ideal, k)
     return dcg / idcg if idcg > 0 else 0.0
 

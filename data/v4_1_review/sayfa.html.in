@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Türkçe metin incelemesi · 4.1</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f1;color:#173b3a;font:16px/1.55 system-ui}main{max-width:870px;margin:24px auto;padding:0 16px}header,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:clamp(19px,4vw,25px);margin:0}h2{margin:0;font-size:19px}p{margin:.5em 0}small,label{font-size:14px;color:#445e5d}article{background:white;border:1px solid #d5e0da;padding:clamp(14px,4vw,30px);border-radius:15px;margin:16px 0}button,select,input,textarea{font:inherit;border:1px solid #adbebb;border-radius:7px;padding:8px 11px;background:white;color:inherit;max-width:100%}button{cursor:pointer}button:hover{background:#eaf4eb}button[aria-pressed=true],.primary{background:#0a6356;color:white}button.primary:hover{background:#145347}button:disabled{opacity:.45;cursor:auto}.row{margin:12px 0}.field{margin:14px 0;padding:8px 16px;border-left:3px solid #97c5af;background:#f6f9f7;overflow-wrap:anywhere;font-size:17px}textarea{display:block;width:100%;margin-top:5px}progress{width:100%;height:9px;accent-color:#177362}nav{justify-content:space-between}#save{color:#975001}#ans{width:100%}#goto{width:91px}footer{font-size:13px;margin:22px 0}
+</style>
+<main>
+<header><h1>Türkçe metin incelemesi · 4.1</h1><button class="primary" id="export">JSON indir</button></header>
+<p>Örnekler kurgusaldır. Her metni kendi bağlamında değerlendir. Uzmanlık bilgisi gerektiren bir noktada “Emin değilim” seçebilirsin.</p>
+<div class="row"><select id="filter" aria-label="Görev"><option value="">Tüm görevler</option></select><button id="open">İlk eksik</button><span id="count"></span></div>
+<progress id="bar"></progress><div id="save" role="status"></div>
+<article><small id="type"></small><h2 id="ask"></h2><div id="content"></div><div id="choices" class="row"></div>
+<label>Metnin doğallığı</label><div id="style" class="row"></div>
+<label>Gerekçe veya düzeltme önerisi<textarea id="note" rows="2"></textarea></label>
+</article>
+<nav><button id="prev">← Önceki</button><label>Sıra <input id="goto" type="number" min="1"></label><button id="next" class="primary">Sonraki →</button></nav>
+<footer>Yanıtlar bu tarayıcıda saklanır. Sonuçları dosya olarak da indir. Bu sayfada eski etiketler ve model sonuçları gösterilmez.</footer>
+</main>
+<script>
+const source="__HASH__", items=__ITEMS__;
+const $=id=>document.getElementById(id), storage="sem41:"+source;
+let answers={},view=items,pos=0;
+try{answers=JSON.parse(localStorage.getItem(storage)||"{}")}catch(e){$('save').textContent="Yerel kayıt kullanılamıyor. JSON indirerek sakla."}
+for(const g of [...new Set(items.map(i=>i.group))].sort())$('filter').add(new Option(g,g));
+function complete(x){const a=answers[x.key];return !!(a&&a.answer?.trim()&&a.style)}
+function stats(){let n=view.filter(complete).length;$('count').textContent=n+" / "+view.length+" tamamlandı";$('bar').max=view.length;$('bar').value=n}
+function change(k,value){const id=view[pos].key;answers[id]={...answers[id],[k]:value};try{localStorage.setItem(storage,JSON.stringify(answers))}catch(e){$('save').textContent="Tarayıcı kaydedemedi. JSON indir."}stats()}
+function buttons(node,k,options){const row=$(node);row.replaceChildren();for(const label of options){let b=document.createElement('button');b.textContent=label;b.setAttribute("aria-pressed",answers[view[pos].key]?.[k]===label);b.onclick=()=>{change(k,label);buttons(node,k,options)};row.append(b)}}
+function render(){
+ let x=view[pos],g=x.group,a=answers[x.key]||{},names=["İfade","A","B"],prompt="Hangi aday ilk ifadenin anlamını daha iyi koruyor?",options=["A","B","İkisi de","Hiçbiri","Emin değilim"];
+ if(g==="Arama"){names=["Sorgu","Belge"];prompt="Belge, kullanıcının sorduğu şeyi ne ölçüde yanıtlıyor?";options=["Tam","Kısmen","Yanıt yok","Emin değilim"]}
+ if(g==="Yazım"){names=["Asıl metin","Yazım örneği"];prompt="Yazım farkı gerçekçi mi ve anlatılmak istenen korunuyor mu?";options=["Evet","Hayır","Emin değilim"]}
+ if(g==="Analoji"){names=["Başlangıç","Karşılığı","Yeni başlangıç"];prompt="İlk iki terim arasındaki ilişkiyi üçüncüye uygularsan hangi sözcük çıkar?"}
+ $('type').textContent=g+" · "+(pos+1)+" / "+view.length;$('ask').textContent=prompt;$('content').replaceChildren();
+ x.texts.forEach((s,i)=>{let d=document.createElement("div"),l=document.createElement("small");l.textContent=names[i];d.className="field";d.append(l,document.createElement('br'),document.createTextNode(s));$('content').append(d)});
+ if(g==="Analoji"){let t=document.createElement('input');t.id="ans";t.placeholder="Yanıtını yaz veya “Emin değilim” yaz";t.value=a.answer||"";t.oninput=()=>change('answer',t.value);$('choices').replaceChildren(t)}
+ else buttons('choices','answer',options);
+ buttons('style','style',["Doğal","Yapay","Anlatım bozuk","Emin değilim"]);$('note').value=a.note||"";
+ $('goto').value=pos+1;$('goto').max=view.length;$('prev').disabled=pos===0;$('next').disabled=pos===view.length-1;stats()}
+$('filter').onchange=e=>{view=items.filter(x=>!e.target.value||x.group===e.target.value);pos=0;render()};
+$('goto').onchange=e=>{pos=Math.min(view.length-1,Math.max(0,Math.floor(+e.target.value)-1));render()};
+$('note').oninput=e=>change("note",e.target.value);
+$('prev').onclick=()=>{if(pos>0)pos--;render()};$('next').onclick=()=>{if(pos+1<view.length)pos++;render()};
+$('open').onclick=()=>{let i=view.findIndex(x=>!complete(x));if(i>=0)pos=i;render()};
+$('export').onclick=()=>{const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([JSON.stringify({version:"4.1",source,date:new Date(),answers},null,2)],{type:'application/json'}));link.download='inceleme-v4-1.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)};
+render();
+</script></html>

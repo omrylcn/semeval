@@ -1,0 +1,226 @@
+{
+ "bge-m3": {
+  "status": {
+   "information_retrieval": "success",
+   "semantic_similarity": "success",
+   "linguistic_robustness": "success",
+   "vector_arithmetic": "success"
+  },
+  "ndcg10": [
+   0.8554908188192744,
+   0.7932572454476254,
+   0.9085719463497498
+  ],
+  "recall10": [
+   0.9541666666666666,
+   0.8986111111111111,
+   0.9930555555555555
+  ],
+  "trip_kolay": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "trip_orta": [
+   0.9821428571428571,
+   0.9464285714285714,
+   1.0
+  ],
+  "trip_zor": [
+   0.8194444444444444,
+   0.7222222222222222,
+   0.9027777777777778
+  ],
+  "zor_sub": {
+   "ek": "4/8",
+   "niceleyici": "8/8",
+   "olumsuzluk": "8/8",
+   "rol": "4/8",
+   "sayı": "7/8",
+   "tarih": "7/8",
+   "zaman": "8/8",
+   "zıtlık": "8/8",
+   "çatı": "5/8"
+  },
+  "analogy_mrr": [
+   0.5440749716945978,
+   0.4493815288421019,
+   0.6372005702852591
+  ],
+  "analogy_top1_morph": "15/20",
+  "analogy_top1_sem": "20/59",
+  "rob_avg_sim": {
+   "morphology": 0.989,
+   "typo": 0.945,
+   "negation": 0.813
+  }
+ },
+ "bilge-1b": {
+  "status": {
+   "information_retrieval": "success",
+   "semantic_similarity": "success",
+   "linguistic_robustness": "success",
+   "vector_arithmetic": "success"
+  },
+  "ndcg10": [
+   0.8896499582582242,
+   0.841102946725615,
+   0.9330768489921786
+  ],
+  "recall10": [
+   0.9576388888888889,
+   0.9222222222222222,
+   0.9888888888888889
+  ],
+  "trip_kolay": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "trip_orta": [
+   0.9821428571428571,
+   0.9464285714285714,
+   1.0
+  ],
+  "trip_zor": [
+   0.8611111111111112,
+   0.7777777777777778,
+   0.9305555555555556
+  ],
+  "zor_sub": {
+   "ek": "6/8",
+   "niceleyici": "8/8",
+   "olumsuzluk": "8/8",
+   "rol": "5/8",
+   "sayı": "8/8",
+   "tarih": "7/8",
+   "zaman": "8/8",
+   "zıtlık": "8/8",
+   "çatı": "4/8"
+  },
+  "analogy_mrr": [
+   0.7654818095096282,
+   0.6862441292394194,
+   0.8411771655204279
+  ],
+  "analogy_top1_morph": "19/20",
+  "analogy_top1_sem": "34/59",
+  "rob_avg_sim": {
+   "morphology": 0.991,
+   "typo": 0.942,
+   "negation": 0.737
+  }
+ },
+ "qwen3-emb-0.6b": {
+  "status": {
+   "information_retrieval": "success",
+   "semantic_similarity": "success",
+   "linguistic_robustness": "success",
+   "vector_arithmetic": "success"
+  },
+  "ndcg10": [
+   0.7247548929595808,
+   0.6412068166668584,
+   0.8043308308670044
+  ],
+  "recall10": [
+   0.8847222222222223,
+   0.8083333333333332,
+   0.9506944444444443
+  ],
+  "trip_kolay": [
+   0.96875,
+   0.90625,
+   1.0
+  ],
+  "trip_orta": [
+   0.9464285714285714,
+   0.875,
+   1.0
+  ],
+  "trip_zor": [
+   0.7916666666666666,
+   0.6944444444444444,
+   0.8888888888888888
+  ],
+  "zor_sub": {
+   "ek": "6/8",
+   "niceleyici": "8/8",
+   "olumsuzluk": "8/8",
+   "rol": "5/8",
+   "sayı": "7/8",
+   "tarih": "6/8",
+   "zaman": "6/8",
+   "zıtlık": "7/8",
+   "çatı": "4/8"
+  },
+  "analogy_mrr": [
+   0.4382392478902497,
+   0.3407414890458312,
+   0.536825154354959
+  ],
+  "analogy_top1_morph": "17/20",
+  "analogy_top1_sem": "12/59",
+  "rob_avg_sim": {
+   "morphology": 0.991,
+   "typo": 0.976,
+   "negation": 0.934
+  }
+ },
+ "ytu-cosmos-e5-large": {
+  "status": {
+   "information_retrieval": "success",
+   "semantic_similarity": "success",
+   "linguistic_robustness": "success",
+   "vector_arithmetic": "success"
+  },
+  "ndcg10": [
+   0.8665476664121382,
+   0.818642046447876,
+   0.9115609407884271
+  ],
+  "recall10": [
+   0.9784722222222223,
+   0.9506944444444443,
+   1.0
+  ],
+  "trip_kolay": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "trip_orta": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "trip_zor": [
+   0.8472222222222222,
+   0.7638888888888888,
+   0.9305555555555556
+  ],
+  "zor_sub": {
+   "ek": "4/8",
+   "niceleyici": "8/8",
+   "olumsuzluk": "8/8",
+   "rol": "5/8",
+   "sayı": "8/8",
+   "tarih": "7/8",
+   "zaman": "8/8",
+   "zıtlık": "8/8",
+   "çatı": "5/8"
+  },
+  "analogy_mrr": [
+   0.6170952100566782,
+   0.5240840705416534,
+   0.7066341726312229
+  ],
+  "analogy_top1_morph": "17/20",
+  "analogy_top1_sem": "24/59",
+  "rob_avg_sim": {
+   "morphology": 0.987,
+   "typo": 0.943,
+   "negation": 0.836
+  }
+ }
+}

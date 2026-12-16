@@ -72,6 +72,10 @@ build-backend = "hatchling.build"
 [tool.hatch.build.targets.wheel]
 packages = ["semeval"]
 
+# Ship the model profiles inside the package for installs from a wheel.
+[tool.hatch.build.targets.wheel.force-include]
+"configs/models.yaml" = "semeval/configs/models.yaml"
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 python_files = "test_*.py"

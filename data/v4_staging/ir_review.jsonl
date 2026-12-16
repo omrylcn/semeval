@@ -1,0 +1,353 @@
+{"id": "q0", "decision": "fix", "reason": "Faiz artışının aktarım yollarını c35 açıklıyor. c2 beklentileri anıyor. c0 kararı, c3 hedefi bildiriyor ama etkiyi açıklamıyor."}
+{"id": "q1", "decision": "fix", "reason": "Son durum yerine belirli günün puanı ve değişimi soruldu. c6 ikisini de veriyor. c10 direnç, c12 piyasa değeri."}
+{"id": "q2", "decision": "fix", "reason": "Dönem ve değişim birimi belirtildi. c13 ilk üç ayı baz puanla veriyor. c152 kredi tutarı sınırını anlatıyor."}
+{"id": "q3", "decision": "fix", "reason": "Kur hareketi örnek bültene bağlandı. Aynı tarihli c19 dolar/TL, c20 avro/TL, c155 Avustralya doları."}
+{"id": "q4", "decision": "fix", "reason": "Bir bankanın dağıtım duyurusu soruluyor. c9 banka ve pay başına tutarı veriyor. Ödemenin gerçekleştiği varsayılmıyor."}
+{"id": "q5", "decision": "fix", "reason": "İhale tarihi, vade ve iki sonuç açık. c25 yeterli. c29 ikincil piyasa faizlerinden ihale sonucunu çıkarmaya yetmiyor."}
+{"id": "q6", "decision": "fix", "reason": "Formül yerine notu etkileyen unsurlar soruldu. c36 çok sayıda etkeni, c15 ve c44 ödeme davranışını kapsıyor."}
+{"id": "q7", "decision": "fix", "reason": "Göreli duyuru sorusu yerine Eylül 2024 tutarı arandı. c30 tutarı veriyor. c167 dış ticaret açığını anlatıyor."}
+{"id": "q8", "decision": "fix", "reason": "Tek başlangıç tarihi ve tek şirket soruldu. c8 takvimi ve şirket adını veriyor. c172 yalnız katılım sürecini açıklıyor."}
+{"id": "q9", "decision": "fix", "reason": "İki altın birimi ve kıyas günü net. c21 önceki kapanışla karşılaştırıyor. c175 başka yıllardan söz ediyor."}
+{"id": "q10", "decision": "fix", "reason": "Ülke, çeyrek ve yıllık kıyas eklendi. c31 büyüme oranını veriyor. c178 hesap yöntemini açıklıyor."}
+{"id": "q11", "decision": "fix", "reason": "Konu taraması iki ayrı kapsama açıldı. c0–c3, c5 ve c35 doğrudan ilgili. c145 takvim, c146 piyasa etkisiyle kısmi. c4 maliye politikası, c144 Fed kararı."}
+{"id": "q12", "decision": "fix", "reason": "İlk konut yenilemesi Eylül 2024 ile sınırlandı. c48 ve c49 ölçütü karşılıyor. c50 beş yıllık tespit, c181 eski geçici sınır."}
+{"id": "q13", "decision": "fix", "reason": "Oğlun konut ihtiyacı ve süre sonu açık. c51 altsoyu ve mahkeme incelemesini kapsıyor. c52 yeni malik koşuluna özgü."}
+{"id": "q14", "decision": "fix", "reason": "Tazminat türü netleştirildi. c55 bir yıl ve istifa koşullarını veriyor. c56 hak kazanmayı açıklamıyor."}
+{"id": "q15", "decision": "fix", "reason": "Belirsiz süre ve asgari bildirim soruldu. c57 üç yılı aşan kıdemi kapsıyor. c191 toplu çıkarma, c287 ödeme hesabı."}
+{"id": "q16", "decision": "keep", "reason": "Anahtar sözcükler yeterli. c61 süreyi, rızayı ve hâkim denetimini veriyor. c194 ayrılığı anlatıyor."}
+{"id": "q17", "decision": "fix", "reason": "Velayetin hangi tarafta olduğu belirtildi. c63 iştirak nafakasını açıklıyor. c196 eşin yoksulluk nafakasına ilişkin."}
+{"id": "q18", "decision": "fix", "reason": "c66 bildirim süresini veriyor. c67 hazır giysinin kapsamını tartışıyor ama kaç gün olduğunu belirtmiyor."}
+{"id": "q19", "decision": "fix", "reason": "Satıcıdan istenebilecek diğer haklar soruldu. c68 seçenekleri sayıyor. c69 onarım sonrası duruma özgü. c70 başvuru merciini, c202 teknik sorunu ele alıyor."}
+{"id": "q20", "decision": "fix", "reason": "Tip 2 ile sınırlandı. c71 yakınmaları sayıyor. c72 belirtileri saymadan tanı testlerini veriyor."}
+{"id": "q21", "decision": "fix", "reason": "c72 sorulan tanı eşiğini veriyor. c73 farklı bir durumun aralığını anlatıyor ve istenen eşiği belirtmiyor."}
+{"id": "q22", "decision": "fix", "reason": "Yetişkinler için genel sınır ile tansiyona etkisi ayrıldı. c78 her ikisini, c79 yalnız etkiyi kapsıyor. Uzman teyidi yok."}
+{"id": "q23", "decision": "fix", "reason": "Yetişkin ve muayene ölçümü belirtildi. c76 iki eşiği veriyor. c77 ev ölçümlerinin ortalamasına özgü."}
+{"id": "q24", "decision": "fix", "reason": "c82 etkililik sorusunu yanıtlıyor. c83 reçeteleme sıklığı ve uygunsuz kullanımı tartışıyor, tedavi sonucunu ölçmüyor."}
+{"id": "q25", "decision": "fix", "reason": "Tüm aşı adayları yerine c85'te sayılan öncelikli gruplar soruldu. c217 antiviral tedaviyi ele alıyor."}
+{"id": "q26", "decision": "fix", "reason": "Yaş belirtildi. c88 evde bakım ve acil belirtilerini kapsıyor. c89 ölçüm tekniğiyle sınırlı. Uzman teyidi yok."}
+{"id": "q27", "decision": "keep", "reason": "Doğal yardım arayışı korunuyor. c91 ilaçsız yöntemleri, c92 kafein örneğini veriyor."}
+{"id": "q28", "decision": "keep", "reason": "Kısa aramada c94 sıralamanın tamamını, c95 birkaç basamağın yerini veriyor."}
+{"id": "q29", "decision": "fix", "reason": "Zammın etkisi genellenmedi. c96 ücret ile motivasyonu ayırıyor. c97 dışsal ödül deneyini veriyor."}
+{"id": "q30", "decision": "keep", "reason": "c99 kavramı adlandırıyor. c100 düzenlemenin gevşemesini anomik intiharla örnekliyor."}
+{"id": "q31", "decision": "fix", "reason": "İşe ve ürüne yabancılaşma doğal bir fiille soruldu. c101 iki boyutu da açıklıyor. c238 artı değerle sınırlı."}
+{"id": "q32", "decision": "fix", "reason": "Yöntemin kendisini hesaplama ifadesi düzeltildi. c103 oy bölme ve sandalye dağıtımını anlatıyor."}
+{"id": "q33", "decision": "fix", "reason": "Ülke ve değişiklik tarihi belirlendi. c105 yeni oranı veriyor. c245 eski dönemi, c246 başka ülkeyi kapsıyor."}
+{"id": "q34", "decision": "keep", "reason": "Gündelik tanım anlaşılır. c107 kuramsal açıklamada, c108 somut örnekte bilişsel çelişkiyi adlandırıyor."}
+{"id": "q35", "decision": "fix", "reason": "Mutlak genelleme çıkarıldı. c109 doğrulama yanlılığını, c107 kaçınmayı ve c110 benzer görüşlere maruz kalmayı açıklıyor."}
+{"id": "q36", "decision": "fix", "reason": "Kapadokya kapsamı c113'teki tüf ve aşınma sürecini belirginleştiriyor. c255 farklı oluşum."}
+{"id": "q37", "decision": "keep", "reason": "c116 beyazlığı mineral çökelmesiyle açıklıyor. c295 sonradan oluşan kararmayı ele alıyor."}
+{"id": "q38", "decision": "keep", "reason": "Ülke sınırı ve uzunluk birlikte aranıyor. c118 ikisini doğruluyor. c259 uzunluk karşılaştırması vermiyor."}
+{"id": "q39", "decision": "fix", "reason": "Soru cümlesi tamamlandı. c121 barajı nehre bağlıyor. c297 nehir bilgisini yalnız Keban için veriyor."}
+{"id": "q40", "decision": "keep", "reason": "c123 ışık, su ve karbondioksitle besin üretimini anlatıyor. c266 üretim mekanizmasını vermiyor."}
+{"id": "q41", "decision": "fix", "reason": "c126 yörünge eğikliğini açıklıyor. c127 renk değişimiyle sınırlı olduğundan kısmi puanı kaldırıldı."}
+{"id": "q42", "decision": "keep", "reason": "c129 somut malzemeleri listeliyor. c300 hazır çantaların denetimiyle sınırlı."}
+{"id": "q43", "decision": "keep", "reason": "Evde ve sarsıntı sırasında yapılacaklar c130'da. c274 araç içini, c275 sarsıntı sonrasını ele alıyor."}
+{"id": "q44", "decision": "fix", "reason": "Hesap türü ve para birimi c38'deki TL mevduat stopajına uyarlandı. c277 para transferini anlatıyor."}
+{"id": "q45", "decision": "keep", "reason": "Gündelik banka iflası sorusu c39'daki mevduat güvencesine karşılık geliyor. c281 birleşme örneği."}
+{"id": "q46", "decision": "fix", "reason": "c41 bir yıllık alım gücü değişimini hesaplıyor. c42 tarihsel seri ilişkisini inceliyor, verilen iki oranı veya aynı kişinin alım gücünü değerlendirmiyor."}
+{"id": "q47", "decision": "fix", "reason": "Son ödeme tarihi belirtildi. c44 sonuçları sayıyor. c36 not etkisini açıklıyor. c14 genel ödeme güçlüğüyle sınırlı."}
+{"id": "c0", "decision": "keep", "reason": "TCMB kararının amacı açık. q11 için doğrudan kanıt, q0 için mekanizma eksik."}
+{"id": "c1", "decision": "fix", "reason": "TÜFE verilerinde ondalık virgül ve ay yazımı düzeltildi."}
+{"id": "c2", "decision": "fix", "reason": "Faiz artırımı tamlaması düzeltildi. Beklentiler kanalını açıkça anıyor."}
+{"id": "c3", "decision": "fix", "reason": "Hedefleme ile faiz ilişkisi korundu. Hedefin her yıl başında ilan edildiği genellemesi çıkarıldı."}
+{"id": "c4", "decision": "keep", "reason": "Maliye politikası ve satın alma gücü, q11'deki iki tarama alanının dışında."}
+{"id": "c5", "decision": "fix", "reason": "ÜFE değerinde Türkçe ondalık virgül ve küçük harfli ay adı kullanıldı."}
+{"id": "c6", "decision": "fix", "reason": "Kapanış puanı ve günlük yüzde değişim 17 Nisan 2024 örnek bültenine bağlandı."}
+{"id": "c7", "decision": "fix", "reason": "Bugün yerine c8 ile aynı örnek tarih seçildi. Tek hisse getirisi halka arz takvimini vermiyor."}
+{"id": "c8", "decision": "fix", "reason": "Göreli hafta kaldırıldı. 22 Nisan 2024 ve tek şirket ile q8 yanıtlanıyor."}
+{"id": "c9", "decision": "fix", "reason": "Duyuru tarihine, banka adına ve gelecekteki pay başına temettüye odaklanıldı."}
+{"id": "c10", "decision": "keep", "reason": "Direnç ve gösterge değerleri günlük kapanışı kanıtlamıyor."}
+{"id": "c11", "decision": "keep", "reason": "Fiyat/kazanç oranı açıklaması kendi içinde tutarlı."}
+{"id": "c12", "decision": "fix", "reason": "Ondalık yazımı düzeltildi. Toplam şirket değeri q1 için puan almıyor."}
+{"id": "c13", "decision": "fix", "reason": "Üç aylık artış 2024 ilk çeyreğine sabitlendi. Yıllık oranla baz puan ayrıldı."}
+{"id": "c14", "decision": "fix", "reason": "İmkân yazımı düzeltildi. Ödeme güçlüğü haberi asgari tutarı geciktirmenin sonucunu vermiyor."}
+{"id": "c15", "decision": "fix", "reason": "Üst sınır ifadesi sadeleşti. Düzenli ödeme ile puan ilişkisi q6'yı kısmen yanıtlıyor."}
+{"id": "c16", "decision": "fix", "reason": "Finansman imkânı tamlamasının yazımı düzeltildi."}
+{"id": "c17", "decision": "keep", "reason": "İhtiyaç kredisi oranı konut kredisi yerine kullanılamıyor."}
+{"id": "c18", "decision": "keep", "reason": "Kredili mevduatın işleyişi asgari kart ödemesinden ayrılıyor."}
+{"id": "c19", "decision": "fix", "reason": "Kurgusal bülten ibaresi eklendi. Kur ve tarih korundu. Tarih c20 ve c155 ile ortak."}
+{"id": "c20", "decision": "fix", "reason": "Kur yazımı ve ondalık ayracı düzeltildi. c19 ile tarih aynı, döviz farklı."}
+{"id": "c21", "decision": "fix", "reason": "Dün ve bugün yerine belirli tarih ve önceki kapanış kullanıldı. İki altın birimi de mevcut."}
+{"id": "c22", "decision": "keep", "reason": "Hesaplardaki döviz tutarı günlük dolar kurunu göstermiyor."}
+{"id": "c23", "decision": "keep", "reason": "Swap ihaleleri tahvil ihalesinden ve politika faizi kararından ayrılıyor."}
+{"id": "c24", "decision": "keep", "reason": "Bitcoin fiyatı altın ya da BIST kapanışıyla karışmıyor."}
+{"id": "c25", "decision": "fix", "reason": "Örnek ihalenin günü ve vadesi açık. Faiz ve talep/teklif oranında virgül kullanıldı."}
+{"id": "c26", "decision": "fix", "reason": "Eurobond getirisinin ondalık yazımı düzeltildi."}
+{"id": "c27", "decision": "keep", "reason": "Şirket tahvilleri Hazine borçlanmasıyla karışmıyor."}
+{"id": "c28", "decision": "fix", "reason": "Ağırlığı artan varlık ve ilgili portföy açık yazıldı."}
+{"id": "c29", "decision": "fix", "reason": "On yıllık tahvilin piyasa faizi açık yazıldı. Belirli ihale sonucunu vermiyor."}
+{"id": "c30", "decision": "fix", "reason": "Cari açık tutarı Eylül 2024 örneğine bağlandı. Birim ve ülke açık."}
+{"id": "c31", "decision": "fix", "reason": "GSYH kısaltması ve ondalık yazımı düzeltildi. Ülke, çeyrek ve yıllık karşılaştırma belirtildi."}
+{"id": "c32", "decision": "fix", "reason": "İşsizlik oranlarının yazımı düzeltildi. Eylül örneği c30 ile aynı ayda farklı bir gösterge veriyor."}
+{"id": "c33", "decision": "keep", "reason": "Rezerv tutarı faiz politikasını ya da dolar/TL hareketini açıklamıyor."}
+{"id": "c34", "decision": "fix", "reason": "Yıl sonu ayrı yazıldı. Bütçe açığı ile cari açık ayrışıyor."}
+{"id": "c35", "decision": "fix", "reason": "Faiz aktarımı koşullu anlatıldı. Kaynaksız kesin gecikme aralığı çıkarıldı."}
+{"id": "c36", "decision": "fix", "reason": "Kredi notunun hangi ürüne ait olduğu belirtildi. Ödemeler, borç ve kullanım bilgisi q6'yı karşılıyor."}
+{"id": "c37", "decision": "keep", "reason": "Taşıt kredisi tutarlı bir başka kredi türü."}
+{"id": "c38", "decision": "keep", "reason": "TL mevduat faizinden kaynakta kesintiyi açıklıyor. Güncel vergi teyidi yapılmadı."}
+{"id": "c39", "decision": "keep", "reason": "TMSF ve kişi başına güvence anlatılıyor. Güncel limit iddiası yok."}
+{"id": "c40", "decision": "keep", "reason": "Vade bozma deneyimi iflas veya vergi kesintisini yanıtlamıyor."}
+{"id": "c41", "decision": "fix", "reason": "Dönem eşitlendi. 15 puanlık fark ile (1,45 / 1,60) − 1 sonucundaki yaklaşık %9,4 kayıp ayrıldı."}
+{"id": "c42", "decision": "keep", "reason": "Faizin enflasyonu tam telafi etmemesini irdeliyor. q46'nın sayısal sonucunu vermiyor."}
+{"id": "c43", "decision": "keep", "reason": "Basit ve bileşik faiz örnekleri tutarlı. Reel getiri hesabı yok."}
+{"id": "c44", "decision": "keep", "reason": "Gecikmenin sonuçları q47 için açık, kredi notuna etkisi q6 için kısmi. Mevzuat teyidi yok."}
+{"id": "c45", "decision": "keep", "reason": "Gümüş fiyatı altın kıyasına kanıt oluşturmuyor."}
+{"id": "c46", "decision": "keep", "reason": "Arzda dağıtım yöntemleri şirket takvimini yanıtlamıyor."}
+{"id": "c47", "decision": "keep", "reason": "Verim örneğindeki 2,40 / 48 işlemi %5 ile uyumlu."}
+{"id": "c48", "decision": "fix", "reason": "Geçici sınırın bitiş gününe dair belirsizlik yerine q12'nin Eylül 2024 yenilemesi esas alındı. Uzman teyidi yok."}
+{"id": "c49", "decision": "fix", "reason": "İlk yıl ve Eylül 2024 belirtildi. TÜFE değişimi netleştirildi, yan ödeme tavsiyeleri çıkarıldı. Uzman teyidi yok."}
+{"id": "c50", "decision": "keep", "reason": "Beş yıl sonrası kira tespitinin koşulları ilk yenilemeden farklı."}
+{"id": "c51", "decision": "fix", "reason": "Bozuk ihtiyaç sahibi tamlaması düzeltildi. Altsoy ve mahkeme incelemesi korunuyor."}
+{"id": "c52", "decision": "keep", "reason": "Yeni malike özgü tahliye koşulları q13'teki mevcut malike doğrudan uygulanamıyor."}
+{"id": "c53", "decision": "fix", "reason": "İhtarda noter aracılığı ile diğer yazılı yolların anlatımı düzeltildi."}
+{"id": "c54", "decision": "keep", "reason": "Tahliye taahhüdü, ihtiyaç iddiasından farklı bir dayanak."}
+{"id": "c55", "decision": "keep", "reason": "Bir yıllık çalışma ve istifa koşulları q14'ü birlikte karşılıyor."}
+{"id": "c56", "decision": "keep", "reason": "Tazminat tavanının hesabı hak kazanma koşulunu yanıtlamıyor."}
+{"id": "c57", "decision": "fix", "reason": "İş yeri ayrı yazıldı. Üç yılı aşan kıdemin bildirim süresi açık."}
+{"id": "c58", "decision": "keep", "reason": "Deneme süresi, dört yıllık kıdem ve olağan istifa sorularına yanıt vermiyor."}
+{"id": "c59", "decision": "keep", "reason": "İzin kıdemi ile fesih bildirimi ayrı tutuluyor."}
+{"id": "c60", "decision": "keep", "reason": "İşsizlik ödeneği kıdem tazminatından ayrılıyor. Sürelerin güncelliği teyit edilmedi."}
+{"id": "c61", "decision": "keep", "reason": "Birlikte başvuru, süre ve yargı denetimi q16'yı karşılıyor."}
+{"id": "c62", "decision": "keep", "reason": "Çekişmeli davanın sebepleri anlaşmalı boşanma şartlarından farklı."}
+{"id": "c63", "decision": "keep", "reason": "İştirak nafakası, velayet ve gider paylaşımı q17'yi karşılıyor."}
+{"id": "c64", "decision": "keep", "reason": "Velayet kararında gider paylaşımı ele alınmıyor."}
+{"id": "c65", "decision": "keep", "reason": "Mal paylaşımı ile çocuk giderleri ayrı meseleler."}
+{"id": "c66", "decision": "fix", "reason": "Cayma bildirimi ve teslim başlangıcı korundu. Sorgu dışı geri ödeme ve kargo hükümleri çıkarıldı."}
+{"id": "c67", "decision": "keep", "reason": "Standart giysilere ilişkin bölüm kapsamı açıklıyor, gün sayısı vermiyor."}
+{"id": "c68", "decision": "keep", "reason": "Seçimlik haklar değişime alternatif talepleri sayıyor."}
+{"id": "c69", "decision": "keep", "reason": "Onarım sonrası seçenekler koşullu olduğu için q19'a kısmi destek veriyor. Süre teyidi yok."}
+{"id": "c70", "decision": "keep", "reason": "Uyuşmazlık başvurusu, satıcıdan talep edilecek seçeneklerden ayrı."}
+{"id": "c71", "decision": "keep", "reason": "Tip 2 diyabette belirtiler ve hafif seyir anlatılıyor."}
+{"id": "c72", "decision": "fix", "reason": "Tek ölçütün her zaman yeterli olduğu izlenimi kaldırıldı. HbA1c eşiği ve doğrulama koşulu korundu. Uzman teyidi yok."}
+{"id": "c73", "decision": "keep", "reason": "Prediyabet aralığı diyabet eşiğinin alt sınırına bağlam sağlıyor."}
+{"id": "c74", "decision": "keep", "reason": "Düşük kan şekeri belirtileri diyabet başlangıcıyla karışmıyor."}
+{"id": "c75", "decision": "keep", "reason": "Diyabet türlerinin mekanizması ilk belirtileri saymıyor."}
+{"id": "c76", "decision": "fix", "reason": "Eşikler arasındaki bozuk bağlaç düzeltildi. Muayene ve tekrar ölçüm koşulu korundu."}
+{"id": "c77", "decision": "keep", "reason": "Evdeki ortalama ölçüm, muayene değerine doğrudan eşik sağlamıyor."}
+{"id": "c78", "decision": "fix", "reason": "Kaşığın hacmine bağlı benzetme çıkarıldı. Genel yetişkin sınırı ve tansiyon etkisi ayrı. DSÖ ifadesi için uzman teyidi yok."}
+{"id": "c79", "decision": "keep", "reason": "Sodyum azaltma etkisi var, gram sınırı yok."}
+{"id": "c80", "decision": "keep", "reason": "Düşük tansiyon bağlamı q22 ve q23'ten farklı."}
+{"id": "c81", "decision": "keep", "reason": "LDL hedefi kan basıncı eşiğiyle karışmıyor."}
+{"id": "c82", "decision": "keep", "reason": "Viral gripte antibiyotik etkisini doğrudan ele alıyor."}
+{"id": "c83", "decision": "keep", "reason": "Uygunsuz reçeteleme çalışması q24'e dolaylı destek sağlıyor."}
+{"id": "c84", "decision": "keep", "reason": "Antibiyotik kullanım düzeni ilacın gripte etkili olduğunu göstermiyor."}
+{"id": "c85", "decision": "keep", "reason": "Aşılama için öncelikli gruplar listeleniyor. Güncel uzman teyidi yok."}
+{"id": "c86", "decision": "keep", "reason": "Pnömokok aşısı ayrı bir bağışıklama konusu."}
+{"id": "c87", "decision": "keep", "reason": "Grip ile nezle ayrımı aşılama veya tedavi yanıtı vermiyor."}
+{"id": "c88", "decision": "fix", "reason": "İlk cümlede hekime gösterilecek özne düzeltildi. Daha büyük çocuklar için bakım ve acil belirtileri mevcut. Uzman teyidi yok."}
+{"id": "c89", "decision": "keep", "reason": "Ölçüm yeri ve termometre deneyimi q26'daki bakım ve acil başvuru ölçütlerini karşılamıyor. Uzman teyidi yok."}
+{"id": "c90", "decision": "keep", "reason": "Sıcak çarpması örneği bebekte ateş yönetimiyle karışmıyor."}
+{"id": "c91", "decision": "keep", "reason": "Uyku alışkanlıkları ilaçsız seçenekleri listeliyor."}
+{"id": "c92", "decision": "keep", "reason": "Kafein deneyimi ilaçsız yaklaşımın tek örneği."}
+{"id": "c93", "decision": "keep", "reason": "Apne tablosu uykuya dalma sorunundan farklı."}
+{"id": "c94", "decision": "keep", "reason": "Basamakların tümü alttan üste sıralı."}
+{"id": "c95", "decision": "fix", "reason": "Modelde zaten bulunan sıranın karşı örnek gibi sunulması giderildi. Sıra kısmen veriliyor."}
+{"id": "c96", "decision": "keep", "reason": "Ücret ve motivasyon ayrımı q29'a tutarlı açıklama sağlıyor."}
+{"id": "c97", "decision": "keep", "reason": "Ödülün kesilmesiyle motivasyon ilişkisi ücret konusuna kısmi destek."}
+{"id": "c98", "decision": "keep", "reason": "X ve Y varsayımları ücretin kalıcılığını açıklamıyor."}
+{"id": "c99", "decision": "keep", "reason": "Anomi doğrudan tanımlanıyor."}
+{"id": "c100", "decision": "keep", "reason": "Anomik intihar örneği kavram için dolaylı kanıt."}
+{"id": "c101", "decision": "keep", "reason": "İşçinin ürün ve üretim süreciyle ilişkisi birlikte açıklanıyor."}
+{"id": "c102", "decision": "keep", "reason": "Weber'in bürokrasisi Marx'ın yabancılaşma çözümlemesinden ayrılıyor."}
+{"id": "c103", "decision": "fix", "reason": "İl yerine seçim çevresi kullanıldı. En büyük bölümlerin sandalyelere nasıl dönüştüğü açıklandı."}
+{"id": "c104", "decision": "fix", "reason": "Sainte-Laguë yazımı düzeltildi. Tek sayılı bölenler D'Hondt ile ayrımı koruyor."}
+{"id": "c105", "decision": "fix", "reason": "Barajın aşılmasını sandalye garantisiyle karıştıran cümle çıkarıldı. Değişiklik tarihi ve oran korundu."}
+{"id": "c106", "decision": "keep", "reason": "Meclis sandalye sayısı ülke barajı oranını vermiyor."}
+{"id": "c107", "decision": "keep", "reason": "Tutum ve davranış çatışması iki terimle birlikte açıklanıyor."}
+{"id": "c108", "decision": "fix", "reason": "Bilişsel çelişki örneği korundu. Çoğunluğun davranışına dair dayanaksız genelleme çıkarıldı."}
+{"id": "c109", "decision": "keep", "reason": "Seçici inanma ve kanıtı sorgulama q35'i doğrudan yanıtlıyor."}
+{"id": "c110", "decision": "keep", "reason": "Benzer görüşlerin dolaşımı inanma yanlılığının yalnız çevresel yönünü açıklıyor."}
+{"id": "c111", "decision": "fix", "reason": "Dil bilgisi yazımı ve özne uyumu düzeltildi."}
+{"id": "c112", "decision": "fix", "reason": "Oy birliği ayrı yazıldı. Grup baskısı bireysel yanlılıktan ayrılıyor."}
+{"id": "c113", "decision": "keep", "reason": "Tüf, aşınma ve üstteki koruyucu kaya oluşum mekanizmasını açıklıyor."}
+{"id": "c114", "decision": "keep", "reason": "Balon uçuşlarının yeniden başlaması jeolojik süreçle ilgili değil."}
+{"id": "c115", "decision": "keep", "reason": "Yer altı şehrinin oyulması peribacalarının doğal oluşumundan ayrılıyor."}
+{"id": "c116", "decision": "fix", "reason": "Yer altı ayrı yazıldı. Karbonat çökelmesi ile beyazlık bağlantısı açık."}
+{"id": "c117", "decision": "keep", "reason": "Hierapolis gezisi travertenlerin beyazlığını açıklamıyor."}
+{"id": "c118", "decision": "keep", "reason": "Kızılırmak adı, uzunluğu ve ülke sınırları koşulu birlikte geçiyor."}
+{"id": "c119", "decision": "fix", "reason": "Çarşamba Ovası özel adının yazımı düzeltildi."}
+{"id": "c120", "decision": "keep", "reason": "En büyük göl ile en uzun nehir ayrılıyor."}
+{"id": "c121", "decision": "keep", "reason": "Atatürk Barajı ve Fırat bağlantısı açık. Nehrin yurt dışına çıktığı da belirtiliyor."}
+{"id": "c122", "decision": "keep", "reason": "Ilısu ve Dicle eşleşmesi başka bir baraja ait."}
+{"id": "c123", "decision": "keep", "reason": "Işık, klorofil, su ve besin üretimi birlikte ele alınıyor."}
+{"id": "c124", "decision": "keep", "reason": "Solunum süreci besin sentezinden ayrılıyor."}
+{"id": "c125", "decision": "keep", "reason": "Yaprakların renk değişimi ışıkla besin üretimini açıklamıyor."}
+{"id": "c126", "decision": "fix", "reason": "Yörünge eğikliği korundu. Tam çakışma şartı yerine kesişim noktalarına yakınlık açıklandı."}
+{"id": "c127", "decision": "keep", "reason": "Kızıl rengin nedeni açıklanıyor. Tutulma sıklığına kanıt yok, q41 puanı kaldırıldı."}
+{"id": "c128", "decision": "keep", "reason": "Yeni ay evresindeki Güneş tutulması farklı olay."}
+{"id": "c129", "decision": "keep", "reason": "Çanta için malzeme listesi q42 ile örtüşüyor. Güvenlik teyidi yapılmadı."}
+{"id": "c130", "decision": "keep", "reason": "Ev içi sarsıntı anı q43 ile örtüşüyor. Güvenlik teyidi yapılmadı."}
+{"id": "c131", "decision": "keep", "reason": "Artçı tehlikesi sarsıntı sonrasına ait."}
+{"id": "c132", "decision": "keep", "reason": "Büyüklük ve şiddet kavramları evde davranış sorusuna yanıt vermiyor."}
+{"id": "c133", "decision": "keep", "reason": "Kitap fuarı haberi diğer alanlardan ayrı bir konu."}
+{"id": "c134", "decision": "keep", "reason": "İşe iade arabuluculuğu bildirim süresini vermiyor."}
+{"id": "c135", "decision": "keep", "reason": "Miras reddi başka bir hukuki uyuşmazlık."}
+{"id": "c136", "decision": "keep", "reason": "Uykusuzluk burada tetikleyici, çözüm anlatılmıyor."}
+{"id": "c137", "decision": "keep", "reason": "Çocukta demir eksikliği örneği diyabetle karışmıyor."}
+{"id": "c138", "decision": "keep", "reason": "Kültürel sermaye, emek sürecine yabancılaşmadan ayrı."}
+{"id": "c139", "decision": "keep", "reason": "Dağ yüksekliği nehir uzunluğundan ayrılıyor."}
+{"id": "c140", "decision": "keep", "reason": "Ev yangını ve deprem anı farklı acil durumlar."}
+{"id": "c141", "decision": "keep", "reason": "Erken kapama tazminatı konut kredi faiz oranını vermiyor."}
+{"id": "c142", "decision": "fix", "reason": "İş gücü ayrı yazıldı. Doğurganlık göstergesi büyüme verisinden ayrılıyor."}
+{"id": "c143", "decision": "keep", "reason": "Ay evreleri var, yörünge eğimi açıklanmıyor."}
+{"id": "c144", "decision": "fix", "reason": "Fed kısaltması ve iş gücü yazımı düzeltildi. Ülke kapsamı nedeniyle q11 puanı kaldırıldı."}
+{"id": "c145", "decision": "keep", "reason": "Karar takvimi q11'e kısmi destek veriyor. q0'daki aktarım süreci yok."}
+{"id": "c146", "decision": "keep", "reason": "Faiz kararlarının borsa etkisi q11'le kısmen ilişkili. Enflasyon kanalı anlatılmıyor."}
+{"id": "c147", "decision": "keep", "reason": "Muhasebe düzeltmesi TÜFE verisi veya politika kararı sunmuyor."}
+{"id": "c148", "decision": "keep", "reason": "Paradan sıfır atılması belirli günün kur hareketini vermiyor."}
+{"id": "c149", "decision": "keep", "reason": "ABD borsa endeksleri BIST kapanışından farklı."}
+{"id": "c150", "decision": "keep", "reason": "BIST tanımı günlük kapanışı içermiyor."}
+{"id": "c151", "decision": "keep", "reason": "Endeksin gösterim değişikliği farklı döneme ait."}
+{"id": "c152", "decision": "keep", "reason": "Ekspertiz oranı faiz değişimini vermiyor."}
+{"id": "c153", "decision": "keep", "reason": "Konut kredisi masrafları faiz dışında tutulmuş."}
+{"id": "c154", "decision": "keep", "reason": "Konut satış oranı kredi faizi yerine geçmiyor."}
+{"id": "c155", "decision": "fix", "reason": "Örnek tarih c19 ile aynı. Avustralya doları paritesi q3'teki kurdan farklı."}
+{"id": "c156", "decision": "keep", "reason": "Alış satış makası belirli günün kur değişimini vermiyor."}
+{"id": "c157", "decision": "keep", "reason": "2001 kur rejimi değişikliği ayrı bir tarihsel olay."}
+{"id": "c158", "decision": "keep", "reason": "Temettü vergisi banka duyurusu içermiyor."}
+{"id": "c159", "decision": "keep", "reason": "2020 sınırlaması aranan ödeme duyurusundan farklı."}
+{"id": "c160", "decision": "keep", "reason": "Katılma hesabı getirisi hisse temettüsü veya mevduat stopajını açıklamıyor."}
+{"id": "c161", "decision": "keep", "reason": "İhale takvimi gerçekleşen borçlanma sonucunu vermiyor."}
+{"id": "c162", "decision": "keep", "reason": "Tahvil alım yolları ihale sonucu içermiyor."}
+{"id": "c163", "decision": "keep", "reason": "Kira sertifikası on yıllık tahvil ihalesinden ayrılıyor."}
+{"id": "c164", "decision": "keep", "reason": "Rapor edinme süreci kredi puanının oluşumunu açıklamıyor."}
+{"id": "c165", "decision": "keep", "reason": "Ülke kredi derecesi bireysel puandan farklı."}
+{"id": "c166", "decision": "keep", "reason": "Kart başvurusunun değerlendirilmesi not hesaplamasından ayrı."}
+{"id": "c167", "decision": "keep", "reason": "Dış ticaret dengesi cari dengeyle eşitlenmiyor."}
+{"id": "c168", "decision": "fix", "reason": "Özne sonundaki noktalama düzeltildi. Cari açığın tanımı tutar vermiyor."}
+{"id": "c169", "decision": "fix", "reason": "Dönem q10 ile aynı örnek çeyreğe bağlandı. Turizm geliri GSYH büyümesi değil."}
+{"id": "c170", "decision": "keep", "reason": "Geçmiş arzların performansı yeni şirket takvimini vermiyor."}
+{"id": "c171", "decision": "keep", "reason": "Kottan çıkış süreci halka arzla karışmıyor."}
+{"id": "c172", "decision": "keep", "reason": "Katılım yöntemi var, şirket adı ve tarih yok."}
+{"id": "c173", "decision": "fix", "reason": "Fiziki teslim cümlesindeki nesne ve koşul ilişkisi düzeltildi."}
+{"id": "c174", "decision": "keep", "reason": "Merkez bankası altın alımları iki fiyatın günlük hareketini vermiyor."}
+{"id": "c175", "decision": "keep", "reason": "Tarihsel ons seyri q9'un dönemi dışında."}
+{"id": "c176", "decision": "keep", "reason": "Madencilik haberi gram fiyatı sunmuyor."}
+{"id": "c177", "decision": "keep", "reason": "Almanya sanayi üretimi Türkiye büyümesinden farklı."}
+{"id": "c178", "decision": "fix", "reason": "GSYH kısaltması c31 ile tutarlı. Yöntemler büyüme değerini vermiyor."}
+{"id": "c179", "decision": "keep", "reason": "Orta gelir tuzağı araştırması çeyreklik sonuç sunmuyor."}
+{"id": "c180", "decision": "keep", "reason": "Kira güvencesinin üst sınırı yıllık zam sınırından ayrı."}
+{"id": "c181", "decision": "fix", "reason": "Geçici konut sınırının geçmiş dönemi geçmiş zamanla anlatıldı. Eylül 2024'ü kapsamıyor."}
+{"id": "c182", "decision": "keep", "reason": "Aidat artışı kira zammından ayrılıyor."}
+{"id": "c183", "decision": "keep", "reason": "Kira vergisi yıllık zam veya mevduat vergisini yanıtlamıyor."}
+{"id": "c184", "decision": "keep", "reason": "Kiracının erken çıkışı ev sahibinin ihtiyacından farklı."}
+{"id": "c185", "decision": "keep", "reason": "Yeni malik örneği oğul için ihtiyaç koşulunu açıklamıyor."}
+{"id": "c186", "decision": "keep", "reason": "Düğün salonu iptali konut ihtiyacından ayrı bir uyuşmazlık."}
+{"id": "c187", "decision": "keep", "reason": "Memurun çekilmesi işçi kıdem koşulunu açıklamıyor."}
+{"id": "c188", "decision": "keep", "reason": "İşçinin eğitim bedeli borcu kıdem alacağından ayrı."}
+{"id": "c189", "decision": "keep", "reason": "İş kazası tazminatı istifa koşulunu vermiyor."}
+{"id": "c190", "decision": "keep", "reason": "Günlük iş arama izni haftalık bildirim süresinden farklı."}
+{"id": "c191", "decision": "fix", "reason": "Toplu çıkarma kararı doğal biçimde ifade edildi. Kurumlara bildirim bireysel ihbar süresiyle karışmıyor."}
+{"id": "c192", "decision": "keep", "reason": "Kiracının fesih bildirimi işveren ihbarından ayrı."}
+{"id": "c193", "decision": "keep", "reason": "Evlenme ehliyeti boşanma veya tahliye koşullarını yanıtlamıyor."}
+{"id": "c194", "decision": "fix", "reason": "Ayrılık talebinin anlatımı sadeleştirildi. Anlaşmalı boşanma şartlarıyla ayrım açık."}
+{"id": "c195", "decision": "fix", "reason": "Tanıma davası zorunluluğuna ilişkin genelleme çıkarıldı. Yabancı kararın kaydı kişisel soru biçiminde kaldı."}
+{"id": "c196", "decision": "keep", "reason": "Yoksulluk nafakası çocuk giderlerine ilişkin değil."}
+{"id": "c197", "decision": "keep", "reason": "Aile bireyleri arasında yardım nafakası başka bir yükümlülük."}
+{"id": "c198", "decision": "keep", "reason": "Çocuğun soyadı gider paylaşımını açıklamıyor."}
+{"id": "c199", "decision": "keep", "reason": "Yüz yüze ve ayıpsız alım örneği q18 ve q19'un koşulları dışında."}
+{"id": "c200", "decision": "keep", "reason": "Gümrük vergisi cayma bildirimi süresinden ayrı."}
+{"id": "c201", "decision": "keep", "reason": "Taşıma hasarı gerekçesiz cayma koşuluyla karışmıyor."}
+{"id": "c202", "decision": "fix", "reason": "Teknik arıza deneyimi korundu. Müdahale talimatları çıkarıldı. Satıcıdan talep edilecek hakları vermiyor."}
+{"id": "c203", "decision": "keep", "reason": "Enerji etiketi arızalı mal haklarından farklı."}
+{"id": "c204", "decision": "keep", "reason": "Servis ve parça yükümlülüğü satıcıdan istenen seçimlik hakları açıklamıyor."}
+{"id": "c205", "decision": "keep", "reason": "Ayak bakımı ilk diyabet belirtilerini listelemiyor."}
+{"id": "c206", "decision": "keep", "reason": "Gebelik diyabeti başka bir grubu ve testi ele alıyor."}
+{"id": "c207", "decision": "keep", "reason": "İçecek vergisi klinik belirti anlatmıyor."}
+{"id": "c208", "decision": "keep", "reason": "Tedavi hedefi tanı eşiğinden ayrılıyor."}
+{"id": "c209", "decision": "keep", "reason": "Test sonucunu etkileyen unsurlar eşik vermiyor."}
+{"id": "c210", "decision": "keep", "reason": "TSH ölçümü HbA1c ölçümünden farklı."}
+{"id": "c211", "decision": "keep", "reason": "İyotlu tuzun saklanması günlük miktarı vermiyor."}
+{"id": "c212", "decision": "keep", "reason": "Böbrek hastalarında potasyum alımı farklı kapsam."}
+{"id": "c213", "decision": "keep", "reason": "Kafein etkisi tuz sınırı veya ölçüm eşiği vermiyor."}
+{"id": "c214", "decision": "keep", "reason": "Göz içi basıncı sistemik tansiyondan ayrı."}
+{"id": "c215", "decision": "keep", "reason": "Çocuk persentilleri yetişkin eşiği yerine geçmiyor."}
+{"id": "c216", "decision": "keep", "reason": "Nabız kan basıncından farklı."}
+{"id": "c217", "decision": "keep", "reason": "Antiviral kullanım grupları antibiyotik etkisini ve aşı önceliğini açıklamıyor."}
+{"id": "c218", "decision": "keep", "reason": "Bakteriyel farenjit gripten farklı."}
+{"id": "c219", "decision": "keep", "reason": "Dirençli enfeksiyonların kontrolü gripte etkiyi vermiyor."}
+{"id": "c220", "decision": "keep", "reason": "Aşı yan etkileri öncelikli grupları belirtmiyor."}
+{"id": "c221", "decision": "keep", "reason": "HPV aşısı farklı bir hedef kitleye yönelik."}
+{"id": "c222", "decision": "keep", "reason": "Meningokok aşısı grip aşısı kapsamı dışında."}
+{"id": "c223", "decision": "keep", "reason": "İshal ve sıvı kaybı tek başına ateş sorusuna karşılık gelmiyor."}
+{"id": "c224", "decision": "keep", "reason": "Oda sıcaklığı bebeğin vücut sıcaklığından ayrılıyor."}
+{"id": "c225", "decision": "keep", "reason": "Kolik belirtileri ateş yönetimini vermiyor."}
+{"id": "c226", "decision": "keep", "reason": "Huzursuz bacak sendromu genel uykusuzluk önerisi içermiyor."}
+{"id": "c227", "decision": "keep", "reason": "Bebekte gece uyanmaları yetişkinin uykuya dalma sorunundan ayrı."}
+{"id": "c228", "decision": "keep", "reason": "Diş sıkma anlatısı ilaçsız uykuya dalmayı ele almıyor."}
+{"id": "c229", "decision": "keep", "reason": "ERG üçlüsü Maslow basamaklarının listesi değil."}
+{"id": "c230", "decision": "keep", "reason": "Bloom basamakları öğrenme hedeflerine ait."}
+{"id": "c231", "decision": "keep", "reason": "Kohlberg evreleri ahlaki gelişimi anlatıyor."}
+{"id": "c232", "decision": "keep", "reason": "Asgari ücret pazarlığı motivasyonun kalıcılığını yanıtlamıyor."}
+{"id": "c233", "decision": "keep", "reason": "Örgütsel bağlılık boyutları ücret etkisini açıklamıyor."}
+{"id": "c234", "decision": "keep", "reason": "Sessiz istifa gözlemi ücret artışını ele almıyor."}
+{"id": "c235", "decision": "fix", "reason": "Küçük sıfatı toplumları niteleyecek biçimde düzeltildi. Dayanışma türleri anomiden ayrı."}
+{"id": "c236", "decision": "keep", "reason": "Sosyolojik yöntem kuralları anomi terimini vermiyor."}
+{"id": "c237", "decision": "keep", "reason": "Cemaat ve cemiyet ayrımı farklı bir kuram."}
+{"id": "c238", "decision": "keep", "reason": "Artı değer hesabı ürüne yabancılaşma mekanizmasını açıklamıyor."}
+{"id": "c239", "decision": "keep", "reason": "Ford örneği işçi devri ile zam ilişkisinin sonucunu vermiyor."}
+{"id": "c240", "decision": "fix", "reason": "Altyapı ve üstyapı yazımı düzeltildi. Tarihsel dönüşüm bireysel yabancılaşmadan ayrı."}
+{"id": "c241", "decision": "keep", "reason": "Hare kotası D'Hondt bölenlerinden farklı."}
+{"id": "c242", "decision": "keep", "reason": "Dar bölge sistemi oran veya bölen hesabı vermiyor."}
+{"id": "c243", "decision": "keep", "reason": "İller arasında vekil dağıtımı ile partilere sandalye dağıtımı ayrı."}
+{"id": "c244", "decision": "keep", "reason": "Su barajı doluluğu seçim barajıyla karışmıyor."}
+{"id": "c245", "decision": "keep", "reason": "Eski seçim barajı q33'teki yeni oranı vermiyor."}
+{"id": "c246", "decision": "keep", "reason": "Almanya barajı Türkiye kapsamı dışında."}
+{"id": "c247", "decision": "keep", "reason": "Rol beklentileri inanç ve davranış uyuşmazlığından ayrı."}
+{"id": "c248", "decision": "keep", "reason": "Bilişsel yük öğrenme bağlamına ait."}
+{"id": "c249", "decision": "keep", "reason": "Düşünce hataları bilişsel çelişkiyi adlandırmıyor."}
+{"id": "c250", "decision": "keep", "reason": "Gündem belirleme hangi haberin inandırıcı bulunduğunu açıklamıyor."}
+{"id": "c251", "decision": "keep", "reason": "Haber doğrulama önerileri seçici inanmanın nedenini vermiyor."}
+{"id": "c252", "decision": "keep", "reason": "Çapalama etkisi doğrulama yanlılığından farklı."}
+{"id": "c253", "decision": "keep", "reason": "Göreme gezisi kaya oluşumunu açıklamıyor."}
+{"id": "c254", "decision": "keep", "reason": "Erciyes kayak sezonu volkanik oluşumu açıklamıyor."}
+{"id": "c255", "decision": "keep", "reason": "Bazalt sütunların soğuması başka bir oluşum süreci."}
+{"id": "c256", "decision": "keep", "reason": "Traverten ziyaret kuralları beyazlığın nedenini vermiyor."}
+{"id": "c257", "decision": "keep", "reason": "Tuz Gölü'ndeki beyazlık farklı bölgeye ait."}
+{"id": "c258", "decision": "keep", "reason": "Salda kıyısındaki mineral örneği Pamukkale'den ayrı."}
+{"id": "c259", "decision": "fix", "reason": "Adapazarı Ovası özel adının yazımı düzeltildi. Nehrin uzunluk sırası belirtilmiyor."}
+{"id": "c260", "decision": "keep", "reason": "Sınır nehri bütünüyle Türkiye'de kalan nehir koşulunu sağlamıyor."}
+{"id": "c261", "decision": "keep", "reason": "Köprünün açıklık rekoru nehir uzunluğundan ayrı."}
+{"id": "c262", "decision": "keep", "reason": "Havalimanı ile barajın yalnız adı ortak."}
+{"id": "c263", "decision": "keep", "reason": "Tüneller barajı anıyor ama nehri adlandırmıyor."}
+{"id": "c264", "decision": "keep", "reason": "Yusufeli ve Çoruh başka bir baraj eşleşmesi."}
+{"id": "c265", "decision": "keep", "reason": "Kemosentez güneş ışığı kullanan süreçten farklı."}
+{"id": "c266", "decision": "keep", "reason": "Etçil bitkinin mineral ihtiyacı fotosentez mekanizmasını açıklamıyor."}
+{"id": "c267", "decision": "keep", "reason": "Fotovoltaik üretim besin sentezinden ayrı."}
+{"id": "c268", "decision": "keep", "reason": "Süper Ay görünür büyüklüğü açıklıyor, tutulma sıklığını vermiyor."}
+{"id": "c269", "decision": "keep", "reason": "Eş zamanlı dönüş yörünge eğimini açıklamıyor."}
+{"id": "c270", "decision": "keep", "reason": "Hilal gözlemi dolunay tutulmasıyla karışmıyor."}
+{"id": "c271", "decision": "keep", "reason": "Deprem sigortası çanta içeriğini anlatmıyor."}
+{"id": "c272", "decision": "keep", "reason": "Kamp donanımı deprem çantası amacı dışında."}
+{"id": "c273", "decision": "keep", "reason": "Toplanma alanı sarsıntı sırasında evde davranışı vermiyor."}
+{"id": "c274", "decision": "keep", "reason": "Araç içi ile ev içi koşulları ayrı."}
+{"id": "c275", "decision": "keep", "reason": "Sarsıntı sonrasındaki adımlar q43'ün zaman aralığı dışında."}
+{"id": "c276", "decision": "keep", "reason": "Bina yönetmeliği ev içi acil davranışı açıklamıyor."}
+{"id": "c277", "decision": "keep", "reason": "Para transferinin vergilendirilmesi faiz stopajından ayrı."}
+{"id": "c278", "decision": "keep", "reason": "Kampanya oranı kesinti veya enflasyon etkisini vermiyor."}
+{"id": "c279", "decision": "fix", "reason": "Mal varlığı yazımı düzeltildi. Aracı kurum güvencesi banka mevduatından farklı."}
+{"id": "c280", "decision": "fix", "reason": "Dönem örnek ekonomi bültenine uyarlandı. Takipteki alacaklar banka iflası veya GSYH verisi sunmuyor."}
+{"id": "c281", "decision": "keep", "reason": "Banka birleşmesi iflasla karışmıyor."}
+{"id": "c282", "decision": "keep", "reason": "Reel kur endeksi mevduatın alım gücünden ayrı."}
+{"id": "c283", "decision": "keep", "reason": "Efektif faiz hesabı fiyat artışından arındırma yapmıyor."}
+{"id": "c284", "decision": "keep", "reason": "Asgari tutarın hesabı gecikme sonucunu vermiyor."}
+{"id": "c285", "decision": "keep", "reason": "Kart limiti belirlenmesi ödememe yaptırımlarını açıklamıyor."}
+{"id": "c286", "decision": "fix", "reason": "Kart ekstresindeki harcama anlatımı doğal hâle getirildi. Harcama itirazı başka sorun."}
+{"id": "c287", "decision": "keep", "reason": "İhbar tazminatının hesabı dört yıl için gereken hafta sayısını vermiyor."}
+{"id": "c288", "decision": "keep", "reason": "Ortak velayet koşulları aylık gider paylaşımını yanıtlamıyor."}
+{"id": "c289", "decision": "keep", "reason": "Hipotiroidi belirtileri diyabet belirtilerinden ayrılıyor."}
+{"id": "c290", "decision": "fix", "reason": "Uyku döneminin ilk üçte birlik bölümüne ilişkin anlatım düzeltildi."}
+{"id": "c291", "decision": "keep", "reason": "Maslow'un yaşamı ihtiyaç basamaklarını listelemiyor."}
+{"id": "c292", "decision": "keep", "reason": "Weber'in kapitalizm çözümlemesi Marx'ın yabancılaşma açıklamasından farklı."}
+{"id": "c293", "decision": "keep", "reason": "Yanlış haberin yayılma hızı görüş uyumuna bağlı inanmayı açıklamıyor."}
+{"id": "c294", "decision": "keep", "reason": "Peribacalarını koruma kuralları oluşum sürecini vermiyor."}
+{"id": "c295", "decision": "keep", "reason": "Sonradan kararma nedenleri doğal beyazlığı açıklamıyor."}
+{"id": "c296", "decision": "keep", "reason": "Dicle'nin yurt dışına çıkması q38 koşulunu dışlıyor."}
+{"id": "c297", "decision": "keep", "reason": "Fırat bağlantısı Keban için veriliyor. Atatürk yalnız göl alanı kıyasında geçiyor."}
+{"id": "c298", "decision": "keep", "reason": "Işığa yönelme besin üretiminden farklı."}
+{"id": "c299", "decision": "keep", "reason": "Tutulma izleme yöntemleri tutulma sıklığını açıklamıyor."}
+{"id": "c300", "decision": "keep", "reason": "Hazır deprem çantası denetimi malzemeleri sıralamıyor."}
+{"id": "c301", "decision": "keep", "reason": "Kira sözleşmesinin biçimi yenileme sınırı veya ihtiyaç koşulunu vermiyor."}
+{"id": "c302", "decision": "keep", "reason": "Açlık kan şekeri hazırlığı HbA1c tanı eşiğini vermiyor."}
+{"id": "c303", "decision": "keep", "reason": "Antibiyotik yan etkisi gripte fayda sorusunu karşılamıyor."}
+{"id": "c304", "decision": "keep", "reason": "Cumhurbaşkanı seçimi başka bir oylama ve baraj türü."}

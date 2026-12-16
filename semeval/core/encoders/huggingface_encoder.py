@@ -4,7 +4,7 @@ This module provides an encoder for raw HuggingFace transformer models
 with mean pooling strategy.
 """
 
-from typing import List, Optional, Union
+from typing import Any, Dict, List, Optional, Union
 
 import numpy as np
 import torch
@@ -69,6 +69,9 @@ class HuggingFaceEncoder(BaseEncoder):
         device: Optional[str] = None,
         trust_remote_code: bool = False,
         max_length: int = 512,
+        prompts: Optional[Dict[str, str]] = None,
+        pooling: str = "mean",
+        name: Optional[str] = None,
     ):
         """Initialize HuggingFace encoder."""
         logger.info(f"Initializing HuggingFace encoder: {model_name}")
@@ -83,8 +86,16 @@ class HuggingFaceEncoder(BaseEncoder):
                 model_name=model_name,
             ) from e
 
-        self._model_name = model_name
+        if pooling not in ("mean", "cls", "last"):
+            raise ModelLoadError(
+                f"Unknown pooling '{pooling}'. Use 'mean', 'cls' or 'last'.",
+                model_name=model_name,
+            )
+        self._model_name = name or model_name
+        self.model_path = model_name
         self.max_length = max_length
+        self.prompts: Dict[str, str] = dict(prompts or {})
+        self.pooling = pooling
 
         # Load tokenizer and model
         try:
@@ -107,7 +118,7 @@ class HuggingFaceEncoder(BaseEncoder):
             ) from e
 
         # Auto-detect device if not specified
-        if device is None:
+        if device is None or device == "auto":
             if torch.cuda.is_available():
                 device = "cuda"
             elif torch.backends.mps.is_available():
@@ -126,6 +137,21 @@ class HuggingFaceEncoder(BaseEncoder):
             f"Model initialized successfully: {model_name} "
             f"(device: {device}, dim: {self.model.config.hidden_size}, max_length: {max_length})"
         )
+
+    def _pool(
+        self, model_output: torch.Tensor, attention_mask: torch.Tensor
+    ) -> torch.Tensor:
+        """Pool token embeddings with the configured strategy."""
+        if self.pooling == "cls":
+            return model_output[:, 0]
+        if self.pooling == "last":
+            # Index of the last non-padding token; works for right padding.
+            # Left-padded batches end with a real token, so take position -1.
+            if bool((attention_mask[:, -1] == 1).all()):
+                return model_output[:, -1]
+            last = attention_mask.sum(dim=1) - 1
+            return model_output[torch.arange(model_output.size(0)), last]
+        return self._mean_pooling(model_output, attention_mask)
 
     def _mean_pooling(
         self, model_output: torch.Tensor, attention_mask: torch.Tensor
@@ -170,6 +196,7 @@ class HuggingFaceEncoder(BaseEncoder):
         show_progress_bar: bool = False,
         batch_size: int = 32,
         normalize_embeddings: bool = False,
+        role: Optional[str] = None,
         **kwargs,
     ) -> np.ndarray:
         """Encode text(s) into embeddings.
@@ -236,8 +263,12 @@ class HuggingFaceEncoder(BaseEncoder):
             )
 
         num_texts = len(texts)
+        prompt = self.prompts.get(role, "") if role is not None else ""
+        if prompt:
+            texts = [prompt + t for t in texts]
         logger.debug(
-            f"Encoding {num_texts} texts (batch_size={batch_size}, normalize={normalize_embeddings})"
+            f"Encoding {num_texts} texts (batch_size={batch_size}, "
+            f"normalize={normalize_embeddings}, role={role})"
         )
 
         try:
@@ -268,7 +299,7 @@ class HuggingFaceEncoder(BaseEncoder):
                         outputs = self.model(**encoded)
 
                     # Mean pooling
-                    embeddings = self._mean_pooling(
+                    embeddings = self._pool(
                         outputs.last_hidden_state, encoded["attention_mask"]
                     )
 
@@ -301,6 +332,18 @@ class HuggingFaceEncoder(BaseEncoder):
                 num_texts=num_texts,
                 device=self.device,
             ) from e
+
+    def describe(self) -> Dict[str, Any]:
+        """Settings needed to repeat an encoding run."""
+        return {
+            **super().describe(),
+            "path": self.model_path,
+            "device": str(self.device),
+            "dtype": str(next(self.model.parameters()).dtype).replace("torch.", ""),
+            "max_seq_length": self.max_length,
+            "pooling": self.pooling,
+            "prompts": self.prompts,
+        }
 
     def get_embedding_dim(self) -> int:
         """Return the dimensionality of the embeddings.

@@ -1,0 +1,808 @@
+{
+  "name": "Vector Arithmetic (Analogy Tests)",
+  "enabled": true,
+  "analogies": [
+    {
+      "id": "a0",
+      "a": "baba",
+      "b": "erkek",
+      "c": "kadın",
+      "d": "anne",
+      "category": "cinsiyet",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a1",
+      "a": "oğul",
+      "b": "erkek",
+      "c": "kadın",
+      "d": "kız",
+      "category": "cinsiyet",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a2",
+      "a": "Ankara",
+      "b": "Türkiye",
+      "c": "Almanya",
+      "d": "Berlin",
+      "category": "coğrafya",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a3",
+      "a": "Paris",
+      "b": "Fransa",
+      "c": "Birleşik Krallık",
+      "d": "Londra",
+      "category": "coğrafya",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a4",
+      "a": "Tokyo",
+      "b": "Japonya",
+      "c": "Çin",
+      "d": "Pekin",
+      "category": "coğrafya",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a5",
+      "a": "büyük",
+      "b": "küçük",
+      "c": "az",
+      "d": "çok",
+      "category": "derece",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a6",
+      "a": "sıcak",
+      "b": "soğuk",
+      "c": "yavaş",
+      "d": "hızlı",
+      "category": "derece",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a7",
+      "a": "köpek",
+      "b": "enik",
+      "c": "kuzu",
+      "d": "koyun",
+      "category": "hayvan",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a8",
+      "a": "sığır",
+      "b": "buzağı",
+      "c": "tay",
+      "d": "at",
+      "category": "hayvan",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a9",
+      "a": "yeni",
+      "b": "eski",
+      "c": "bayat",
+      "d": "taze",
+      "category": "derece",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a10",
+      "a": "ABD doları",
+      "b": "ABD",
+      "c": "İtalya",
+      "d": "avro",
+      "category": "para_ülke",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a11",
+      "a": "real",
+      "b": "Brezilya",
+      "c": "Japonya",
+      "d": "yen",
+      "category": "para_ülke",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a12",
+      "a": "sterlin",
+      "b": "Birleşik Krallık",
+      "c": "İsviçre",
+      "d": "frank",
+      "category": "para_ülke",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a13",
+      "a": "Türk lirası",
+      "b": "Türkiye",
+      "c": "Rusya",
+      "d": "ruble",
+      "category": "para_ülke",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a14",
+      "a": "AEX",
+      "b": "Hollanda",
+      "c": "Almanya",
+      "d": "DAX",
+      "category": "borsa_ülke",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a15",
+      "a": "Nikkei 225",
+      "b": "Japonya",
+      "c": "Birleşik Krallık",
+      "d": "FTSE 100",
+      "category": "borsa_ülke",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a16",
+      "a": "düşüş",
+      "b": "yükseliş",
+      "c": "kazanç",
+      "d": "kayıp",
+      "category": "zıtlık",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a17",
+      "a": "satıcı",
+      "b": "alıcı",
+      "c": "talep",
+      "d": "arz",
+      "category": "zıtlık",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a18",
+      "a": "deflasyon",
+      "b": "enflasyon",
+      "c": "büyüme",
+      "d": "daralma",
+      "category": "zıtlık",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a20",
+      "a": "Roma",
+      "b": "İtalya",
+      "c": "İspanya",
+      "d": "Madrid",
+      "category": "coğrafya",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a21",
+      "a": "Moskova",
+      "b": "Rusya",
+      "c": "Yunanistan",
+      "d": "Atina",
+      "category": "coğrafya",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a22",
+      "a": "kral",
+      "b": "erkek",
+      "c": "kadın",
+      "d": "kraliçe",
+      "category": "cinsiyet",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a23",
+      "a": "ağabey",
+      "b": "erkek",
+      "c": "kadın",
+      "d": "abla",
+      "category": "cinsiyet",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a24",
+      "a": "eşek",
+      "b": "sıpa",
+      "c": "oğlak",
+      "d": "keçi",
+      "category": "hayvan",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a25",
+      "a": "ahır",
+      "b": "at",
+      "c": "tavuk",
+      "d": "kümes",
+      "category": "hayvan_barınak",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a26",
+      "a": "hastane",
+      "b": "doktor",
+      "c": "öğretmen",
+      "d": "okul",
+      "category": "meslek_işyeri",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a27",
+      "a": "mahkeme",
+      "b": "hâkim",
+      "c": "imam",
+      "d": "cami",
+      "category": "meslek_işyeri",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a28",
+      "a": "terzi",
+      "b": "dikiş makinesi",
+      "c": "stetoskop",
+      "d": "doktor",
+      "category": "meslek_alet",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a29",
+      "a": "pilot",
+      "b": "uçak",
+      "c": "gemi",
+      "d": "kaptan",
+      "category": "meslek_araç",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a30",
+      "a": "ordu",
+      "b": "asker",
+      "c": "koyun",
+      "d": "sürü",
+      "category": "üye_topluluk",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a31",
+      "a": "Fransızca",
+      "b": "Fransa",
+      "c": "Rusya",
+      "d": "Rusça",
+      "category": "ülke_dil",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a32",
+      "a": "Japonca",
+      "b": "Japonya",
+      "c": "İspanya",
+      "d": "İspanyolca",
+      "category": "ülke_dil",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a33",
+      "a": "uzun",
+      "b": "kısa",
+      "c": "ince",
+      "d": "kalın",
+      "category": "derece",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a34",
+      "a": "serin",
+      "b": "soğuk",
+      "c": "ılık",
+      "d": "sıcak",
+      "category": "derece",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a35",
+      "a": "göz",
+      "b": "görme",
+      "c": "işitme",
+      "d": "kulak",
+      "category": "organ_işlev",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a36",
+      "a": "gitti",
+      "b": "git",
+      "c": "gel",
+      "d": "geldi",
+      "category": "morfoloji_geçmiş_zaman",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a37",
+      "a": "gelmedi",
+      "b": "geldi",
+      "c": "gitti",
+      "d": "gitmedi",
+      "category": "morfoloji_olumsuzluk",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a38",
+      "a": "okuyacak",
+      "b": "oku",
+      "c": "koş",
+      "d": "koşacak",
+      "category": "morfoloji_gelecek_zaman",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a39",
+      "a": "geliyor",
+      "b": "gel",
+      "c": "bak",
+      "d": "bakıyor",
+      "category": "morfoloji_şimdiki_zaman",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a40",
+      "a": "kitaplar",
+      "b": "kitap",
+      "c": "ev",
+      "d": "evler",
+      "category": "morfoloji_çoğul",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a41",
+      "a": "kitabım",
+      "b": "kitap",
+      "c": "araba",
+      "d": "arabam",
+      "category": "morfoloji_iyelik",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a42",
+      "a": "eve",
+      "b": "ev",
+      "c": "okul",
+      "d": "okula",
+      "category": "morfoloji_yönelme_hali",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a43",
+      "a": "okut",
+      "b": "oku",
+      "c": "bekle",
+      "d": "beklet",
+      "category": "morfoloji_ettirgen",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a44",
+      "a": "kulaklık",
+      "b": "kulak",
+      "c": "göz",
+      "d": "gözlük",
+      "category": "morfoloji_lik",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a45",
+      "a": "güzellik",
+      "b": "güzel",
+      "c": "iyi",
+      "d": "iyilik",
+      "category": "morfoloji_lik",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a46",
+      "a": "sütçü",
+      "b": "süt",
+      "c": "balık",
+      "d": "balıkçı",
+      "category": "morfoloji_ci",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a47",
+      "a": "tuzlu",
+      "b": "tuz",
+      "c": "şeker",
+      "d": "şekerli",
+      "category": "morfoloji_li",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a48",
+      "a": "evsiz",
+      "b": "ev",
+      "c": "iş",
+      "d": "işsiz",
+      "category": "morfoloji_siz",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a49",
+      "a": "Türkçe",
+      "b": "Türk",
+      "c": "Alman",
+      "d": "Almanca",
+      "category": "morfoloji_ce",
+      "subcategory": "genel_turkce",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a50",
+      "a": "koruna",
+      "b": "Çekya",
+      "c": "Çin",
+      "d": "yuan",
+      "category": "para_ülke",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a51",
+      "a": "zloti",
+      "b": "Polonya",
+      "c": "Hindistan",
+      "d": "rupi",
+      "category": "para_ülke",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a52",
+      "a": "forint",
+      "b": "Macaristan",
+      "c": "Suudi Arabistan",
+      "d": "riyal",
+      "category": "para_ülke",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a53",
+      "a": "lari",
+      "b": "Gürcistan",
+      "c": "Azerbaycan",
+      "d": "manat",
+      "category": "para_ülke",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a54",
+      "a": "rand",
+      "b": "Güney Afrika",
+      "c": "Güney Kore",
+      "d": "won",
+      "category": "para_ülke",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a55",
+      "a": "baht",
+      "b": "Tayland",
+      "c": "Meksika",
+      "d": "peso",
+      "category": "para_ülke",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a56",
+      "a": "BEL 20",
+      "b": "Belçika",
+      "c": "Fransa",
+      "d": "CAC 40",
+      "category": "borsa_ülke",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a57",
+      "a": "ISEQ 20",
+      "b": "İrlanda",
+      "c": "Japonya",
+      "d": "Nikkei 225",
+      "category": "borsa_ülke",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a58",
+      "a": "IBEX 35",
+      "b": "İspanya",
+      "c": "Türkiye",
+      "d": "BIST 100",
+      "category": "borsa_ülke",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a59",
+      "a": "TCMB",
+      "b": "Türkiye",
+      "c": "ABD",
+      "d": "Fed",
+      "category": "merkez_bankası",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a60",
+      "a": "Fed",
+      "b": "ABD doları",
+      "c": "avro",
+      "d": "ECB",
+      "category": "merkez_bankası",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a61",
+      "a": "BOJ",
+      "b": "yen",
+      "c": "Türk lirası",
+      "d": "TCMB",
+      "category": "merkez_bankası",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a62",
+      "a": "SEC",
+      "b": "ABD",
+      "c": "Türkiye",
+      "d": "SPK",
+      "category": "düzenleyici_kurum",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a63",
+      "a": "SPK",
+      "b": "sermaye piyasası",
+      "c": "bankacılık",
+      "d": "BDDK",
+      "category": "düzenleyici_kurum",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a64",
+      "a": "kuruş",
+      "b": "Türk lirası",
+      "c": "ABD doları",
+      "d": "sent",
+      "category": "para_alt_birim",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a65",
+      "a": "ons",
+      "b": "altın",
+      "c": "petrol",
+      "d": "varil",
+      "category": "emtia_birim",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a66",
+      "a": "kupon ödemesi",
+      "b": "tahvil",
+      "c": "hisse",
+      "d": "temettü",
+      "category": "getiri",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a67",
+      "a": "prim",
+      "b": "sigorta",
+      "c": "kredi",
+      "d": "faiz",
+      "category": "bedel",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a68",
+      "a": "boğa",
+      "b": "yükseliş",
+      "c": "düşüş",
+      "d": "ayı",
+      "category": "piyasa_yönü",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a69",
+      "a": "alım opsiyonu",
+      "b": "satın alma hakkı",
+      "c": "satma hakkı",
+      "d": "satım opsiyonu",
+      "category": "opsiyon_türü",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a70",
+      "a": "ihracat",
+      "b": "ithalat",
+      "c": "alış",
+      "d": "satış",
+      "category": "zıtlık",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a71",
+      "a": "kaynaklar",
+      "b": "bilançonun pasifi",
+      "c": "bilançonun aktifi",
+      "d": "varlıklar",
+      "category": "bilanço",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a72",
+      "a": "TÜFE",
+      "b": "Tüketici Fiyat Endeksi",
+      "c": "Üretici Fiyat Endeksi",
+      "d": "ÜFE",
+      "category": "fiyat_endeksi",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a73",
+      "a": "talep",
+      "b": "alıcılar",
+      "c": "satıcılar",
+      "d": "arz",
+      "category": "ekonomi_kavram",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a74",
+      "a": "hisseler",
+      "b": "hisse",
+      "c": "tahvil",
+      "d": "tahviller",
+      "category": "morfoloji_çoğul",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a75",
+      "a": "yükselmedi",
+      "b": "yükseldi",
+      "c": "düştü",
+      "d": "düşmedi",
+      "category": "morfoloji_olumsuzluk",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a76",
+      "a": "bankacı",
+      "b": "banka",
+      "c": "borsa",
+      "d": "borsacı",
+      "category": "morfoloji_ci",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a77",
+      "a": "yatırımcı",
+      "b": "yatırım",
+      "c": "ihracat",
+      "d": "ihracatçı",
+      "category": "morfoloji_ci",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a78",
+      "a": "vergisiz",
+      "b": "vergi",
+      "c": "faiz",
+      "d": "faizsiz",
+      "category": "morfoloji_siz",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    },
+    {
+      "id": "a79",
+      "a": "faizli",
+      "b": "faiz",
+      "c": "vade",
+      "d": "vadeli",
+      "category": "morfoloji_li",
+      "subcategory": "finansal",
+      "formula": "a - b + c ≈ d"
+    }
+  ],
+  "config": {
+    "top_k": [
+      1,
+      5,
+      10
+    ],
+    "vocabulary_expansion": true,
+    "vocabulary_sources": [
+      "analogies",
+      "corpus"
+    ]
+  }
+}

@@ -1,0 +1,418 @@
+{"id": "q20/c73", "grade": 0, "reason": "Prediyabet ölçütlerine odaklanıyor, Tip 2 başlangıç belirtilerini sıralamıyor."}
+{"id": "q20/c82", "grade": 0, "reason": "Tip 2 diyabetin başlangıç belirtilerini sıralamıyor."}
+{"id": "q20/c90", "grade": 0, "reason": "Tip 2 diyabetin başlangıç belirtilerini sıralamıyor."}
+{"id": "q20/c129", "grade": 0, "reason": "Tip 2 diyabetin başlangıç belirtilerini sıralamıyor."}
+{"id": "q20/c136", "grade": 0, "reason": "Tip 2 diyabetin başlangıç belirtilerini sıralamıyor."}
+{"id": "q20/c170", "grade": 0, "reason": "Tip 2 diyabetin başlangıç belirtilerini sıralamıyor."}
+{"id": "q20/c208", "grade": 0, "reason": "Tip 2 diyabetin başlangıç belirtilerini sıralamıyor."}
+{"id": "q20/c209", "grade": 0, "reason": "Tip 2 diyabetin başlangıç belirtilerini sıralamıyor."}
+{"id": "q20/c218", "grade": 0, "reason": "Tip 2 diyabetin başlangıç belirtilerini sıralamıyor."}
+{"id": "q20/c223", "grade": 0, "reason": "Tip 2 diyabetin başlangıç belirtilerini sıralamıyor."}
+{"id": "q20/c225", "grade": 0, "reason": "Tip 2 diyabetin başlangıç belirtilerini sıralamıyor."}
+{"id": "q20/c252", "grade": 0, "reason": "Tip 2 diyabetin başlangıç belirtilerini sıralamıyor."}
+{"id": "q20/c302", "grade": 0, "reason": "Tip 2 diyabetin başlangıç belirtilerini sıralamıyor."}
+{"id": "q20/c304", "grade": 0, "reason": "Tip 2 diyabetin başlangıç belirtilerini sıralamıyor."}
+{"id": "q21/c75", "grade": 0, "reason": "Tip 1 ve Tip 2 ayrımını tartışıyor, HbA1c eşiğini vermiyor."}
+{"id": "q21/c76", "grade": 0, "reason": "Diyabet tanısı için HbA1c eşik yüzdesini belirtmiyor."}
+{"id": "q21/c81", "grade": 0, "reason": "Diyabet tanısı için HbA1c eşik yüzdesini belirtmiyor."}
+{"id": "q21/c85", "grade": 0, "reason": "Diyabet tanısı için HbA1c eşik yüzdesini belirtmiyor."}
+{"id": "q21/c103", "grade": 0, "reason": "Diyabet tanısı için HbA1c eşik yüzdesini belirtmiyor."}
+{"id": "q21/c112", "grade": 0, "reason": "Diyabet tanısı için HbA1c eşik yüzdesini belirtmiyor."}
+{"id": "q21/c134", "grade": 0, "reason": "Diyabet tanısı için HbA1c eşik yüzdesini belirtmiyor."}
+{"id": "q21/c192", "grade": 0, "reason": "Diyabet tanısı için HbA1c eşik yüzdesini belirtmiyor."}
+{"id": "q21/c205", "grade": 0, "reason": "Diyabet tanısı için HbA1c eşik yüzdesini belirtmiyor."}
+{"id": "q21/c224", "grade": 0, "reason": "Diyabet tanısı için HbA1c eşik yüzdesini belirtmiyor."}
+{"id": "q22/c21", "grade": 0, "reason": "Yetişkin için günlük tuz sınırını veya tuzu azaltmanın yüksek tansiyona etkisini açıklamıyor."}
+{"id": "q22/c72", "grade": 0, "reason": "Yetişkin için günlük tuz sınırını veya tuzu azaltmanın yüksek tansiyona etkisini açıklamıyor."}
+{"id": "q22/c73", "grade": 0, "reason": "Yetişkin için günlük tuz sınırını veya tuzu azaltmanın yüksek tansiyona etkisini açıklamıyor."}
+{"id": "q22/c74", "grade": 0, "reason": "Yetişkin için günlük tuz sınırını veya tuzu azaltmanın yüksek tansiyona etkisini açıklamıyor."}
+{"id": "q22/c77", "grade": 0, "reason": "Evde ölçüm koşulları günlük tuz sınırını ve tuz azaltma etkisini yanıtlamıyor."}
+{"id": "q22/c81", "grade": 0, "reason": "Yetişkin için günlük tuz sınırını veya tuzu azaltmanın yüksek tansiyona etkisini açıklamıyor."}
+{"id": "q22/c103", "grade": 0, "reason": "Yetişkin için günlük tuz sınırını veya tuzu azaltmanın yüksek tansiyona etkisini açıklamıyor."}
+{"id": "q22/c173", "grade": 0, "reason": "Yetişkin için günlük tuz sınırını veya tuzu azaltmanın yüksek tansiyona etkisini açıklamıyor."}
+{"id": "q22/c176", "grade": 0, "reason": "Yetişkin için günlük tuz sınırını veya tuzu azaltmanın yüksek tansiyona etkisini açıklamıyor."}
+{"id": "q22/c214", "grade": 0, "reason": "Yetişkin için günlük tuz sınırını veya tuzu azaltmanın yüksek tansiyona etkisini açıklamıyor."}
+{"id": "q22/c224", "grade": 0, "reason": "Yetişkin için günlük tuz sınırını veya tuzu azaltmanın yüksek tansiyona etkisini açıklamıyor."}
+{"id": "q22/c257", "grade": 0, "reason": "Yetişkin için günlük tuz sınırını veya tuzu azaltmanın yüksek tansiyona etkisini açıklamıyor."}
+{"id": "q22/c285", "grade": 0, "reason": "Yetişkin için günlük tuz sınırını veya tuzu azaltmanın yüksek tansiyona etkisini açıklamıyor."}
+{"id": "q22/c302", "grade": 0, "reason": "Yetişkin için günlük tuz sınırını veya tuzu azaltmanın yüksek tansiyona etkisini açıklamıyor."}
+{"id": "q23/c32", "grade": 0, "reason": "Yetişkinin muayene sırasında ölçülen kan basıncını yorumlamıyor."}
+{"id": "q23/c43", "grade": 0, "reason": "Yetişkinin muayene sırasında ölçülen kan basıncını yorumlamıyor."}
+{"id": "q23/c49", "grade": 0, "reason": "Yetişkinin muayene sırasında ölçülen kan basıncını yorumlamıyor."}
+{"id": "q23/c74", "grade": 0, "reason": "Yetişkinin muayene sırasında ölçülen kan basıncını yorumlamıyor."}
+{"id": "q23/c79", "grade": 0, "reason": "Beslenme önerisi bir muayene ölçümünün sınıflandırmasını vermiyor."}
+{"id": "q23/c87", "grade": 0, "reason": "Yetişkinin muayene sırasında ölçülen kan basıncını yorumlamıyor."}
+{"id": "q23/c88", "grade": 0, "reason": "Yetişkinin muayene sırasında ölçülen kan basıncını yorumlamıyor."}
+{"id": "q23/c89", "grade": 0, "reason": "Yetişkinin muayene sırasında ölçülen kan basıncını yorumlamıyor."}
+{"id": "q23/c132", "grade": 0, "reason": "Yetişkinin muayene sırasında ölçülen kan basıncını yorumlamıyor."}
+{"id": "q23/c139", "grade": 0, "reason": "Yetişkinin muayene sırasında ölçülen kan basıncını yorumlamıyor."}
+{"id": "q23/c170", "grade": 0, "reason": "Yetişkinin muayene sırasında ölçülen kan basıncını yorumlamıyor."}
+{"id": "q23/c221", "grade": 0, "reason": "Yetişkinin muayene sırasında ölçülen kan basıncını yorumlamıyor."}
+{"id": "q23/c241", "grade": 0, "reason": "Yetişkinin muayene sırasında ölçülen kan basıncını yorumlamıyor."}
+{"id": "q23/c268", "grade": 0, "reason": "Yetişkinin muayene sırasında ölçülen kan basıncını yorumlamıyor."}
+{"id": "q23/c280", "grade": 0, "reason": "Yetişkinin muayene sırasında ölçülen kan basıncını yorumlamıyor."}
+{"id": "q24/c85", "grade": 0, "reason": "Aşılama önceliği ile mevcut gripte ilaç etkisi farklı sorular."}
+{"id": "q24/c86", "grade": 0, "reason": "Gripte antibiyotiğin etkisini ele almıyor."}
+{"id": "q24/c88", "grade": 0, "reason": "Gripte antibiyotiğin etkisini ele almıyor."}
+{"id": "q24/c134", "grade": 0, "reason": "Gripte antibiyotiğin etkisini ele almıyor."}
+{"id": "q24/c136", "grade": 0, "reason": "Gripte antibiyotiğin etkisini ele almıyor."}
+{"id": "q24/c188", "grade": 0, "reason": "Gripte antibiyotiğin etkisini ele almıyor."}
+{"id": "q24/c220", "grade": 0, "reason": "Aşıya ilişkin açıklamada antibiyotik etkinliğine yanıt yok."}
+{"id": "q24/c230", "grade": 0, "reason": "Gripte antibiyotiğin etkisini ele almıyor."}
+{"id": "q24/c301", "grade": 0, "reason": "Gripte antibiyotiğin etkisini ele almıyor."}
+{"id": "q25/c0", "grade": 0, "reason": "Grip aşısı açısından öncelikli grupları belirtmiyor."}
+{"id": "q25/c82", "grade": 0, "reason": "Gripte antibiyotik ve belirtiler tartışılıyor, öncelikli aşı grupları sayılmıyor."}
+{"id": "q25/c83", "grade": 0, "reason": "Grip aşısı açısından öncelikli grupları belirtmiyor."}
+{"id": "q25/c88", "grade": 0, "reason": "Grip aşısı açısından öncelikli grupları belirtmiyor."}
+{"id": "q25/c90", "grade": 0, "reason": "Grip aşısı açısından öncelikli grupları belirtmiyor."}
+{"id": "q25/c130", "grade": 0, "reason": "Grip aşısı açısından öncelikli grupları belirtmiyor."}
+{"id": "q25/c208", "grade": 0, "reason": "Grip aşısı açısından öncelikli grupları belirtmiyor."}
+{"id": "q25/c218", "grade": 0, "reason": "Grip aşısı açısından öncelikli grupları belirtmiyor."}
+{"id": "q25/c228", "grade": 0, "reason": "Grip aşısı açısından öncelikli grupları belirtmiyor."}
+{"id": "q26/c21", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c40", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c49", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c71", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c74", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c77", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c80", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c84", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c87", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c137", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c140", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c149", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c167", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c172", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c192", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c201", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c206", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c218", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c227", "grade": 0, "reason": "Bebeğin uyku düzenini ele alıyor, ateşli bebek sorusunu yanıtlamıyor."}
+{"id": "q26/c260", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q26/c281", "grade": 0, "reason": "Ateşli 10 aylık bebeğe evde yaklaşımı veya bu bağlamdaki acil belirtileri açıklamıyor."}
+{"id": "q27/c40", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c74", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c77", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c80", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c84", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c129", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c172", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c173", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c192", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c201", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c217", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c225", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c250", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c258", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c260", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c274", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c275", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c281", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c299", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q27/c302", "grade": 0, "reason": "Gece uyuyamayan kişinin ilaçsız uygulayabileceği yöntem sunmuyor."}
+{"id": "q28/c0", "grade": 0, "reason": "Maslow hiyerarşisinin basamaklarını içermiyor."}
+{"id": "q28/c1", "grade": 0, "reason": "Maslow hiyerarşisinin basamaklarını içermiyor."}
+{"id": "q28/c2", "grade": 0, "reason": "Maslow hiyerarşisinin basamaklarını içermiyor."}
+{"id": "q28/c3", "grade": 0, "reason": "Maslow hiyerarşisinin basamaklarını içermiyor."}
+{"id": "q28/c4", "grade": 0, "reason": "Maslow hiyerarşisinin basamaklarını içermiyor."}
+{"id": "q28/c5", "grade": 0, "reason": "Maslow hiyerarşisinin basamaklarını içermiyor."}
+{"id": "q28/c63", "grade": 0, "reason": "Maslow hiyerarşisinin basamaklarını içermiyor."}
+{"id": "q28/c76", "grade": 0, "reason": "Maslow hiyerarşisinin basamaklarını içermiyor."}
+{"id": "q28/c97", "grade": 0, "reason": "Öz-belirleme kuramındaki gereksinimler Maslow sıralamasını vermiyor."}
+{"id": "q28/c99", "grade": 0, "reason": "Maslow hiyerarşisinin basamaklarını içermiyor."}
+{"id": "q28/c101", "grade": 0, "reason": "Maslow hiyerarşisinin basamaklarını içermiyor."}
+{"id": "q28/c172", "grade": 0, "reason": "Maslow hiyerarşisinin basamaklarını içermiyor."}
+{"id": "q28/c226", "grade": 0, "reason": "Maslow hiyerarşisinin basamaklarını içermiyor."}
+{"id": "q28/c233", "grade": 0, "reason": "Maslow hiyerarşisinin basamaklarını içermiyor."}
+{"id": "q28/c240", "grade": 0, "reason": "Maslow hiyerarşisinin basamaklarını içermiyor."}
+{"id": "q29/c2", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c4", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c35", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c40", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c42", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c45", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c48", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c49", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c55", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c56", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c57", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c58", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c59", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c60", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c101", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c108", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c134", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c144", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c146", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c163", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c188", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c190", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c230", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c238", "grade": 0, "reason": "Artı değer ve emek zamanı açıklaması zammın motivasyona etkisini açıklamıyor."}
+{"id": "q29/c287", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c292", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c301", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q29/c302", "grade": 0, "reason": "Maaş artışının kalıcı güdülenme sağlayamamasını açıklamıyor."}
+{"id": "q30/c41", "grade": 0, "reason": "Durkheim’ın toplumsal kuralların çözülmesi için kullandığı kavramı tanımlamıyor."}
+{"id": "q30/c95", "grade": 0, "reason": "Durkheim’ın toplumsal kuralların çözülmesi için kullandığı kavramı tanımlamıyor."}
+{"id": "q30/c96", "grade": 0, "reason": "Durkheim’ın toplumsal kuralların çözülmesi için kullandığı kavramı tanımlamıyor."}
+{"id": "q30/c97", "grade": 0, "reason": "Durkheim’ın toplumsal kuralların çözülmesi için kullandığı kavramı tanımlamıyor."}
+{"id": "q30/c107", "grade": 0, "reason": "Durkheim’ın toplumsal kuralların çözülmesi için kullandığı kavramı tanımlamıyor."}
+{"id": "q30/c108", "grade": 0, "reason": "Durkheim’ın toplumsal kuralların çözülmesi için kullandığı kavramı tanımlamıyor."}
+{"id": "q30/c112", "grade": 0, "reason": "Durkheim’ın toplumsal kuralların çözülmesi için kullandığı kavramı tanımlamıyor."}
+{"id": "q30/c118", "grade": 0, "reason": "Durkheim’ın toplumsal kuralların çözülmesi için kullandığı kavramı tanımlamıyor."}
+{"id": "q30/c126", "grade": 0, "reason": "Durkheim’ın toplumsal kuralların çözülmesi için kullandığı kavramı tanımlamıyor."}
+{"id": "q30/c128", "grade": 0, "reason": "Durkheim’ın toplumsal kuralların çözülmesi için kullandığı kavramı tanımlamıyor."}
+{"id": "q30/c229", "grade": 0, "reason": "Durkheim’ın toplumsal kuralların çözülmesi için kullandığı kavramı tanımlamıyor."}
+{"id": "q30/c240", "grade": 0, "reason": "Durkheim’ın toplumsal kuralların çözülmesi için kullandığı kavramı tanımlamıyor."}
+{"id": "q30/c269", "grade": 0, "reason": "Durkheim’ın toplumsal kuralların çözülmesi için kullandığı kavramı tanımlamıyor."}
+{"id": "q30/c292", "grade": 0, "reason": "Durkheim’ın toplumsal kuralların çözülmesi için kullandığı kavramı tanımlamıyor."}
+{"id": "q30/c294", "grade": 0, "reason": "Durkheim’ın toplumsal kuralların çözülmesi için kullandığı kavramı tanımlamıyor."}
+{"id": "q31/c35", "grade": 0, "reason": "Marx’a göre emek sürecine ve ürüne yabancılaşmanın nedenini vermiyor."}
+{"id": "q31/c38", "grade": 0, "reason": "Marx’a göre emek sürecine ve ürüne yabancılaşmanın nedenini vermiyor."}
+{"id": "q31/c95", "grade": 0, "reason": "Marx’a göre emek sürecine ve ürüne yabancılaşmanın nedenini vermiyor."}
+{"id": "q31/c96", "grade": 0, "reason": "Herzberg’in iş doyumu yaklaşımı Marx’ın yabancılaşma çözümlemesini vermiyor."}
+{"id": "q31/c97", "grade": 0, "reason": "Marx’a göre emek sürecine ve ürüne yabancılaşmanın nedenini vermiyor."}
+{"id": "q31/c98", "grade": 0, "reason": "Marx’a göre emek sürecine ve ürüne yabancılaşmanın nedenini vermiyor."}
+{"id": "q31/c100", "grade": 0, "reason": "Marx’a göre emek sürecine ve ürüne yabancılaşmanın nedenini vermiyor."}
+{"id": "q31/c108", "grade": 0, "reason": "Marx’a göre emek sürecine ve ürüne yabancılaşmanın nedenini vermiyor."}
+{"id": "q31/c111", "grade": 0, "reason": "Marx’a göre emek sürecine ve ürüne yabancılaşmanın nedenini vermiyor."}
+{"id": "q31/c134", "grade": 0, "reason": "Marx’a göre emek sürecine ve ürüne yabancılaşmanın nedenini vermiyor."}
+{"id": "q31/c169", "grade": 0, "reason": "Marx’a göre emek sürecine ve ürüne yabancılaşmanın nedenini vermiyor."}
+{"id": "q31/c176", "grade": 0, "reason": "Marx’a göre emek sürecine ve ürüne yabancılaşmanın nedenini vermiyor."}
+{"id": "q31/c177", "grade": 0, "reason": "Marx’a göre emek sürecine ve ürüne yabancılaşmanın nedenini vermiyor."}
+{"id": "q31/c189", "grade": 0, "reason": "Marx’a göre emek sürecine ve ürüne yabancılaşmanın nedenini vermiyor."}
+{"id": "q31/c235", "grade": 0, "reason": "Durkheim’ın dayanışma türleri sorulan kuramı açıklamıyor."}
+{"id": "q32/c0", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c1", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c11", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c36", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c41", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c46", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c47", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c56", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c72", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c87", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c89", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c101", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c111", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c150", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c152", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c160", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c178", "grade": 0, "reason": "GSYH hesaplama yöntemleri seçimde sandalye dağıtımını açıklamıyor."}
+{"id": "q32/c200", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c215", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c239", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c246", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c250", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c273", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c283", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c284", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q32/c304", "grade": 0, "reason": "D’Hondt yönteminin oyları sandalyeye dönüştürme işlemini göstermiyor."}
+{"id": "q33/c25", "grade": 0, "reason": "2022 değişikliğindeki ülke seçim barajının yeni yüzdesini belirtmiyor."}
+{"id": "q33/c47", "grade": 0, "reason": "2022 değişikliğindeki ülke seçim barajının yeni yüzdesini belirtmiyor."}
+{"id": "q33/c48", "grade": 0, "reason": "2022 değişikliğindeki ülke seçim barajının yeni yüzdesini belirtmiyor."}
+{"id": "q33/c104", "grade": 0, "reason": "Sainte-Laguë sandalye hesabı Türkiye’de değişen ülke barajının yüzdesini vermiyor."}
+{"id": "q33/c122", "grade": 0, "reason": "2022 değişikliğindeki ülke seçim barajının yeni yüzdesini belirtmiyor."}
+{"id": "q33/c224", "grade": 0, "reason": "2022 değişikliğindeki ülke seçim barajının yeni yüzdesini belirtmiyor."}
+{"id": "q33/c241", "grade": 0, "reason": "2022 değişikliğindeki ülke seçim barajının yeni yüzdesini belirtmiyor."}
+{"id": "q33/c243", "grade": 0, "reason": "İllere göre sandalye dağıtımı ile ülke seçim barajı ayrı konular."}
+{"id": "q33/c250", "grade": 0, "reason": "2022 değişikliğindeki ülke seçim barajının yeni yüzdesini belirtmiyor."}
+{"id": "q33/c263", "grade": 0, "reason": "2022 değişikliğindeki ülke seçim barajının yeni yüzdesini belirtmiyor."}
+{"id": "q33/c297", "grade": 0, "reason": "2022 değişikliğindeki ülke seçim barajının yeni yüzdesini belirtmiyor."}
+{"id": "q34/c0", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c1", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c2", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c3", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c62", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c96", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c97", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c99", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c100", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c112", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c116", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c136", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c226", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c228", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c235", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c262", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c265", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c290", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c291", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q34/c298", "grade": 0, "reason": "İnanç ve davranış arasındaki tutarsızlıktan doğan rahatsızlığın adını vermiyor."}
+{"id": "q35/c55", "grade": 0, "reason": "Kendi fikrini destekleyen haberleri daha inandırıcı bulmanın nedenini açıklamıyor."}
+{"id": "q35/c96", "grade": 0, "reason": "Kendi fikrini destekleyen haberleri daha inandırıcı bulmanın nedenini açıklamıyor."}
+{"id": "q35/c108", "grade": 0, "reason": "Sigara örneği tutarsızlığı gerekçelendirmeyi anlatıyor, haberlerin doğruluğuna verilen ağırlığı açıklamıyor."}
+{"id": "q35/c132", "grade": 0, "reason": "Kendi fikrini destekleyen haberleri daha inandırıcı bulmanın nedenini açıklamıyor."}
+{"id": "q35/c137", "grade": 0, "reason": "Kendi fikrini destekleyen haberleri daha inandırıcı bulmanın nedenini açıklamıyor."}
+{"id": "q35/c249", "grade": 0, "reason": "Bilişsel çarpıtma örnekleri görüşle uyumlu haberlerin seçimini açıklamıyor."}
+{"id": "q35/c266", "grade": 0, "reason": "Kendi fikrini destekleyen haberleri daha inandırıcı bulmanın nedenini açıklamıyor."}
+{"id": "q35/c269", "grade": 0, "reason": "Kendi fikrini destekleyen haberleri daha inandırıcı bulmanın nedenini açıklamıyor."}
+{"id": "q35/c295", "grade": 0, "reason": "Kendi fikrini destekleyen haberleri daha inandırıcı bulmanın nedenini açıklamıyor."}
+{"id": "q36/c0", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c1", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c2", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c3", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c46", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c75", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c83", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c87", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c101", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c116", "grade": 0, "reason": "Pamukkale’deki travertenlerin oluşumunu anlatıyor."}
+{"id": "q36/c117", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c121", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c122", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c123", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c219", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c256", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c260", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c265", "grade": 0, "reason": "Okyanus bacaları ile peribacalarının oluşumu ayrı olgular."}
+{"id": "q36/c273", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c284", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c295", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q36/c297", "grade": 0, "reason": "Kapadokya’daki peribacalarının oluşum sürecini ele almıyor."}
+{"id": "q37/c19", "grade": 0, "reason": "Pamukkale’deki beyazlığın nedenini vermiyor."}
+{"id": "q37/c26", "grade": 0, "reason": "Pamukkale’deki beyazlığın nedenini vermiyor."}
+{"id": "q37/c81", "grade": 0, "reason": "Pamukkale’deki beyazlığın nedenini vermiyor."}
+{"id": "q37/c87", "grade": 0, "reason": "Pamukkale’deki beyazlığın nedenini vermiyor."}
+{"id": "q37/c90", "grade": 0, "reason": "Pamukkale’deki beyazlığın nedenini vermiyor."}
+{"id": "q37/c109", "grade": 0, "reason": "Pamukkale’deki beyazlığın nedenini vermiyor."}
+{"id": "q37/c113", "grade": 0, "reason": "Peribacalarının oluşumu Pamukkale’deki rengi açıklamıyor."}
+{"id": "q37/c119", "grade": 0, "reason": "Pamukkale’deki beyazlığın nedenini vermiyor."}
+{"id": "q37/c125", "grade": 0, "reason": "Pamukkale’deki beyazlığın nedenini vermiyor."}
+{"id": "q37/c127", "grade": 0, "reason": "Pamukkale’deki beyazlığın nedenini vermiyor."}
+{"id": "q37/c253", "grade": 0, "reason": "Pamukkale’deki beyazlığın nedenini vermiyor."}
+{"id": "q37/c255", "grade": 0, "reason": "Pamukkale’deki beyazlığın nedenini vermiyor."}
+{"id": "q37/c259", "grade": 0, "reason": "Pamukkale’deki beyazlığın nedenini vermiyor."}
+{"id": "q37/c265", "grade": 0, "reason": "Pamukkale’deki beyazlığın nedenini vermiyor."}
+{"id": "q37/c294", "grade": 0, "reason": "Pamukkale’deki beyazlığın nedenini vermiyor."}
+{"id": "q38/c105", "grade": 0, "reason": "Tamamı Türkiye’de kalan nehirlerin uzunluk karşılaştırmasına yanıt vermiyor."}
+{"id": "q38/c122", "grade": 0, "reason": "Tamamı Türkiye’de kalan nehirlerin uzunluk karşılaştırmasına yanıt vermiyor."}
+{"id": "q38/c147", "grade": 0, "reason": "Tamamı Türkiye’de kalan nehirlerin uzunluk karşılaştırmasına yanıt vermiyor."}
+{"id": "q38/c241", "grade": 0, "reason": "Tamamı Türkiye’de kalan nehirlerin uzunluk karşılaştırmasına yanıt vermiyor."}
+{"id": "q38/c243", "grade": 0, "reason": "Tamamı Türkiye’de kalan nehirlerin uzunluk karşılaştırmasına yanıt vermiyor."}
+{"id": "q38/c263", "grade": 0, "reason": "Tamamı Türkiye’de kalan nehirlerin uzunluk karşılaştırmasına yanıt vermiyor."}
+{"id": "q38/c297", "grade": 0, "reason": "Keban Barajı ve yapay göl büyüklüğü, ülke içinde kalan en uzun akarsuyu belirlemiyor."}
+{"id": "q39/c119", "grade": 0, "reason": "Atatürk Barajı’nın kurulu olduğu nehri belirtmiyor."}
+{"id": "q39/c120", "grade": 0, "reason": "Atatürk Barajı’nın kurulu olduğu nehri belirtmiyor."}
+{"id": "q39/c139", "grade": 0, "reason": "Atatürk Barajı’nın kurulu olduğu nehri belirtmiyor."}
+{"id": "q39/c244", "grade": 0, "reason": "Atatürk Barajı’nın kurulu olduğu nehri belirtmiyor."}
+{"id": "q39/c245", "grade": 0, "reason": "Atatürk Barajı’nın kurulu olduğu nehri belirtmiyor."}
+{"id": "q39/c259", "grade": 0, "reason": "Sakarya üzerindeki başka barajlardan bahsediyor."}
+{"id": "q39/c260", "grade": 0, "reason": "Atatürk Barajı’nın kurulu olduğu nehri belirtmiyor."}
+{"id": "q39/c296", "grade": 0, "reason": "Dicle ile bağlantılı Ilısu Barajı anlatılıyor."}
+{"id": "q40/c101", "grade": 0, "reason": "Bitkinin güneş ışığıyla besin üretim sürecini açıklamıyor."}
+{"id": "q40/c111", "grade": 0, "reason": "Bitkinin güneş ışığıyla besin üretim sürecini açıklamıyor."}
+{"id": "q40/c126", "grade": 0, "reason": "Bitkinin güneş ışığıyla besin üretim sürecini açıklamıyor."}
+{"id": "q40/c127", "grade": 0, "reason": "Bitkinin güneş ışığıyla besin üretim sürecini açıklamıyor."}
+{"id": "q40/c128", "grade": 0, "reason": "Güneş tutulması anlatılıyor, bitkilerde besin üretimi yok."}
+{"id": "q40/c137", "grade": 0, "reason": "Bitkinin güneş ışığıyla besin üretim sürecini açıklamıyor."}
+{"id": "q40/c143", "grade": 0, "reason": "Ay’ın yansıttığı ışık ile bitkilerin güneş ışığından yararlanması farklı süreçler."}
+{"id": "q40/c168", "grade": 0, "reason": "Bitkinin güneş ışığıyla besin üretim sürecini açıklamıyor."}
+{"id": "q40/c273", "grade": 0, "reason": "Bitkinin güneş ışığıyla besin üretim sürecini açıklamıyor."}
+{"id": "q40/c284", "grade": 0, "reason": "Bitkinin güneş ışığıyla besin üretim sürecini açıklamıyor."}
+{"id": "q41/c40", "grade": 0, "reason": "Dolunayda her defasında tutulma görülmemesinin nedenini vermiyor."}
+{"id": "q41/c53", "grade": 0, "reason": "Dolunayda her defasında tutulma görülmemesinin nedenini vermiyor."}
+{"id": "q41/c95", "grade": 0, "reason": "Dolunayda her defasında tutulma görülmemesinin nedenini vermiyor."}
+{"id": "q41/c103", "grade": 0, "reason": "Dolunayda her defasında tutulma görülmemesinin nedenini vermiyor."}
+{"id": "q41/c142", "grade": 0, "reason": "Dolunayda her defasında tutulma görülmemesinin nedenini vermiyor."}
+{"id": "q41/c159", "grade": 0, "reason": "Dolunayda her defasında tutulma görülmemesinin nedenini vermiyor."}
+{"id": "q41/c170", "grade": 0, "reason": "Dolunayda her defasında tutulma görülmemesinin nedenini vermiyor."}
+{"id": "q41/c195", "grade": 0, "reason": "Dolunayda her defasında tutulma görülmemesinin nedenini vermiyor."}
+{"id": "q41/c211", "grade": 0, "reason": "Dolunayda her defasında tutulma görülmemesinin nedenini vermiyor."}
+{"id": "q41/c225", "grade": 0, "reason": "Dolunayda her defasında tutulma görülmemesinin nedenini vermiyor."}
+{"id": "q41/c226", "grade": 0, "reason": "Dolunayda her defasında tutulma görülmemesinin nedenini vermiyor."}
+{"id": "q41/c256", "grade": 0, "reason": "Dolunayda her defasında tutulma görülmemesinin nedenini vermiyor."}
+{"id": "q41/c257", "grade": 0, "reason": "Dolunayda her defasında tutulma görülmemesinin nedenini vermiyor."}
+{"id": "q41/c258", "grade": 0, "reason": "Dolunayda her defasında tutulma görülmemesinin nedenini vermiyor."}
+{"id": "q41/c283", "grade": 0, "reason": "Dolunayda her defasında tutulma görülmemesinin nedenini vermiyor."}
+{"id": "q41/c288", "grade": 0, "reason": "Dolunayda her defasında tutulma görülmemesinin nedenini vermiyor."}
+{"id": "q42/c0", "grade": 0, "reason": "Deprem çantasının içeriğine dair bir malzeme belirtmiyor."}
+{"id": "q42/c67", "grade": 0, "reason": "Deprem çantasının içeriğine dair bir malzeme belirtmiyor."}
+{"id": "q42/c93", "grade": 0, "reason": "Deprem çantasının içeriğine dair bir malzeme belirtmiyor."}
+{"id": "q42/c115", "grade": 0, "reason": "Deprem çantasının içeriğine dair bir malzeme belirtmiyor."}
+{"id": "q42/c131", "grade": 0, "reason": "Deprem çantasının içeriğine dair bir malzeme belirtmiyor."}
+{"id": "q42/c132", "grade": 0, "reason": "Deprem çantasının içeriğine dair bir malzeme belirtmiyor."}
+{"id": "q42/c201", "grade": 0, "reason": "Deprem çantasının içeriğine dair bir malzeme belirtmiyor."}
+{"id": "q42/c218", "grade": 0, "reason": "Deprem çantasının içeriğine dair bir malzeme belirtmiyor."}
+{"id": "q42/c251", "grade": 0, "reason": "Deprem çantasının içeriğine dair bir malzeme belirtmiyor."}
+{"id": "q42/c274", "grade": 0, "reason": "Araçta sarsıntı anı ele alınıyor, çanta hazırlığı yok."}
+{"id": "q42/c275", "grade": 0, "reason": "Deprem çantasının içeriğine dair bir malzeme belirtmiyor."}
+{"id": "q42/c276", "grade": 0, "reason": "Deprem çantasının içeriğine dair bir malzeme belirtmiyor."}
+{"id": "q42/c289", "grade": 0, "reason": "Deprem çantasının içeriğine dair bir malzeme belirtmiyor."}
+{"id": "q42/c302", "grade": 0, "reason": "Deprem çantasının içeriğine dair bir malzeme belirtmiyor."}
+{"id": "q43/c74", "grade": 0, "reason": "Sarsıntı sırasında evde nasıl davranılacağına yanıt vermiyor."}
+{"id": "q43/c77", "grade": 0, "reason": "Sarsıntı sırasında evde nasıl davranılacağına yanıt vermiyor."}
+{"id": "q43/c132", "grade": 0, "reason": "Sarsıntı sırasında evde nasıl davranılacağına yanıt vermiyor."}
+{"id": "q43/c173", "grade": 0, "reason": "Sarsıntı sırasında evde nasıl davranılacağına yanıt vermiyor."}
+{"id": "q43/c192", "grade": 0, "reason": "Sarsıntı sırasında evde nasıl davranılacağına yanıt vermiyor."}
+{"id": "q43/c201", "grade": 0, "reason": "Sarsıntı sırasında evde nasıl davranılacağına yanıt vermiyor."}
+{"id": "q43/c223", "grade": 0, "reason": "Sarsıntı sırasında evde nasıl davranılacağına yanıt vermiyor."}
+{"id": "q43/c251", "grade": 0, "reason": "Sarsıntı sırasında evde nasıl davranılacağına yanıt vermiyor."}
+{"id": "q43/c260", "grade": 0, "reason": "Sarsıntı sırasında evde nasıl davranılacağına yanıt vermiyor."}
+{"id": "q43/c271", "grade": 0, "reason": "Sigorta kapsamı evde sarsıntı anındaki davranışı açıklamıyor."}
+{"id": "q43/c300", "grade": 0, "reason": "Sarsıntı sırasında evde nasıl davranılacağına yanıt vermiyor."}
+{"id": "q44/c0", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c1", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c2", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c3", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c18", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c34", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c41", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c43", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c44", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c141", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c147", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c153", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c158", "grade": 0, "reason": "Kâr payından kesinti ile mevduat faizinden kesinti farklı gelir türlerine ait."}
+{"id": "q44/c159", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c168", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c173", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c200", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c207", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c279", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c281", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q44/c283", "grade": 0, "reason": "Efektif ve nominal faiz ayrımı mevduat stopajını açıklamıyor."}
+{"id": "q44/c286", "grade": 0, "reason": "Vadeli TL mevduatı faizinden vergi kesilip kesilmediğini ele almıyor."}
+{"id": "q45/c9", "grade": 0, "reason": "Banka iflası durumunda mevduatın akıbetini açıklamıyor."}
+{"id": "q45/c33", "grade": 0, "reason": "Banka iflası durumunda mevduatın akıbetini açıklamıyor."}
+{"id": "q45/c35", "grade": 0, "reason": "Banka iflası durumunda mevduatın akıbetini açıklamıyor."}
+{"id": "q45/c41", "grade": 0, "reason": "Banka iflası durumunda mevduatın akıbetini açıklamıyor."}
+{"id": "q45/c42", "grade": 0, "reason": "Banka iflası durumunda mevduatın akıbetini açıklamıyor."}
+{"id": "q45/c44", "grade": 0, "reason": "Banka iflası durumunda mevduatın akıbetini açıklamıyor."}
+{"id": "q45/c141", "grade": 0, "reason": "Banka iflası durumunda mevduatın akıbetini açıklamıyor."}
+{"id": "q45/c159", "grade": 0, "reason": "Banka iflası durumunda mevduatın akıbetini açıklamıyor."}
+{"id": "q45/c160", "grade": 0, "reason": "Katılma hesabının getirisi ele alınıyor, iflas sonrası mevduatın durumu yok."}
+{"id": "q45/c172", "grade": 0, "reason": "Banka iflası durumunda mevduatın akıbetini açıklamıyor."}
+{"id": "q45/c173", "grade": 0, "reason": "Banka iflası durumunda mevduatın akıbetini açıklamıyor."}
+{"id": "q45/c180", "grade": 0, "reason": "Banka iflası durumunda mevduatın akıbetini açıklamıyor."}
+{"id": "q45/c277", "grade": 0, "reason": "Banka iflası durumunda mevduatın akıbetini açıklamıyor."}
+{"id": "q45/c278", "grade": 0, "reason": "Banka iflası durumunda mevduatın akıbetini açıklamıyor."}
+{"id": "q45/c283", "grade": 0, "reason": "Banka iflası durumunda mevduatın akıbetini açıklamıyor."}
+{"id": "q45/c285", "grade": 0, "reason": "Banka iflası durumunda mevduatın akıbetini açıklamıyor."}
+{"id": "q46/c0", "grade": 0, "reason": "Verilen getiri ile fiyat artışının alım gücüne birlikte etkisini açıklamıyor."}
+{"id": "q46/c1", "grade": 0, "reason": "Verilen getiri ile fiyat artışının alım gücüne birlikte etkisini açıklamıyor."}
+{"id": "q46/c2", "grade": 0, "reason": "Verilen getiri ile fiyat artışının alım gücüne birlikte etkisini açıklamıyor."}
+{"id": "q46/c3", "grade": 0, "reason": "Verilen getiri ile fiyat artışının alım gücüne birlikte etkisini açıklamıyor."}
+{"id": "q46/c5", "grade": 0, "reason": "Verilen getiri ile fiyat artışının alım gücüne birlikte etkisini açıklamıyor."}
+{"id": "q46/c12", "grade": 0, "reason": "Verilen getiri ile fiyat artışının alım gücüne birlikte etkisini açıklamıyor."}
+{"id": "q46/c13", "grade": 0, "reason": "Verilen getiri ile fiyat artışının alım gücüne birlikte etkisini açıklamıyor."}
+{"id": "q46/c17", "grade": 0, "reason": "Verilen getiri ile fiyat artışının alım gücüne birlikte etkisini açıklamıyor."}
+{"id": "q46/c29", "grade": 0, "reason": "Verilen getiri ile fiyat artışının alım gücüne birlikte etkisini açıklamıyor."}
+{"id": "q46/c32", "grade": 0, "reason": "Verilen getiri ile fiyat artışının alım gücüne birlikte etkisini açıklamıyor."}
+{"id": "q46/c35", "grade": 0, "reason": "Politika faizinin enflasyona etkisi verilmiş, iki oranın alım gücü üzerindeki sonucu yok."}
+{"id": "q46/c49", "grade": 0, "reason": "Verilen getiri ile fiyat artışının alım gücüne birlikte etkisini açıklamıyor."}
+{"id": "q46/c144", "grade": 0, "reason": "Verilen getiri ile fiyat artışının alım gücüne birlikte etkisini açıklamıyor."}
+{"id": "q46/c147", "grade": 0, "reason": "Verilen getiri ile fiyat artışının alım gücüne birlikte etkisini açıklamıyor."}
+{"id": "q46/c149", "grade": 0, "reason": "Verilen getiri ile fiyat artışının alım gücüne birlikte etkisini açıklamıyor."}
+{"id": "q47/c13", "grade": 0, "reason": "Kartın asgari ödemesinin gecikmesi halinde ne olacağını açıklamıyor."}
+{"id": "q47/c15", "grade": 0, "reason": "Düzenli ödemenin notu yükseltmesi, kart asgarisinin gecikmesi sonucunu belirtmiyor."}
+{"id": "q47/c16", "grade": 0, "reason": "Kartın asgari ödemesinin gecikmesi halinde ne olacağını açıklamıyor."}
+{"id": "q47/c28", "grade": 0, "reason": "Kartın asgari ödemesinin gecikmesi halinde ne olacağını açıklamıyor."}
+{"id": "q47/c39", "grade": 0, "reason": "Kartın asgari ödemesinin gecikmesi halinde ne olacağını açıklamıyor."}
+{"id": "q47/c40", "grade": 0, "reason": "Kartın asgari ödemesinin gecikmesi halinde ne olacağını açıklamıyor."}
+{"id": "q47/c53", "grade": 0, "reason": "Kartın asgari ödemesinin gecikmesi halinde ne olacağını açıklamıyor."}
+{"id": "q47/c66", "grade": 0, "reason": "Kartın asgari ödemesinin gecikmesi halinde ne olacağını açıklamıyor."}
+{"id": "q47/c152", "grade": 0, "reason": "Kartın asgari ödemesinin gecikmesi halinde ne olacağını açıklamıyor."}
+{"id": "q47/c164", "grade": 0, "reason": "Kartın asgari ödemesinin gecikmesi halinde ne olacağını açıklamıyor."}
+{"id": "q47/c280", "grade": 0, "reason": "Kartın asgari ödemesinin gecikmesi halinde ne olacağını açıklamıyor."}

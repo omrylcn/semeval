@@ -1,0 +1,40 @@
+m0	iyelik	Maaşım bugün yattı.	Benim maaşım bugün yattı.	Maaşın bugün yattı.
+m1	iyelik	Bankadan kredimizin onaylandığı haberi geldi.	Bankadan bizim kredimizin onaylandığı haberi geldi.	Bankadan sizin kredinizin onaylandığı haberi geldi.
+m2	çoğul_uyumu	Şirketin ortakları toplantıya katıldı.	Şirketin ortakları toplantıya katıldılar.	Şirketin ortakları toplantıya katılacak.
+m3	çoğul_uyumu	Tahvil alan yatırımcılar bankaya gittiler.	Tahvil alan yatırımcılar bankaya gitti.	Tahvil alan yatırımcılar bankaya gidecekler.
+m4	zarf_fiil	Borcu bankaya giderek ödedim.	Borcu bankaya gidip ödedim.	Borcu bankaya gitmeden ödedim.
+m5	hal_eki	Geçen yıl borsada para kazandım.	Geçen yıl borsadan para kazandım.	Geçen yıl borsa dışında para kazandım.
+m6	tamlama	Enflasyon seyrini izliyoruz.	Enflasyonun seyrini izliyoruz.	Deflasyonun seyrini izliyoruz.
+m7	ilgi	Ekonomistler büyüme hızını tartışıyor.	Ekonomistler büyümenin hızını tartışıyor.	Ekonomistler büyüme hedefini tartışıyor.
+m8	tamlama	Şirket hisselerinin değeri düştü.	Şirketin hisselerinin değeri düştü.	Şirket tahvillerinin değeri düştü.
+m9	ilgi	Merkez Bankası kararı piyasaları rahatlattı.	Merkez Bankasının kararı piyasaları rahatlattı.	Merkez Bankası kararları piyasaları rahatlattı.
+m10	çoğul_uyumu	Tanıklar duruşmada ifadelerini okudular.	Tanıklar duruşmada ifadelerini okudu.	Tanıklar duruşmada ifadelerini okumadılar.
+m11	çoğul_uyumu	Hemşireler hastayı sabah ziyaret ettiler.	Hemşireler hastayı sabah ziyaret etti.	Hemşireler hastayı sabah ziyaret etmediler.
+m12	çoğul_uyumu	Görüştüğümüz aileler Konya’ya yerleştiler.	Görüştüğümüz aileler Konya’ya yerleşti.	Görüştüğümüz aileler Konya’ya yerleşmeyecekler.
+m13	çoğul_uyumu	Yolcular iskelede vapuru bekledi.	Yolcular iskelede vapuru beklediler.	Yolcular iskelede vapuru beklemedi.
+m14	iyelik	Dosyamı teslim aldım.	Kendi dosyamı teslim aldım.	Dosyanı teslim aldım.
+m15	iyelik	Benim ilacım eczanede kalmış.	İlacım eczanede kalmış.	Senin ilacın eczanede kalmış.
+m16	iyelik	Senin tezin göçle ilgili.	Tezin göçle ilgili.	Senin tezlerin göçle ilgili.
+m17	iyelik	Arabamızın ön lastiği patladı.	Bizim arabamızın ön lastiği patladı.	Sizin arabanızın ön lastiği patladı.
+m18	hal_eki	Duruşmada iki avukattan biri söz aldı.	Duruşmada iki avukatın biri söz aldı.	Duruşmada iki avukat da söz aldı.
+m19	karşılaştırma	Bu kış geçen kıştan daha fazla vaka görüldü.	Bu kış geçen kışa göre daha fazla vaka görüldü.	Bu kış geçen yazdan daha fazla vaka görüldü.
+m20	hal_eki	Katılımcılardan bazıları soruları boş bıraktı.	Katılımcıların bir kısmı soruları boş bıraktı.	Katılımcılardan biri soruları boş bıraktı.
+m21	hal_eki	Annemle akşam telefonda konuştuk.	Annemle akşam telefonla konuştuk.	Annemle akşam yüz yüze konuştuk.
+m22	ilgi	Mahkeme kararı dün açıklandı.	Mahkemenin kararı dün açıklandı.	Mahkeme kararları dün açıklandı.
+m23	ilgi	Hastane bahçesinde sigara içmek yasak.	Hastanenin bahçesinde sigara içmek yasak.	Hastane girişinde sigara içmek yasak.
+m24	ilgi	Çamlıköy'ün nüfusu son on yılda azaldı.	Çamlıköy nüfusu son on yılda azaldı.	Çamlıbel'in nüfusu son on yılda azaldı.
+m25	ilgi	Apartmanın kapısı gece kilitleniyor.	Apartman kapısı gece kilitleniyor.	Apartmanın kapıları gece kilitleniyor.
+m26	zaman_kipi	Bu mağaza her pazar onda açılır.	Bu mağaza her pazar onda açılıyor.	Bu mağaza her pazar onda açılırdı.
+m27	zaman_kipi	Avukatımdan öğrendim, duruşma 14 Mart'a ertelendi.	Avukatımdan öğrendim, duruşma 14 Mart'a ertelenmiş.	Avukatımdan öğrendim, duruşma 14 Mayıs'a ertelendi.
+m28	zaman_kipi	Kliniğimizde her kış grip vakaları artıyor.	Kliniğimizde her kış grip vakaları artar.	Kliniğimizde her kış grip vakaları artıyordu.
+m29	zaman_kipi	Bu köyde aileler her yaz yaylaya çıkar.	Bu köyde aileler her yaz yaylaya çıkıyor.	Bu köyde aileler her yaz yaylaya çıkardı.
+m30	zaman_kipi	Bu perşembe faiz kararı açıklanacak.	Bu perşembe faiz kararı açıklanıyor.	Bu perşembe faiz kararı açıklanmayacak.
+m31	soru_eki	Kira artışında yasal bir üst sınır var mı?	Kira artışında yasal bir üst sınır var mıdır?	Kira artışında yasal bir üst sınır var mıydı?
+m32	soru_eki	Bu ilacın aç karnına alınması gerekli mi?	Bu ilacın aç karnına alınması gerekli midir?	Bu ilacın aç karnına alınması gerekli miydi?
+m33	soru_eki	Vade sonunda ödeme yapılır mıdır?	Vade sonunda ödeme yapılır mı?	Vade sonunda ödeme yapılır mıydı?
+m34	soru_eki	İç göç kira artışını hızlandırıyor mu?	İç göç kira artışını hızlandırıyor mudur?	İç göç kira artışını hızlandırıyor muydu?
+m35	soru_eki	Tren seferleri düzenli mi?	Tren seferleri düzenli midir?	Tren seferleri düzenli miydi?
+m36	tamlama	Sözleşmedeki madde geçen ay değiştirildi.	Sözleşme maddesi geçen ay değiştirildi.	Sözleşmedeki maddeler geçen ay değiştirildi.
+m37	tamlama	Hastanedeki doluluk oranı arttı.	Hastanenin doluluk oranı arttı.	Hastanelerdeki doluluk oranı arttı.
+m38	tamlama	Kadınların istihdam oranı son on yılda arttı.	Kadın istihdam oranı son on yılda arttı.	Kadınların istihdam süresi son on yılda arttı.
+m39	tamlama	Bayram dönüşü otoyoldaki trafik akşam yoğunlaştı.	Bayram dönüşü otoyol trafiği akşam yoğunlaştı.	Bayram dönüşü otoyollardaki trafik akşam yoğunlaştı.

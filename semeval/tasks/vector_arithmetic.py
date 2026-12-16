@@ -7,10 +7,11 @@ a model's ability to solve analogies using vector arithmetic.
 import time
 from typing import Any, Dict, List, Optional
 
-from sentence_transformers import util
+import torch
 
 from ..core.schemas import VectorArithmeticData
 from ..metrics.arithmetic_metrics import compute_analogy_metrics, get_failed_analogies
+from ..metrics.similarity_metrics import cosine
 from .base import BaseTask, TaskResult
 
 
@@ -67,11 +68,13 @@ class VectorArithmetic(BaseTask):
         task_data: VectorArithmeticData,
         device: Optional[str] = None,
         verbose: bool = False,
+        batch_size: int = 32,
     ):
         """Initialize Vector Arithmetic task."""
-        super().__init__(encoder, task_data, device, verbose)
+        super().__init__(encoder, task_data, device, verbose, batch_size)
         self.vocabulary = None
         self.vocabulary_embeddings = None
+        self._item_scores: List[Dict[str, Any]] = []
 
     def get_task_name(self) -> str:
         """Return task name.
@@ -93,6 +96,9 @@ class VectorArithmetic(BaseTask):
         vocabulary_set = set()
         for analogy in self.task_data.analogies:
             vocabulary_set.update([analogy.a, analogy.b, analogy.c, analogy.d])
+        config = self.task_data.config
+        if config.vocabulary_expansion and "extra_candidates" in config.vocabulary_sources:
+            vocabulary_set.update(config.extra_candidates)
 
         # Convert to sorted list
         self.vocabulary = sorted(vocabulary_set)
@@ -101,12 +107,16 @@ class VectorArithmetic(BaseTask):
         self._log("Encoding vocabulary...")
 
         # Encode vocabulary
-        self.vocabulary_embeddings = self.encoder.encode(
-            self.vocabulary,
-            batch_size=32,
-            show_progress_bar=self.verbose,
-            convert_to_tensor=True,
-        )
+        # float32 before a - b + c: float16 sums lose small differences.
+        self.vocabulary_embeddings = torch.as_tensor(
+            self.encoder.encode(
+                self.vocabulary,
+                batch_size=self.batch_size,
+                role="sts",
+                show_progress_bar=self.verbose,
+                convert_to_tensor=True,
+            )
+        ).float()
 
         self._log(f"Vocabulary encoded: {self.vocabulary_embeddings.shape}")
 
@@ -127,41 +137,35 @@ class VectorArithmetic(BaseTask):
         all_predictions = []
         analogy_tuples = []
 
+        word_index = {word: i for i, word in enumerate(self.vocabulary)}
+
         for idx, analogy in enumerate(self.task_data.analogies):
-            # Encode individual terms
-            emb_a = self.encoder.encode(analogy.a, convert_to_tensor=True)
-            emb_b = self.encoder.encode(analogy.b, convert_to_tensor=True)
-            emb_c = self.encoder.encode(analogy.c, convert_to_tensor=True)
+            # Every term is in the vocabulary, so reuse its embedding
+            # instead of encoding each word again.
+            emb_a = self.vocabulary_embeddings[word_index[analogy.a]]
+            emb_b = self.vocabulary_embeddings[word_index[analogy.b]]
+            emb_c = self.vocabulary_embeddings[word_index[analogy.c]]
 
             # Vector arithmetic: a - b + c ≈ d
             target_embedding = emb_a - emb_b + emb_c
 
             # Find most similar words in vocabulary
-            similarities = util.cos_sim(target_embedding, self.vocabulary_embeddings)[0]
+            similarities = cosine(target_embedding, self.vocabulary_embeddings)[0]
 
-            # Get top predictions (excluding input words a, b, c)
+            # Rank candidates, excluding the input words a, b, c
             exclude_words = {analogy.a, analogy.b, analogy.c}
-            predictions = []
+            ranked = [
+                (self.vocabulary[word_idx], similarities[word_idx].item())
+                for word_idx in similarities.argsort(descending=True).tolist()
+                if self.vocabulary[word_idx] not in exclude_words
+            ]
+            predictions = ranked[:10]
 
-            for word_idx in similarities.argsort(descending=True):
-                word = self.vocabulary[word_idx]
-                if word not in exclude_words:
-                    score = similarities[word_idx].item()
-                    predictions.append((word, score))
-
-                if len(predictions) >= 10:
-                    break
-
-            # Find rank of correct answer
-            rank = -1
-            for pred_idx, (word, _) in enumerate(predictions, 1):
-                if word == analogy.d:
-                    rank = pred_idx
-                    break
-
-            # If not found in top 10, set high rank
-            if rank == -1:
-                rank = 999
+            # True 1-based rank of the correct answer among all candidates
+            # (no sentinel value, so mean rank stays meaningful).
+            rank = next(
+                pos for pos, (word, _) in enumerate(ranked, 1) if word == analogy.d
+            )
 
             ranks.append(rank)
             categories.append(analogy.category)
@@ -186,6 +190,19 @@ class VectorArithmetic(BaseTask):
         metrics = compute_analogy_metrics(
             ranks, categories, subcategories, top_k=self.task_data.config.top_k
         )
+        self._item_scores = [
+            {
+                "id": analogy.id,
+                "category": analogy.category,
+                "subcategory": analogy.subcategory,
+                "rank": rank,
+                "top1": preds[0][0] if preds else None,
+                "correct": rank == 1,
+            }
+            for analogy, rank, preds in zip(
+                self.task_data.analogies, ranks, all_predictions
+            )
+        ]
 
         # Add failed analogies for error analysis
         failed = get_failed_analogies(
@@ -241,6 +258,7 @@ class VectorArithmetic(BaseTask):
                 status="success",
                 metrics=metrics,
                 runtime_seconds=runtime,
+                item_scores=self._item_scores,
                 metadata={
                     "analogy_count": len(self.task_data.analogies),
                     "vocabulary_size": len(self.vocabulary),

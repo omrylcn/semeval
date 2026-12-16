@@ -1,0 +1,160 @@
+{"id": "tf0", "decision": "fix", "reason": "Geçmişteki ivmelenme yerine fiyatların giderek daha hızlı arttığını anlattım. Böylece iki ifade de şimdiki zamanı taşıyor."}
+{"id": "tf1", "decision": "fix", "reason": "Aylık karşılaştırmada içinde bulunulan ayı açık tuttum ve TÜFE’nin açık adını korudum."}
+{"id": "tf2", "decision": "fix", "reason": "Belirtilmeyen bir merkez bankasını TCMB ile sınırlamadan iki tarafta da enflasyonla mücadele amacını korudum."}
+{"id": "tf3", "decision": "fix", "reason": "Hangi kurumun hangi faizi değiştirdiğini çapada da belirttim."}
+{"id": "tf4", "decision": "fix", "reason": "Sıkı politikanın sürmesi yeni bir sıkılaştırma yapıldığı anlamına gelmeyebilir. Uygulamadaki politikayı anlattım."}
+{"id": "tf5", "decision": "fix", "reason": "Toplam borçlanma maliyeti başka kalemleri de kapsayabilir. Karşılıkta kredi faizine odaklandım."}
+{"id": "tf6", "decision": "keep", "reason": "BIST 100’deki düşüş ana endeksin değer kaybı olarak aktarılıyor. Döviz kuru ayrı bir gösterge."}
+{"id": "tf7", "decision": "fix", "reason": "Yükselişe geçmek rallinin güçlü hareketini karşılamıyordu. Paylardaki artışın büyüklüğünü belirttim."}
+{"id": "tf8", "decision": "keep", "reason": "Bankanın adı, artış yönü ve yüzde beşlik oran korunuyor. Diğer şirketin temettüsü ayrı bir olay."}
+{"id": "tf9", "decision": "fix", "reason": "Borsaya açılma yerine payların halka sunulmasını anlattım. Satın alma cümlesini de doğallaştırdım."}
+{"id": "tf10", "decision": "keep", "reason": "Doların TL cinsinden yükselmesi liranın dolara karşı değer kaybına denk geliyor. İşlem hacmi yön bildirmiyor."}
+{"id": "tf11", "decision": "fix", "reason": "Döviz rezervinin kime ait olduğunu iki cümlede de aynı tuttum."}
+{"id": "tf12", "decision": "keep", "reason": "TL’nin güçlenmesi Türk parasının değer kazanmasıyla karşılanıyor. Şube açılışı kurla ilgisiz."}
+{"id": "tf13", "decision": "keep", "reason": "İki ifadede de konuşan kişi konut almak için kredi kullanmak istiyor. Kart borcu ödemek farklı bir amaç."}
+{"id": "tf14", "decision": "fix", "reason": "Belirli bir puanlama markası eklemeden yüksek not ile daha düşük faiz arasındaki karşılaştırmayı korudum."}
+{"id": "tf15", "decision": "fix", "reason": "Genel borçlanma senetleri ifadesi kapsamı genişletiyordu. Her iki tarafta da Hazine tahvillerinin faizini belirttim."}
+{"id": "tf16", "decision": "fix", "reason": "Dış borcun tümüne genellemeden aynı aracın getirisindeki düşüşü anlattım."}
+{"id": "tf17", "decision": "keep", "reason": "Cari işlemler açığının azalması iki cümlede de aynı yönde. Bütçe dengesi ayrı bir büyüklük."}
+{"id": "tf18", "decision": "fix", "reason": "Kısa bir daralma da ikinci ifadeye uyabiliyordu. Resesyon dönemine girişi açık tuttum."}
+{"id": "tf19", "decision": "fix", "reason": "Millî gelir yerine aynı büyüklüğün açık adını kullandım. Tahminin aşılması her iki cümlede de var."}
+{"id": "tg0", "decision": "fix", "reason": "Hükümet merkezini sormak yerine doğrudan ülkenin başkenti olan şehri sordum."}
+{"id": "tg1", "decision": "fix", "reason": "İl sınırı ile şehir nüfusunu karıştırmadan nüfus sıralamasını korudum."}
+{"id": "tg2", "decision": "keep", "reason": "Buz gibi sözü bugünkü soğuğun şiddetini karşılıyor. Yağmur öngörüsünün günü farklı."}
+{"id": "tg3", "decision": "fix", "reason": "Sofrada pizza bulunması yenildiğini göstermiyordu. Akşam öğününü ve birinci çoğul kişiyi korudum."}
+{"id": "tg4", "decision": "fix", "reason": "Arızanın ve tamirciye götürme gereğinin ifade edildiği iki doğal cümleyi eşledim."}
+{"id": "tg5", "decision": "fix", "reason": "Galibiyetin hangi karşılaşmayla ilgili olduğunu tamamladım ve transfer ifadesini düzelttim."}
+{"id": "tg6", "decision": "fix", "reason": "Ağları havalandırma deyimini koruyup soyadının kimi gösterdiğini belirginleştirdim."}
+{"id": "tg7", "decision": "fix", "reason": "Zonklama ayrı bir ağrı türü ekliyordu. Konuşanın şiddetli ağrısını ve kendi ihtiyacını korudum."}
+{"id": "tg8", "decision": "fix", "reason": "Buyruk tonunu kaldırdım. Egzersizin düzeni ve sağlıklı yaşamdaki önemi birlikte kaldı."}
+{"id": "tg9", "decision": "fix", "reason": "Sınava hazırlanmayı belirli bir sınav adına ya da tek çalışma biçimine indirgemedim."}
+{"id": "tg10", "decision": "fix", "reason": "Genel yargıyı kişisel deneyimle eşleştirmek için iki cümlede de okurun kendi keyfini anlattım."}
+{"id": "tg11", "decision": "keep", "reason": "Telefonun pilinin tükenmesi şarjın bitmesini karşılıyor. Yeni telefon ihtiyacı ayrı bir durum."}
+{"id": "tg12", "decision": "fix", "reason": "İlerleme miktarı yerine gelişme hızını korudum ve yapay zekâ yazımını düzelttim."}
+{"id": "tg13", "decision": "keep", "reason": "Kaplumbağa benzetmesi bağlantının aşırı yavaşlığını anlatıyor. Bilgisayarın yaşı ayrı bir özellik."}
+{"id": "tg14", "decision": "fix", "reason": "İyi hissetmek fiziksel duruma da işaret edebilir. Bugünkü yoğun sevince denk bir deyim kullandım."}
+{"id": "tg15", "decision": "keep", "reason": "Kalbe dokunma deyimi filmin konuşanda yarattığı güçlü duyguyu karşılıyor. Süreye ilişkin yargı ayrı."}
+{"id": "tg16", "decision": "fix", "reason": "Saatin sabah olduğunu iki cümlede de açık tuttum ve başlangıcı doğal bir zaman ifadesiyle verdim."}
+{"id": "tg17", "decision": "fix", "reason": "Kuruluş ile ilan ayrımını giderdim. Ülkeyi ve yılı iki anlatımda da belirttim."}
+{"id": "tg18", "decision": "fix", "reason": "Ek süre ihtiyacının kime ait olduğu ikinci cümlede belirsizdi. Konuşanı geri getirdim."}
+{"id": "tg19", "decision": "fix", "reason": "Teslim edememeyi genel bir yetiştirememe yargısından ayırdım ve gelecek zamanı korudum."}
+{"id": "tf40", "decision": "fix", "reason": "Resmî kip ekini kaldırdım. Aynı itirazı iki adayda da avukata bağladım ve kabul edilip edilmediğini ayırdım."}
+{"id": "tf41", "decision": "keep", "reason": "Mevcut ve yok aynı test çiftindeki enfeksiyon bulgusunun varlığı ile yokluğunu sınatıyor."}
+{"id": "tf42", "decision": "fix", "reason": "İki adayda da aynı ürün sınıfını ve doğal bildirme biçimini kullandım. Ayrım anapara korumasının bulunması."}
+{"id": "tf43", "decision": "keep", "reason": "Her iki aday da ankete katılan öğretmenlere ilişkin bir izlenim aktarıyor. Öğretmenlerin çoğunun müfredatı benimsemesi tersine çevriliyor."}
+{"id": "tf44", "decision": "keep", "reason": "Geçiş olanağı her iki araç için geçici. Aynı tamir bağlamında geçebilmek ve geçememek ayrılıyor."}
+{"id": "tf45", "decision": "keep", "reason": "Sözleşmedeki hüküm ile madde aynı erken çıkış cezasına karşılık geliyor. Diğer aday böyle bir maddenin varlığını reddediyor."}
+{"id": "tf46", "decision": "keep", "reason": "Öneri grubunun içinde ve dışında olma aynı aşı ve gebelik bağlamında karşılaştırılıyor."}
+{"id": "tf47", "decision": "fix", "reason": "Anketin artışa kanıt sunmamasını azalış olarak yorumlamadım. Her iki adayda da gençlerin siyasete duyduğu ilgiyi aynı biçimde anlattım."}
+{"id": "tf48", "decision": "fix", "reason": "Vade birimini ay olarak sabitledim. İki aday da rakam kullanıyor ve yalnızca biri bankanın yeni üst sınırını veriyor."}
+{"id": "tf49", "decision": "fix", "reason": "On günlük süreyi rakamla yeniden ifade ettim. Çeldirici çapayla aynı yazım biçiminde farklı bir süre veriyor."}
+{"id": "tf50", "decision": "fix", "reason": "Çapada ve çeldiricide sayıları yazıyla verdim. Sürenin otuz gün olduğu diğer adayda rakamla belirtiliyor."}
+{"id": "tf51", "decision": "fix", "reason": "Tercihte bulunan çalışanların oranını yazıdan rakama çevirdim. Diğer aday aynı çalışma biçimini daha büyük bir gruba bağlıyor."}
+{"id": "tf52", "decision": "keep", "reason": "Yeni açılmış hat ve toplam istasyon sayısı her iki adayda da aynı konuyu taşıyor. 12 ile 21 yer değiştiriyor."}
+{"id": "tf53", "decision": "keep", "reason": "Doktorun aktardığı alt sınır yedi saat. Dokuz saatlik diğer öneride de en az koşulu değişmiyor."}
+{"id": "tf54", "decision": "fix", "reason": "Çeldiricide rakamı aynen bıraktım. Hapis cezasının birimini koruyan aday beş yıl süresini yazıyla veriyor."}
+{"id": "tf55", "decision": "keep", "reason": "Artış oranı bir önceki yıla göre net kâra ait. Yüzde onluk artış hem yönü hem kıyas yılını koruyan bir çeldirici."}
+{"id": "tf56", "decision": "fix", "reason": "Resmî geçmiş zaman ekini kaldırdım. Fetheden taraf ve şehir aynı, tarih rakamlarının sırası farklı."}
+{"id": "tf57", "decision": "fix", "reason": "Yürürlüğe giriş tarihini iki adayda da aynı fiille ifade ettim. Başlangıç günü 1 Ocak, diğer adayda ay temmuza kayıyor."}
+{"id": "tf58", "decision": "keep", "reason": "Gelir vergisi beyannamesinin son günü için tarih ve gün eşdeğer. Mart yerine aralık denmesi son tarihi değiştiriyor."}
+{"id": "tf59", "decision": "keep", "reason": "Grip ile influenza aynı aşı kampanyasını gösteriyor. Aralıkta başlama ekimde başlama anlamını vermiyor."}
+{"id": "tf60", "decision": "keep", "reason": "Meclisin açılış günü ile ayı sabit. 1920 ve 1923 ayrı yıllar ve iki aday da açılıştan bahsediyor."}
+{"id": "tf61", "decision": "fix", "reason": "Duruşma tarihini ertelemek yerine duruşmanın hangi güne alındığını açıkça anlattım. İki adayda da erteleme var."}
+{"id": "tf62", "decision": "fix", "reason": "Devrim ifadesini yıl sözcüğüyle birlikte kullandım. Çapadaki ihtilal ve başlangıç kalıbı diğer adayda farklı bir yıla bağlanıyor."}
+{"id": "tf63", "decision": "keep", "reason": "Randevu için ayarlama ve planlama aynı kontrolü gösteriyor. Saat ve gün sabitken ay değişiyor."}
+{"id": "tf64", "decision": "fix", "reason": "Davanın yönünü karşı sözcüğüyle belirginleştirdim. Aidat anlaşmazlığında davacı ve davalı yer değiştiriyor."}
+{"id": "tf65", "decision": "fix", "reason": "Ödünç sözcüğünü iki adaya da taşıdım. Çapada parayı Murat veriyor, Eren alıyor. Tutar her iki adayda da 15 bin lira."}
+{"id": "tf66", "decision": "fix", "reason": "Diyaliz bilgisi bağışın yönünü ele veriyor ve çeldiricide ikinci bir fark yaratıyordu. Yalnızca bağışlayan ile alıcıyı karşılaştırdım."}
+{"id": "tf67", "decision": "fix", "reason": "İki adayda da dönem bitimini ve kendi grubuyla ilişkiyi korudum. Değerlendirmeyi yapanlar değişiyor."}
+{"id": "tf68", "decision": "fix", "reason": "İki adaya da kırmızıda bekleme ve arkadan vurma ifadelerini yerleştirdim. Çarpan otobüs, bekleyen taksi."}
+{"id": "tf69", "decision": "fix", "reason": "Talep eden tarafı ayırmak için iki adaya da firma ve istemek sözcüklerini koydum. Tazminat tutarını korudum."}
+{"id": "tf70", "decision": "fix", "reason": "Resmî kip ipucunu kaldırdım. Her iki adayda da aracı kurumlar arasındaki satın alma tamamlanmış durumda."}
+{"id": "tf71", "decision": "fix", "reason": "Destek verme kalıbını iki yönde de kullandım. Göçmenler desteği alan taraf."}
+{"id": "tf72", "decision": "fix", "reason": "Ortaya çıkan olayın tutarını korudum. İki adayda da edilgen yapı kullandım ve dolandırılan tarafı değiştirdim."}
+{"id": "tf73", "decision": "fix", "reason": "Resmî geçmiş zaman ekini kaldırdım. Adaylarda darbeden kişi açık özne, çapa ise hemşirenin uğradığı saldırıyı anlatıyor."}
+{"id": "tf74", "decision": "fix", "reason": "Takip eden gazeteci ile takip edilen oyuncuyu sabit tuttum. Tehdidin yönünü iki edilgen cümlede ters çevirdim."}
+{"id": "tf75", "decision": "fix", "reason": "Edilgen cümledeki davalıyı etken anlatımda karşı sözcüğüyle belirttim. Davayı açan taraf küçük yatırımcılar."}
+{"id": "tf76", "decision": "fix", "reason": "Çapadaki edilgen eleştiri ifadesini iki adayda da eleştiriyi yönelten özneyle aktardım. Toplantı bağlamını korudum."}
+{"id": "tf77", "decision": "fix", "reason": "Doğrudan alıntı uydurmadan tanığın beyanını dolaylı anlatımla korudum. Tehdit eden ile edilen iki adayda yer değiştiriyor."}
+{"id": "tf78", "decision": "fix", "reason": "Doktor sözcüğünü her iki adayda kullandım. Ameliyatı yapan kişi sabitken şikâyetçi olan taraf yer değiştiriyor."}
+{"id": "tf79", "decision": "fix", "reason": "Yanıltma niyetini iki adayda da kasten sözcüğüyle belirttim. Deneyde yanıltılanlar katılımcılar."}
+{"id": "tf80", "decision": "fix", "reason": "Dördünün yanıt vermesi geri kalanları dışlamayabiliyordu. Çeldiricide sayıyı yalnızca sözcüğüyle sınırladım."}
+{"id": "tf81", "decision": "fix", "reason": "Kabul eden sanıkların sayısı sıfır ya da üç. Her iki ifadeyi de suçlamaları kabul eden sanık sayısı üzerinden kurdum."}
+{"id": "tf82", "decision": "keep", "reason": "Mahallede yaşayanlar aynı grubu ifade ediyor. Yeni parka itiraz edenlerin tamamı ile yarısı farklı kapsamlar."}
+{"id": "tf83", "decision": "keep", "reason": "Firma karşılığı sektörü değiştirmiyor. Teknoloji paylarının çoğunlukta ve çok az sayıda olması ayrılıyor."}
+{"id": "tf84", "decision": "keep", "reason": "Sis aynı iptal nedeni. Tümü ve tamamı eşdeğerken yarısının iptali kalan uçuşları kapsamaz."}
+{"id": "tf85", "decision": "keep", "reason": "Ailede herkesin aşılanması aile üyelerinin tamamını kapsıyor. Üçte birlik grup daha dar."}
+{"id": "tf86", "decision": "fix", "reason": "Sınavı geçme sonucunu değiştirmeden adaylarda başarıyı farklı oranlarda öğrenciye bağladım."}
+{"id": "tf87", "decision": "fix", "reason": "Her iki adayda da kurumun kısaltmasını ve iptal kararını kullandım. Tüm maddeler ile yalnızca bir kısmı ayrılıyor."}
+{"id": "tf88", "decision": "keep", "reason": "Öğün ve yemek aynı zaman referansı. İlaç alma sırası önce ve sonra ile değişiyor."}
+{"id": "tf89", "decision": "fix", "reason": "Ödemenin imzadan önce geldiğini iki ayrı fiille anlattım. Böylece aynı sıralama farklı bir zaman bağlacıyla ifade ediliyor."}
+{"id": "tf90", "decision": "fix", "reason": "Önce sözcüğünü iki adaya taşıdım. Temettü dağıtımı ve sermaye artırımının sırasını anlamak için fiillerin hangi işleme bağlandığına bakmak gerekiyor."}
+{"id": "tf91", "decision": "fix", "reason": "Eve dönüldüğü andaki durumu anlatarak yağmurun başlama zamanını iki adayda aynı bakış açısından verdim."}
+{"id": "tf92", "decision": "keep", "reason": "Seminer başlamadan ifadesi öncesini karşılıyor. Aynı anketin seminerden sonra doldurulması farklı."}
+{"id": "tf93", "decision": "keep", "reason": "Döküntülerin belirmesi çıkmalarıyla eşleşiyor. Ateşin bu belirtiden önce yükselmesi karşıt sıralama veriyor."}
+{"id": "tf94", "decision": "fix", "reason": "Kararın verilmesini uygulamayla karıştırmadan ağır isim tamlamasını sadeleştirdim. İfadenin alınması ile kararın sırası sınanıyor."}
+{"id": "tf95", "decision": "fix", "reason": "Film için televizyon ve bülten sonrası zaman açıkça belirtildi. İki adayda da gelecek zaman ve aynı ifade kullanıldı."}
+{"id": "tf96", "decision": "fix", "reason": "İki adayı da hekim sözcüğüyle başlattım. Beslenme isteğinin tuzlu veya tuzsuz olması ekle değişiyor."}
+{"id": "tf97", "decision": "fix", "reason": "Kesilen bir ücretin yeniden ödetilmesi belirsizlik yaratıyordu. Tazminatı ödeyen taraf çapada banka, ettirgen biçimde müşteri."}
+{"id": "tf98", "decision": "fix", "reason": "Avukatın varlığı ile yokluğunu karşılaştırdım. İfade verme eylemi iki adayda da aynı geçmiş zamanda."}
+{"id": "tf99", "decision": "keep", "reason": "Daha sık görülme her iki adayda da yaygınlık karşılığı. Çocuklu ve çocuksuz haneler ekle ayrılıyor."}
+{"id": "tf100", "decision": "keep", "reason": "Akşamleyin aynı zamanı anlatıyor. Pilavı annenin pişirmesiyle konuşana pişirtmesi farklı eyleyenlere işaret ediyor."}
+{"id": "tf101", "decision": "keep", "reason": "Serum bağlamak ile takmak aynı işlem. Şekerli ve şekersiz sözcüklerindeki ekler verilen serumun içeriğini değiştiriyor."}
+{"id": "tf102", "decision": "fix", "reason": "Cevap sözcüğünü iki adayda da kullandım. Yanıtı avukata yazdırma ile avukatla birlikte yazma ayrılıyor."}
+{"id": "tf103", "decision": "keep", "reason": "Öykü ve hikâye aynı eserleri anlatıyor. Okuyan kişi ettirgen fiilde öğrenciler, diğer fiilde öğretmen."}
+{"id": "tf104", "decision": "fix", "reason": "Geçen çeyrek için iki adayda da değişimi isimle ifade ettim. Takipteki alacakların yönü birbirine zıt."}
+{"id": "tf105", "decision": "keep", "reason": "Tansiyonun inmesi düşüşü karşılıyor. İlaçtan sonra yükselmesi aynı sıradaki zıt yön."}
+{"id": "tf106", "decision": "keep", "reason": "Yerel mahkeme kararı her iki yargılama sonucunda da aynı nesne. Onama ve bozma farklı."}
+{"id": "tf107", "decision": "fix", "reason": "Adaylarda hareketin yönünü ve on yıllık dönemi sabit tuttum. Hız kazanma ve hız kaybetme karşıtlığını kullandım."}
+{"id": "tf108", "decision": "fix", "reason": "Soğukluk derecesine eklenen yoğunlaştırıcıyı kaldırdım. Her iki adayda yaz sıcaklığı alışılmış değerle karşılaştırılıyor."}
+{"id": "tf109", "decision": "keep", "reason": "Kalp krizi riski için azaltma ve düşürme eşdeğer. Artırma aynı hekime atfedilen karşıt bir öngörü."}
+{"id": "tf110", "decision": "keep", "reason": "Sürenin azalması kısalmayı karşılıyor. Uzama aynı sanık ve karar bağlamında ters yönlü."}
+{"id": "tf111", "decision": "keep", "reason": "Araştırma bulgusu iki biçimde de yalnızlık hissindeki artış. Aynı kullanımın bu hissi azaltması ters yönde."}
+{"id": "tf112", "decision": "fix", "reason": "Sürecin bitmemesini anlatan dolambaçlı ifadeyi sadeleştirdim. Dava ve geçen on iki ay birlikte kaldı."}
+{"id": "tf113", "decision": "fix", "reason": "Bahçeye taşan dalları kimin budamasının istendiğini açıklığa kavuşturdum."}
+{"id": "tf114", "decision": "fix", "reason": "Tahliyenin ceza muhakemesi bağlamında olduğunu iki cümlede de tutukluluk bilgisiyle belirttim."}
+{"id": "tf115", "decision": "fix", "reason": "Süreyi her iki tarafta da alt sınır olarak ifade ettim. Yükümlünün satıcı olduğunu ve söz konusu ürünü belirttim."}
+{"id": "tf116", "decision": "fix", "reason": "Kaydın hangi sicile yapıldığını ve değişenin ticaret unvanı olduğunu korudum."}
+{"id": "tf117", "decision": "fix", "reason": "Mahkemeye başvuruyu dava açma diye yorumlamadım. Sulh hukuk mahkemesini ve mirasın paylaşılması talebini korudum."}
+{"id": "tf118", "decision": "fix", "reason": "Kıdem tazminatının adını ve işçi sıfatını korudum. Hakkın saklı olmasını daha yalın ifade ettim."}
+{"id": "tf119", "decision": "keep", "reason": "Sürenin dolmasıyla şüphelinin salıverilmesi aynı sırada anlatılıyor. Fırının açılış saati bağımsız bir bilgi."}
+{"id": "tf120", "decision": "keep", "reason": "Yetersiz delile dayalı beraat ile yargılama sırasında serbest bırakılma farklı sonuçlar. Aklandı sözü burada beraati karşılıyor."}
+{"id": "tf121", "decision": "fix", "reason": "Fazla çalışmanın karşılığını alamamayı gündelik Türkçede doğal bir mahkeme ifadesiyle eşledim."}
+{"id": "tf122", "decision": "fix", "reason": "Sınırsız artışın mümkün olmaması tek başına yasal bir tavanı göstermiyordu. Üst sınırın kanunla konduğunu açık tuttum."}
+{"id": "tf123", "decision": "fix", "reason": "Yüksek mahkeme ifadesini belirginleştirdim ve ihlal kararının kimin hakkıyla ilgili olduğunu korudum."}
+{"id": "tf124", "decision": "fix", "reason": "Vekâletle işlem yapabilme sorusunu belgenin tek başına yeterli olup olmadığı sorusundan ayırdım. Araç türünü daraltmadım."}
+{"id": "tf125", "decision": "fix", "reason": "Ayıbın arıza olduğunu çapada da belirttim. İade kararını veren kurul ile kararın konusu aynı kaldı."}
+{"id": "tf126", "decision": "fix", "reason": "İşe çıkmak yerine işe gidememenin süresini bildiren gündelik bir ifade seçtim."}
+{"id": "tf127", "decision": "keep", "reason": "Gebeliğin başından beri folik asit kullanımı ve doktorun önerisi iki anlatımda da yer alıyor."}
+{"id": "tf128", "decision": "keep", "reason": "Fırçalama sırasında diş eti kanaması iki ifadede de konuşanın yaşadığı belirti. Gözlük ihtiyacı ayrı."}
+{"id": "tf129", "decision": "fix", "reason": "Açlık ölçümünün değeri ile normalin üstünde olup olmadığı sorusu eşleşiyor. Çeldiricideki sıralama ifadesini düzelttim."}
+{"id": "tf130", "decision": "keep", "reason": "Çocuk için kullanılan ufaklık sözü ve ateşin sürmesi aynı durumu anlatıyor. Akşam yemeği ayrı bir konu."}
+{"id": "tf131", "decision": "fix", "reason": "Enfarktüsün kalple ilgili olduğunu belirttim. Yoğun bakıma alınan kişi iki anlatımda da hasta."}
+{"id": "tf132", "decision": "fix", "reason": "Polen döneminde alerjinin artması çiçek tozlarıyla ifade ediliyor. Çeldiricide tüm pansiyon yerine bir oda ayırtılmasını anlattım."}
+{"id": "tf133", "decision": "fix", "reason": "Kolesterol yüksekliği nedeniyle doktorun ilaç yazdığını her iki anlatımda da belirttim. Çeldiricide ölçüm hazırlığı var."}
+{"id": "tf134", "decision": "keep", "reason": "Ağrının genellikle tek tarafta olması her iki cümlede de var. İlaçla gelen bulantı başka bir belirti."}
+{"id": "tf135", "decision": "fix", "reason": "İlk yarım yıl ifadesini sadeleştirdim. Beslenme önerisini başka her şeyi yasaklayacak biçimde genişletmedim."}
+{"id": "tf136", "decision": "keep", "reason": "Yüzde doksan eşiğinin aşılması onda dokuzdan fazla yatakla eşleşiyor. Yeni ünite açılması doluluğu vermiyor."}
+{"id": "tf137", "decision": "fix", "reason": "D vitamini düşüklüğünün derecesini ve hekimin sözünü ettiği riski korudum."}
+{"id": "tf138", "decision": "fix", "reason": "Bırakılan ürünü sigarayla sınırlı tuttum. Bir yıl ve solunumdaki belirgin rahatlama korunuyor."}
+{"id": "tf139", "decision": "fix", "reason": "Evlilik âdetleri düğün dışındaki uygulamaları da kapsayabilir. Araştırmacıları ve düğün konusunu korudum."}
+{"id": "tf140", "decision": "fix", "reason": "Yaşlıların sayısı ile nüfusun yaşlanmasını ayırdım. Sosyal hizmet talebini bakım ihtiyacına daraltmadım."}
+{"id": "tf141", "decision": "fix", "reason": "Kitap yazmamayı hiçbir eser vermemek şeklinde genişletmedim. Düşünceleri aktaran kişi Platon olarak kaldı."}
+{"id": "tf142", "decision": "fix", "reason": "Ülke adını tek başına okunabilen ikinci cümlede de kullandım. Yarım asır ile elli yıl eşdeğer."}
+{"id": "tf143", "decision": "fix", "reason": "Aile türlerini belirli hane bileşimlerine indirgemeden değişimin yönünü ve sosyologlara atfı korudum."}
+{"id": "tf144", "decision": "fix", "reason": "Öneriyi çocuk psikologlarına atfettim. Okul öncesi grubu ve tüm ekranları kapsayan ifadeyi korudum."}
+{"id": "tf145", "decision": "fix", "reason": "Yuvarlama kesin katılım oranını kaybettiriyordu. Aynı değeri sandığa giden seçmen oranıyla verdim."}
+{"id": "tf146", "decision": "fix", "reason": "Plansız yapılaşma gecekondulaşmadan daha genişti. Şehirlerde gecekondu yapımının hızlanmasını anlattım."}
+{"id": "tf147", "decision": "fix", "reason": "Uzman unvanını ve inanç ile davranış arasındaki çelişkiyi korudum."}
+{"id": "tf148", "decision": "keep", "reason": "Kriz dönemlerinde daha çok çiftin evliliğini bitirmesi boşanmalardaki artışla eşleşiyor. İlk evlenme yaşı ayrı bir ölçü."}
+{"id": "tf149", "decision": "fix", "reason": "Okul öncesi eğitimi anaokuluyla, sosyal becerileri yalnızca arkadaş edinmeyle sınırlamadım."}
+{"id": "tf150", "decision": "fix", "reason": "İş gücü yazımını düzelttim. Çalışma veya iş arama anlamını ve on yılı korudum."}
+{"id": "tf151", "decision": "fix", "reason": "Vergiyi toplayanın sipahi olduğunu ve verginin toprakla ilişkisini açıkça korudum."}
+{"id": "tf152", "decision": "keep", "reason": "Sosyal ağ örnekleri siyasi gruplar arasındaki ayrışmayı açıklıyor. Reklam harcaması ayrı bir olgu."}
+{"id": "tf153", "decision": "fix", "reason": "Havalanan uçağı özne yaptım ve iki saatlik kalkış gecikmesini korudum."}
+{"id": "tf154", "decision": "fix", "reason": "Zirve adı ile dağ adı farklı olabileceği için sorunun nesnesini korudum."}
+{"id": "tf155", "decision": "keep", "reason": "Sahil yürüyüşü hafta sonunda birden fazla kişiyle yapılıyor. Dolap arızası ilgisiz."}
+{"id": "tf156", "decision": "fix", "reason": "Sefer olmaması iptali tek başına göstermiyordu. Yarınki seferlerin kaldırılmasını açık ettim."}
+{"id": "tf157", "decision": "fix", "reason": "Katedralin işlevini genel kilise sözüyle değiştirmedim. Yapım dönemini korudum."}
+{"id": "tf158", "decision": "fix", "reason": "Okula gitmemek kişisel tercih de olabilirdi. Kar nedeniyle eğitime verilen arayı belirttim."}
+{"id": "tf159", "decision": "fix", "reason": "Asgari ödemeyle kalan borç arasındaki ilişkiyi daha doğal bir koşul cümlesiyle anlattım."}

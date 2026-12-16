@@ -7,16 +7,47 @@ a model's robustness to morphology, typos, and negation.
 import time
 from typing import Any, Dict, List, Optional
 
-from sentence_transformers import util
+import torch
 
-from ..core.schemas import LinguisticRobustnessData
+from ..core.schemas import LinguisticRobustnessData, SemanticSimilarityData
 from ..metrics.robustness_metrics import (
     compute_morphology_metrics,
     compute_negation_metrics,
     compute_robustness_summary,
     compute_typo_metrics,
 )
+from ..metrics.similarity_metrics import cosine
 from .base import BaseTask, TaskResult
+from .semantic_similarity import SemanticSimilarity
+
+
+class _EncodeOnce:
+    """Encoder wrapper that encodes each (role, text) once and reuses it.
+
+    The robustness subtasks share many sentences (an original is also a
+    triplet anchor, a rewrite appears in two triplets). Every text then gets
+    exactly one vector inside the task.
+    """
+
+    def __init__(self, encoder):
+        self.encoder = encoder
+        self._cache: Dict[Any, torch.Tensor] = {}
+
+    @property
+    def model_name(self) -> str:
+        return self.encoder.model_name
+
+    def get_embedding_dim(self) -> int:
+        return self.encoder.get_embedding_dim()
+
+    def encode(self, texts, role=None, **kwargs) -> torch.Tensor:
+        texts = [texts] if isinstance(texts, str) else list(texts)
+        new = [t for t in dict.fromkeys(texts) if (role, t) not in self._cache]
+        if new:
+            kwargs["convert_to_tensor"] = True
+            vectors = torch.as_tensor(self.encoder.encode(new, role=role, **kwargs))
+            self._cache.update({(role, t): v for t, v in zip(new, vectors)})
+        return torch.stack([self._cache[(role, t)] for t in texts])
 
 
 class LinguisticRobustness(BaseTask):
@@ -68,9 +99,10 @@ class LinguisticRobustness(BaseTask):
         task_data: LinguisticRobustnessData,
         device: Optional[str] = None,
         verbose: bool = False,
+        batch_size: int = 32,
     ):
         """Initialize Linguistic Robustness task."""
-        super().__init__(encoder, task_data, device, verbose)
+        super().__init__(encoder, task_data, device, verbose, batch_size)
 
     def get_task_name(self) -> str:
         """Return task name.
@@ -110,7 +142,8 @@ class LinguisticRobustness(BaseTask):
         self._log("Encoding original texts...")
         original_embeddings = self.encoder.encode(
             original_texts,
-            batch_size=32,
+            batch_size=self.batch_size,
+            role="sts",
             show_progress_bar=self.verbose,
             convert_to_tensor=True,
         )
@@ -118,7 +151,8 @@ class LinguisticRobustness(BaseTask):
         self._log("Encoding modified texts...")
         modified_embeddings = self.encoder.encode(
             modified_texts,
-            batch_size=32,
+            batch_size=self.batch_size,
+            role="sts",
             show_progress_bar=self.verbose,
             convert_to_tensor=True,
         )
@@ -127,7 +161,7 @@ class LinguisticRobustness(BaseTask):
         self._log("Computing similarities...")
         similarities = []
         for orig_emb, mod_emb in zip(original_embeddings, modified_embeddings):
-            sim = util.cos_sim(orig_emb, mod_emb).item()
+            sim = cosine(orig_emb, mod_emb).item()
             similarities.append(sim)
 
         # Compute metrics
@@ -172,7 +206,8 @@ class LinguisticRobustness(BaseTask):
         self._log("Encoding correct texts...")
         correct_embeddings = self.encoder.encode(
             correct_texts,
-            batch_size=32,
+            batch_size=self.batch_size,
+            role="sts",
             show_progress_bar=self.verbose,
             convert_to_tensor=True,
         )
@@ -180,7 +215,8 @@ class LinguisticRobustness(BaseTask):
         self._log("Encoding typo texts...")
         typo_embeddings = self.encoder.encode(
             typo_texts,
-            batch_size=32,
+            batch_size=self.batch_size,
+            role="sts",
             show_progress_bar=self.verbose,
             convert_to_tensor=True,
         )
@@ -189,13 +225,25 @@ class LinguisticRobustness(BaseTask):
         self._log("Computing similarities...")
         similarities = []
         for correct_emb, typo_emb in zip(correct_embeddings, typo_embeddings):
-            sim = util.cos_sim(correct_emb, typo_emb).item()
+            sim = cosine(correct_emb, typo_emb).item()
             similarities.append(sim)
 
         # Compute metrics
         metrics = compute_typo_metrics(
             similarities, types, threshold=self.task_data.config.typo_threshold
         )
+
+        self._typo_scores = [
+            {
+                "id": p.id,
+                "category": p.type,
+                "similarity": sim,
+                "correct": sim >= self.task_data.config.typo_threshold,
+                "group": "typo",
+                "family": p.id,
+            }
+            for p, sim in zip(self.task_data.typo, similarities)
+        ]
 
         self._log(
             f"Typo: avg_sim={metrics['avg_similarity']:.3f}, "
@@ -232,7 +280,8 @@ class LinguisticRobustness(BaseTask):
         self._log("Encoding sentence1 texts...")
         sentence1_embeddings = self.encoder.encode(
             sentence1_texts,
-            batch_size=32,
+            batch_size=self.batch_size,
+            role="sts",
             show_progress_bar=self.verbose,
             convert_to_tensor=True,
         )
@@ -240,7 +289,8 @@ class LinguisticRobustness(BaseTask):
         self._log("Encoding sentence2 texts...")
         sentence2_embeddings = self.encoder.encode(
             sentence2_texts,
-            batch_size=32,
+            batch_size=self.batch_size,
+            role="sts",
             show_progress_bar=self.verbose,
             convert_to_tensor=True,
         )
@@ -249,7 +299,7 @@ class LinguisticRobustness(BaseTask):
         self._log("Computing similarities...")
         similarities = []
         for sent1_emb, sent2_emb in zip(sentence1_embeddings, sentence2_embeddings):
-            sim = util.cos_sim(sent1_emb, sent2_emb).item()
+            sim = cosine(sent1_emb, sent2_emb).item()
             similarities.append(sim)
 
         # Compute metrics
@@ -263,6 +313,33 @@ class LinguisticRobustness(BaseTask):
         )
 
         return metrics
+
+    def _relative_scores(self):
+        """Keep both directions of a contrast in the same family."""
+        metrics, scores = {}, list(getattr(self, "_typo_scores", []))
+        for name, items in self.task_data.relative_triplets().items():
+            result = SemanticSimilarity(
+                self.encoder,
+                SemanticSimilarityData(name=name, triplets=items),
+                device=self.device,
+                verbose=self.verbose,
+                batch_size=self.batch_size,
+            ).run()
+            if result.status != "success":
+                raise RuntimeError(result.error_message)
+            families = {}
+            for row in result.item_scores:
+                key = row["id"].rsplit("/", 1)[0]
+                families.setdefault(key, []).append(row["correct"])
+                scores.append({**row, "group": name, "family": key})
+            metrics[name] = {
+                "accuracy": sum(x["correct"] for x in result.item_scores) / len(items),
+                "comparisons": len(items),
+                "ties": sum(x["margin"] == 0 for x in result.item_scores),
+                "family_accuracy": sum(map(all, families.values())) / len(families),
+                "families": len(families),
+            }
+        return metrics, scores
 
     def run(self) -> TaskResult:
         """Execute the Linguistic Robustness evaluation task.
@@ -292,8 +369,31 @@ class LinguisticRobustness(BaseTask):
         self._log(f"Negation pairs: {len(self.task_data.negation)}")
 
         start_time = time.time()
+        encoder = self.encoder
+        self.encoder = _EncodeOnce(encoder)
 
         try:
+            # One encoding call for every distinct text of the task.
+            data = self.task_data
+            texts = [
+                text
+                for rows, fields in (
+                    (data.morphology, ("original", "modified", "contrast")),
+                    (data.typo, ("correct", "typo")),
+                    (data.negation, ("sentence1", "sentence2", "rewrite1", "rewrite2")),
+                )
+                for row in rows
+                for text in (getattr(row, f) for f in fields)
+                if text
+            ]
+            if texts:
+                self.encoder.encode(
+                    texts,
+                    role="sts",
+                    batch_size=self.batch_size,
+                    show_progress_bar=self.verbose,
+                )
+
             # Run subtasks
             morphology_result = self._evaluate_morphology()
             typo_result = self._evaluate_typo()
@@ -311,6 +411,14 @@ class LinguisticRobustness(BaseTask):
                 "typo": typo_result,
                 "negation": negation_result,
             }
+            relative, scores = self._relative_scores()
+            if relative:
+                metrics["relative"] = relative
+                for name, stats in relative.items():
+                    metrics[f"{name}_relative_accuracy"] = stats["family_accuracy"]
+            # Success rates against fixed cosine thresholds: kept for old
+            # reports, not comparable across models.
+            metrics["legacy_threshold_summary"] = summary.copy()
 
             runtime = time.time() - start_time
 
@@ -322,6 +430,7 @@ class LinguisticRobustness(BaseTask):
                 task_name=self.get_task_name(),
                 status="success",
                 metrics=metrics,
+                item_scores=scores,
                 runtime_seconds=runtime,
                 metadata={
                     "morphology_count": len(self.task_data.morphology),
@@ -346,18 +455,29 @@ class LinguisticRobustness(BaseTask):
                 error_message=str(e),
                 metadata={},
             )
+        finally:
+            self.encoder = encoder
 
     @staticmethod
     def get_export_columns(result: TaskResult) -> Dict[str, Any]:
         """Get Linguistic Robustness-specific export columns."""
         metrics = result.metrics
         return {
-            "overall_success_rate": round(metrics.get("overall_success_rate", 0), 4),
-            "morphology_success": round(
+            **{
+                f"{name}_relative_accuracy": round(stats["family_accuracy"], 4)
+                for name, stats in metrics.get("relative", {}).items()
+            },
+            # Fixed-threshold rates, marked legacy (see robustness_metrics).
+            "legacy_overall_success_rate": round(
+                metrics.get("overall_success_rate", 0), 4
+            ),
+            "legacy_morphology_success": round(
                 metrics.get("morphology", {}).get("success_rate", 0), 4
             ),
-            "typo_success": round(metrics.get("typo", {}).get("success_rate", 0), 4),
-            "negation_success": round(
+            "legacy_typo_success": round(
+                metrics.get("typo", {}).get("success_rate", 0), 4
+            ),
+            "legacy_negation_success": round(
                 metrics.get("negation", {}).get("success_rate", 0), 4
             ),
         }
@@ -370,7 +490,16 @@ class LinguisticRobustness(BaseTask):
         metrics = result.metrics
         lines = []
 
-        lines.append("#### Key Metrics")
+        if metrics.get("relative"):
+            lines.append("#### Relative accuracy by family")
+            lines.append("")
+            for name, stats in metrics["relative"].items():
+                lines.append(
+                    f"- {name}: {stats['family_accuracy']:.2%} "
+                    f"({stats['families']} families, {stats['comparisons']} comparisons)"
+                )
+            lines.append("")
+        lines.append("#### Fixed cosine thresholds (legacy, not comparable across models)")
         lines.append("")
 
         morph_metrics = metrics.get("morphology", {})

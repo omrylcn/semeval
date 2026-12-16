@@ -5,7 +5,7 @@ Encoders are responsible for converting text into dense vector representations.
 """
 
 from abc import ABC, abstractmethod
-from typing import List, Union
+from typing import Any, Dict, List, Union
 
 import numpy as np
 
@@ -175,6 +175,10 @@ class BaseEncoder(ABC):
         return self.encode(
             texts, batch_size=batch_size, show_progress_bar=show_progress_bar, **kwargs
         )
+
+    def describe(self) -> Dict[str, Any]:
+        """Settings needed to repeat an encoding run."""
+        return {"encoder": type(self).__name__, "model": self.model_name}
 
     def __repr__(self) -> str:
         """Return string representation of encoder.

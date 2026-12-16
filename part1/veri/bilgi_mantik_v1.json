@@ -1,0 +1,1056 @@
+{
+ "aciklama": "TR-EmbedEval 4. görev eki: deyim, mecaz, ölçü, ters ilişki, çıkarım, mantık ve ilişki çiftleri",
+ "surum": "1.0",
+ "uclu": {
+  "Deyim": [
+   {
+    "id": "deyim01",
+    "anchor": "Haberi duyunca etekleri zil çaldı.",
+    "positive": "Haberi duyunca çok sevindi.",
+    "negative": "Haberi duyunca okulun zili çaldı."
+   },
+   {
+    "id": "deyim02",
+    "anchor": "Sonunda ağzındaki baklayı çıkardı.",
+    "positive": "Sonunda sakladığı şeyi söyledi.",
+    "negative": "Sonunda ağzındaki yemeği çıkardı."
+   },
+   {
+    "id": "deyim03",
+    "anchor": "Bu iş için kolları sıvadı.",
+    "positive": "Bu işe hevesle başladı.",
+    "negative": "Bu iş için kollarını yıkadı."
+   },
+   {
+    "id": "deyim04",
+    "anchor": "Müdürün gözüne girmeye çalışıyor.",
+    "positive": "Müdürün beğenisini kazanmaya çalışıyor.",
+    "negative": "Müdürün gözüne bakmaya çalışıyor."
+   },
+   {
+    "id": "deyim05",
+    "anchor": "Sınavdan sonra küplere bindi.",
+    "positive": "Sınavdan sonra çok öfkelendi.",
+    "negative": "Sınavdan sonra otobüse bindi."
+   },
+   {
+    "id": "deyim06",
+    "anchor": "Kardeşi ona taş çıkarır.",
+    "positive": "Kardeşi ondan daha üstündür.",
+    "negative": "Kardeşi ona taş taşır."
+   },
+   {
+    "id": "deyim07",
+    "anchor": "Bu haber tüylerimi diken diken etti.",
+    "positive": "Bu haber beni çok ürpertti.",
+    "negative": "Bu diken parmağımı kanattı."
+   },
+   {
+    "id": "deyim08",
+    "anchor": "Komşumuz dut yemiş bülbüle döndü.",
+    "positive": "Komşumuz birden sessizleşti.",
+    "negative": "Komşumuz bahçedeki dutları yedi."
+   },
+   {
+    "id": "deyim09",
+    "anchor": "Ekipte pabucu dama atıldı.",
+    "positive": "Ekipte eski önemini yitirdi.",
+    "negative": "Ekipte ayakkabısı yırtıldı."
+   },
+   {
+    "id": "deyim10",
+    "anchor": "Akşama kadar ağzını bıçak açmadı.",
+    "positive": "Akşama kadar hiç konuşmadı.",
+    "negative": "Akşama kadar bıçakları biledi."
+   },
+   {
+    "id": "deyim11",
+    "anchor": "Parayı görünce gözleri fal taşı gibi açıldı.",
+    "positive": "Parayı görünce çok şaşırdı.",
+    "negative": "Parayı görünce gözlerini kapattı."
+   },
+   {
+    "id": "deyim12",
+    "anchor": "Rakibine kök söktürdü.",
+    "positive": "Rakibini çok zorladı.",
+    "negative": "Bahçedeki ağacı köküyle söktürdü."
+   },
+   {
+    "id": "deyim13",
+    "anchor": "İki kardeş kedi köpek gibi.",
+    "positive": "İki kardeş sürekli kavga ediyor.",
+    "negative": "İki kardeş kedi ve köpek besliyor."
+   },
+   {
+    "id": "deyim14",
+    "anchor": "Adamın eli çok açık.",
+    "positive": "Adam çok cömert.",
+    "negative": "Adamın eli çok büyük."
+   },
+   {
+    "id": "deyim15",
+    "anchor": "Adamın eli uzun.",
+    "positive": "Adam hırsızlık yapar.",
+    "negative": "Adamın parmakları uzun."
+   },
+   {
+    "id": "deyim16",
+    "anchor": "Yan odadaki sese kulak kabarttı.",
+    "positive": "Yan odadaki sesi dikkatle dinledi.",
+    "negative": "Yan odadaki ses kulağını ağrıttı."
+   },
+   {
+    "id": "deyim17",
+    "anchor": "Bu parayla iki yakası bir araya gelmez.",
+    "positive": "Bu parayla geçinemez.",
+    "negative": "Bu gömleğin iki yakası kapanmaz."
+   },
+   {
+    "id": "deyim18",
+    "anchor": "Olanları duyunca dizlerinin bağı çözüldü.",
+    "positive": "Olanları duyunca korkudan ayakta duramadı.",
+    "negative": "Koşarken ayakkabısının bağı çözüldü."
+   },
+   {
+    "id": "deyim19",
+    "anchor": "Yeni proje suya düştü.",
+    "positive": "Yeni proje gerçekleşmedi.",
+    "negative": "Yeni telefon suya düştü."
+   },
+   {
+    "id": "deyim20",
+    "anchor": "Telefonda ateş püskürüyordu.",
+    "positive": "Telefonda çok öfkeliydi.",
+    "negative": "Telefon ateş gibi ısınmıştı."
+   },
+   {
+    "id": "deyim21",
+    "anchor": "Yeni işinde dikiş tutturamadı.",
+    "positive": "Yeni işinde kalıcı olamadı.",
+    "negative": "Yeni işinde düğme dikemedi."
+   },
+   {
+    "id": "deyim22",
+    "anchor": "Bu konuda ince eleyip sık dokuyor.",
+    "positive": "Bu konuda çok titiz davranıyor.",
+    "negative": "Bu tezgâhta sık halı dokuyor."
+   },
+   {
+    "id": "deyim23",
+    "anchor": "Sınavı kazanınca havalara uçtu.",
+    "positive": "Sınavı kazanınca çok mutlu oldu.",
+    "negative": "Sınavı kazanınca uçağa bindi."
+   },
+   {
+    "id": "deyim24",
+    "anchor": "Yalanı ortaya çıkınca yerin dibine girdi.",
+    "positive": "Yalanı ortaya çıkınca çok utandı.",
+    "negative": "Yalanı ortaya çıkınca bodruma indi."
+   }
+  ],
+  "Mecaz": [
+   {
+    "id": "mecaz01",
+    "anchor": "Sözleri kalbimi kırdı.",
+    "positive": "Söyledikleri beni üzdü.",
+    "negative": "Top camımı kırdı."
+   },
+   {
+    "id": "mecaz02",
+    "anchor": "Polisiye romanı bir gecede yuttu.",
+    "positive": "Polisiye romanı bir gecede okuyup bitirdi.",
+    "negative": "Hapı bir bardak suyla yuttu."
+   },
+   {
+    "id": "mecaz03",
+    "anchor": "Şehir geceleri hiç uyumuyor.",
+    "positive": "Şehir geceleri de çok hareketli.",
+    "negative": "Bebek geceleri hiç uyumuyor."
+   },
+   {
+    "id": "mecaz04",
+    "anchor": "Fiyatlar tavan yaptı.",
+    "positive": "Fiyatlar en yüksek düzeye çıktı.",
+    "negative": "Ustalar tavanı yaptı."
+   },
+   {
+    "id": "mecaz05",
+    "anchor": "Bugün bana çok soğuk davrandı.",
+    "positive": "Bugün bana ilgisiz davrandı.",
+    "negative": "Bugün hava çok soğuktu."
+   },
+   {
+    "id": "mecaz06",
+    "anchor": "Kafamda bir ampul yandı.",
+    "positive": "Aklıma bir fikir geldi.",
+    "negative": "Salonda bir ampul yandı."
+   },
+   {
+    "id": "mecaz07",
+    "anchor": "Toplantıda buzlar eridi.",
+    "positive": "Toplantıda gerginlik azaldı.",
+    "negative": "Bardakta buzlar eridi."
+   },
+   {
+    "id": "mecaz08",
+    "anchor": "Zaman su gibi aktı.",
+    "positive": "Zaman çok çabuk geçti.",
+    "negative": "Musluktan su aktı."
+   },
+   {
+    "id": "mecaz09",
+    "anchor": "Onun kalemi çok güçlü.",
+    "positive": "O çok iyi yazıyor.",
+    "negative": "Onun kalemi çok pahalı."
+   },
+   {
+    "id": "mecaz10",
+    "anchor": "Bu haber içimi ısıttı.",
+    "positive": "Bu haber beni mutlu etti.",
+    "negative": "Bu soba odayı ısıttı."
+   },
+   {
+    "id": "mecaz11",
+    "anchor": "Şirket iflasın eşiğinde.",
+    "positive": "Şirket iflas etmek üzere.",
+    "negative": "Çocuk kapının eşiğinde."
+   },
+   {
+    "id": "mecaz12",
+    "anchor": "Ekonomi hasta.",
+    "positive": "Ekonomi kötü durumda.",
+    "negative": "Ekonomist hasta."
+   },
+   {
+    "id": "mecaz13",
+    "anchor": "Sınıfın en parlak öğrencisi o.",
+    "positive": "Sınıfın en başarılı öğrencisi o.",
+    "negative": "Sınıfın en parlak lambası o."
+   },
+   {
+    "id": "mecaz14",
+    "anchor": "Eleştiriler çok keskindi.",
+    "positive": "Eleştiriler çok acımasızdı.",
+    "negative": "Bıçaklar çok keskindi."
+   },
+   {
+    "id": "mecaz15",
+    "anchor": "Bu iş boyumu aşar.",
+    "positive": "Bu işi yapacak gücüm yok.",
+    "negative": "Bu su boyumu aşar."
+   },
+   {
+    "id": "mecaz16",
+    "anchor": "Aralarına duvar ördüler.",
+    "positive": "Birbirlerinden uzaklaştılar.",
+    "negative": "Bahçelerine duvar ördüler."
+   },
+   {
+    "id": "mecaz17",
+    "anchor": "Haberi alınca dünyası yıkıldı.",
+    "positive": "Haberi alınca çok üzüldü.",
+    "negative": "Depremde evi yıkıldı."
+   },
+   {
+    "id": "mecaz18",
+    "anchor": "Borç batağına saplandı.",
+    "positive": "Ödeyemeyeceği kadar borçlandı.",
+    "negative": "Araba çamura saplandı."
+   },
+   {
+    "id": "mecaz19",
+    "anchor": "Gençler geleceğin tohumlarıdır.",
+    "positive": "Geleceği gençler kuracak.",
+    "negative": "Çiftçiler tarlaya tohum ekiyor."
+   },
+   {
+    "id": "mecaz20",
+    "anchor": "Konuşması herkesi büyüledi.",
+    "positive": "Konuşması herkesi çok etkiledi.",
+    "negative": "Cadı prensesi büyüledi."
+   }
+  ],
+  "Ölçü ve oran": [
+   {
+    "id": "olcu01",
+    "anchor": "Okul 1 kilometre uzakta.",
+    "positive": "Okul 1000 metre uzakta.",
+    "negative": "Okul 100 metre uzakta."
+   },
+   {
+    "id": "olcu02",
+    "anchor": "Film yarım saat sürdü.",
+    "positive": "Film 30 dakika sürdü.",
+    "negative": "Film 50 dakika sürdü."
+   },
+   {
+    "id": "olcu03",
+    "anchor": "Pastanın çeyreğini yedi.",
+    "positive": "Pastanın yüzde 25'ini yedi.",
+    "negative": "Pastanın yüzde 45'ini yedi."
+   },
+   {
+    "id": "olcu04",
+    "anchor": "Bir düzine yumurta aldı.",
+    "positive": "12 yumurta aldı.",
+    "negative": "10 yumurta aldı."
+   },
+   {
+    "id": "olcu05",
+    "anchor": "Yolculuk bir gün sürdü.",
+    "positive": "Yolculuk 24 saat sürdü.",
+    "negative": "Yolculuk 14 saat sürdü."
+   },
+   {
+    "id": "olcu06",
+    "anchor": "Marketten 2 kilo un aldı.",
+    "positive": "Marketten 2000 gram un aldı.",
+    "negative": "Marketten 200 gram un aldı."
+   },
+   {
+    "id": "olcu07",
+    "anchor": "Bu köprü bir asır önce yapıldı.",
+    "positive": "Bu köprü 100 yıl önce yapıldı.",
+    "negative": "Bu köprü 10 yıl önce yapıldı."
+   },
+   {
+    "id": "olcu08",
+    "anchor": "Öğrencilerin yarısı geldi.",
+    "positive": "Öğrencilerin yüzde 50'si geldi.",
+    "negative": "Öğrencilerin yüzde 15'i geldi."
+   },
+   {
+    "id": "olcu09",
+    "anchor": "Tatil bir hafta sürecek.",
+    "positive": "Tatil 7 gün sürecek.",
+    "negative": "Tatil 5 gün sürecek."
+   },
+   {
+    "id": "olcu10",
+    "anchor": "Şişede 1,5 litre su var.",
+    "positive": "Şişede 1500 mililitre su var.",
+    "negative": "Şişede 150 mililitre su var."
+   },
+   {
+    "id": "olcu11",
+    "anchor": "Sınav 90 dakika sürüyor.",
+    "positive": "Sınav bir buçuk saat sürüyor.",
+    "negative": "Sınav iki buçuk saat sürüyor."
+   },
+   {
+    "id": "olcu12",
+    "anchor": "Satışlar iki katına çıktı.",
+    "positive": "Satışlar yüzde 100 arttı.",
+    "negative": "Satışlar yüzde 20 arttı."
+   },
+   {
+    "id": "olcu13",
+    "anchor": "Kamyon 1 ton kum taşıdı.",
+    "positive": "Kamyon 1000 kilo kum taşıdı.",
+    "negative": "Kamyon 100 kilo kum taşıdı."
+   },
+   {
+    "id": "olcu14",
+    "anchor": "Bebek bir yaşında.",
+    "positive": "Bebek 12 aylık.",
+    "negative": "Bebek 10 aylık."
+   },
+   {
+    "id": "olcu15",
+    "anchor": "Toplantı 14.00'te başlıyor.",
+    "positive": "Toplantı öğleden sonra ikide başlıyor.",
+    "negative": "Toplantı öğleden sonra dörtte başlıyor."
+   },
+   {
+    "id": "olcu16",
+    "anchor": "Kutuda üç düzine kalem var.",
+    "positive": "Kutuda 36 kalem var.",
+    "negative": "Kutuda 30 kalem var."
+   },
+   {
+    "id": "olcu17",
+    "anchor": "Nüfusun dörtte üçü oy kullandı.",
+    "positive": "Nüfusun yüzde 75'i oy kullandı.",
+    "negative": "Nüfusun yüzde 43'ü oy kullandı."
+   },
+   {
+    "id": "olcu18",
+    "anchor": "Masanın boyu 2 metre.",
+    "positive": "Masanın boyu 200 santimetre.",
+    "negative": "Masanın boyu 20 santimetre."
+   },
+   {
+    "id": "olcu19",
+    "anchor": "Bilet fiyatı yarıya indi.",
+    "positive": "Bilet fiyatı yüzde 50 düştü.",
+    "negative": "Bilet fiyatı yüzde 5 düştü."
+   },
+   {
+    "id": "olcu20",
+    "anchor": "Savaş on yıl sürdü.",
+    "positive": "Savaş 120 ay sürdü.",
+    "negative": "Savaş 100 ay sürdü."
+   }
+  ],
+  "Ters ilişki": [
+   {
+    "id": "ters01",
+    "anchor": "Ahmet Mehmet'in babasıdır.",
+    "positive": "Mehmet Ahmet'in oğludur.",
+    "negative": "Ahmet Mehmet'in oğludur."
+   },
+   {
+    "id": "ters02",
+    "anchor": "Ayşe Fatma'dan daha uzun.",
+    "positive": "Fatma Ayşe'den daha kısa.",
+    "negative": "Ayşe Fatma'dan daha kısa."
+   },
+   {
+    "id": "ters03",
+    "anchor": "Kedi masanın altında.",
+    "positive": "Masa kedinin üstünde.",
+    "negative": "Kedi masanın üstünde."
+   },
+   {
+    "id": "ters04",
+    "anchor": "Ali Veli'den önce geldi.",
+    "positive": "Veli Ali'den sonra geldi.",
+    "negative": "Ali Veli'den sonra geldi."
+   },
+   {
+    "id": "ters05",
+    "anchor": "Ev okulun solunda.",
+    "positive": "Okul evin sağında.",
+    "negative": "Ev okulun sağında."
+   },
+   {
+    "id": "ters06",
+    "anchor": "Deniz evi Can'a sattı.",
+    "positive": "Can evi Deniz'den aldı.",
+    "negative": "Deniz evi Can'dan aldı."
+   },
+   {
+    "id": "ters07",
+    "anchor": "Elif Zeynep'in öğretmeni.",
+    "positive": "Zeynep Elif'in öğrencisi.",
+    "negative": "Elif Zeynep'in öğrencisi."
+   },
+   {
+    "id": "ters08",
+    "anchor": "Kitap defterden ağır.",
+    "positive": "Defter kitaptan hafif.",
+    "negative": "Kitap defterden hafif."
+   },
+   {
+    "id": "ters09",
+    "anchor": "Ankara İstanbul'dan küçük.",
+    "positive": "İstanbul Ankara'dan büyük.",
+    "negative": "Ankara İstanbul'dan büyük."
+   },
+   {
+    "id": "ters10",
+    "anchor": "Mert Selin'e borçlu.",
+    "positive": "Selin Mert'ten alacaklı.",
+    "negative": "Mert Selin'den alacaklı."
+   },
+   {
+    "id": "ters11",
+    "anchor": "Cem Ece'nin kiracısı.",
+    "positive": "Ece Cem'in ev sahibi.",
+    "negative": "Cem Ece'nin ev sahibi."
+   },
+   {
+    "id": "ters12",
+    "anchor": "Takımımız rakibi yendi.",
+    "positive": "Rakip takımımıza yenildi.",
+    "negative": "Takımımız rakibe yenildi."
+   }
+  ],
+  "Çıkarım": [
+   {
+    "id": "cikarim01",
+    "anchor": "Ali Veli'den uzun. Veli Can'dan uzun.",
+    "positive": "Ali Can'dan uzun.",
+    "negative": "Can Ali'den uzun."
+   },
+   {
+    "id": "cikarim02",
+    "anchor": "Zehra Elif'ten yaşlı. Elif Nur'dan yaşlı.",
+    "positive": "Zehra Nur'dan yaşlı.",
+    "negative": "Nur Zehra'dan yaşlı."
+   },
+   {
+    "id": "cikarim03",
+    "anchor": "Tren otobüsten hızlı. Otobüs bisikletten hızlı.",
+    "positive": "Tren bisikletten hızlı.",
+    "negative": "Bisiklet trenden hızlı."
+   },
+   {
+    "id": "cikarim04",
+    "anchor": "Demir tahtadan ağır. Tahta mantardan ağır.",
+    "positive": "Demir mantardan ağır.",
+    "negative": "Mantar demirden ağır."
+   },
+   {
+    "id": "cikarim05",
+    "anchor": "Bütün kediler memelidir. Pamuk bir kedidir.",
+    "positive": "Pamuk bir memelidir.",
+    "negative": "Pamuk bir memeli değildir."
+   },
+   {
+    "id": "cikarim06",
+    "anchor": "Anahtar çantada. Çanta arabada.",
+    "positive": "Anahtar arabada.",
+    "negative": "Anahtar evde."
+   },
+   {
+    "id": "cikarim07",
+    "anchor": "Toplantı salıdan sonraki gün.",
+    "positive": "Toplantı çarşamba günü.",
+    "negative": "Toplantı pazartesi günü."
+   },
+   {
+    "id": "cikarim08",
+    "anchor": "Dün cumaydı.",
+    "positive": "Bugün cumartesi.",
+    "negative": "Bugün perşembe."
+   },
+   {
+    "id": "cikarim09",
+    "anchor": "Evde ya çay ya kahve var. Çay yok.",
+    "positive": "Evde kahve var.",
+    "negative": "Evde kahve yok."
+   },
+   {
+    "id": "cikarim10",
+    "anchor": "Depoda 5 kutu vardı, 2 kutu satıldı.",
+    "positive": "Depoda 3 kutu kaldı.",
+    "negative": "Depoda 7 kutu kaldı."
+   },
+   {
+    "id": "cikarim11",
+    "anchor": "Yağmur yağarsa maç ertelenecek. Yağmur yağdı.",
+    "positive": "Maç ertelendi.",
+    "negative": "Maç oynandı."
+   },
+   {
+    "id": "cikarim12",
+    "anchor": "Mağaza 9'da açılıyor. Saat şu an 8.",
+    "positive": "Mağaza şu an kapalı.",
+    "negative": "Mağaza şu an açık."
+   }
+  ],
+  "Mantık": [
+   {
+    "id": "mantik01",
+    "anchor": "Her öğrenci sınavı geçti.",
+    "positive": "Sınavdan kalan öğrenci yok.",
+    "negative": "Sınavı geçen öğrenci yok."
+   },
+   {
+    "id": "mantik02",
+    "anchor": "Toplantıya kimse gelmedi.",
+    "positive": "Toplantıya gelen olmadı.",
+    "negative": "Toplantıya gelmeyen olmadı."
+   },
+   {
+    "id": "mantik03",
+    "anchor": "Bu ilaç zararsız değil.",
+    "positive": "Bu ilaç zararlı.",
+    "negative": "Bu ilaç zararsız."
+   },
+   {
+    "id": "mantik04",
+    "anchor": "Onu sevmeyen yok.",
+    "positive": "Onu herkes seviyor.",
+    "negative": "Onu seven yok."
+   },
+   {
+    "id": "mantik05",
+    "anchor": "En az üç kişi geldi.",
+    "positive": "Gelenlerin sayısı üçten az değil.",
+    "negative": "Gelenlerin sayısı üçten çok değil."
+   },
+   {
+    "id": "mantik06",
+    "anchor": "Yalnızca Ayşe geldi.",
+    "positive": "Ayşe'den başka gelen olmadı.",
+    "negative": "Ayşe'den başka herkes geldi."
+   },
+   {
+    "id": "mantik07",
+    "anchor": "Kapı açık değil.",
+    "positive": "Kapı kapalı.",
+    "negative": "Kapı açık."
+   },
+   {
+    "id": "mantik08",
+    "anchor": "Bazı kuşlar uçamaz.",
+    "positive": "Uçamayan kuşlar vardır.",
+    "negative": "Uçabilen kuş yoktur."
+   },
+   {
+    "id": "mantik09",
+    "anchor": "Anlaşma imkânsız değil.",
+    "positive": "Anlaşma mümkün.",
+    "negative": "Anlaşma mümkün değil."
+   },
+   {
+    "id": "mantik10",
+    "anchor": "Hiçbir soru boş bırakılmadı.",
+    "positive": "Bütün sorular cevaplandı.",
+    "negative": "Bütün sorular boş bırakıldı."
+   },
+   {
+    "id": "mantik11",
+    "anchor": "Yağmur yağarsa maç iptal olur.",
+    "positive": "Maç iptal olmadıysa yağmur yağmamıştır.",
+    "negative": "Maç iptal olduysa yağmur yağmıştır."
+   },
+   {
+    "id": "mantik12",
+    "anchor": "Bilet almadan giremezsin.",
+    "positive": "Girmek için bilet alman gerekir.",
+    "negative": "Girdikten sonra bilet alman gerekir."
+   },
+   {
+    "id": "mantik13",
+    "anchor": "18 yaşından küçükler oy kullanamaz.",
+    "positive": "Oy kullanan herkes en az 18 yaşındadır.",
+    "negative": "18 yaşından büyük herkes oy kullanır."
+   },
+   {
+    "id": "mantik14",
+    "anchor": "Çalışmazsan kalırsın.",
+    "positive": "Geçmek için çalışman gerekir.",
+    "negative": "Çalışırsan kesin geçersin."
+   },
+   {
+    "id": "mantik15",
+    "anchor": "Ancak üye olanlar indirim alır.",
+    "positive": "Üye olmayanlar indirim alamaz.",
+    "negative": "Üye olan herkes indirim alır."
+   },
+   {
+    "id": "mantik16",
+    "anchor": "Kar yağmadıkça yol açık kalır.",
+    "positive": "Yol, kar yağana kadar açıktır.",
+    "negative": "Kar yağdıkça yol açık kalır."
+   },
+   {
+    "id": "mantik17",
+    "anchor": "Şifre yanlışsa hesap kilitlenir.",
+    "positive": "Hesap kilitlenmediyse şifre yanlış değildir.",
+    "negative": "Hesap kilitlendiyse şifre yanlıştır."
+   },
+   {
+    "id": "mantik18",
+    "anchor": "İzin gelmeden inşaat başlamaz.",
+    "positive": "İnşaat izin geldikten sonra başlayabilir.",
+    "negative": "İnşaat izin gelmeden önce başlar."
+   }
+  ]
+ },
+ "iliski": {
+  "Ülke → başkent": [
+   [
+    "Türkiye",
+    "Ankara"
+   ],
+   [
+    "Almanya",
+    "Berlin"
+   ],
+   [
+    "Fransa",
+    "Paris"
+   ],
+   [
+    "İtalya",
+    "Roma"
+   ],
+   [
+    "İspanya",
+    "Madrid"
+   ],
+   [
+    "Yunanistan",
+    "Atina"
+   ],
+   [
+    "Japonya",
+    "Tokyo"
+   ],
+   [
+    "Çin",
+    "Pekin"
+   ],
+   [
+    "Rusya",
+    "Moskova"
+   ],
+   [
+    "İngiltere",
+    "Londra"
+   ],
+   [
+    "Mısır",
+    "Kahire"
+   ],
+   [
+    "İran",
+    "Tahran"
+   ]
+  ],
+  "Ülke → para birimi": [
+   [
+    "ABD",
+    "dolar"
+   ],
+   [
+    "Türkiye",
+    "lira"
+   ],
+   [
+    "Japonya",
+    "yen"
+   ],
+   [
+    "İngiltere",
+    "sterlin"
+   ],
+   [
+    "Rusya",
+    "ruble"
+   ],
+   [
+    "Çin",
+    "yuan"
+   ],
+   [
+    "İsviçre",
+    "frank"
+   ],
+   [
+    "Meksika",
+    "peso"
+   ],
+   [
+    "Hindistan",
+    "rupi"
+   ],
+   [
+    "Macaristan",
+    "forint"
+   ],
+   [
+    "İsveç",
+    "kron"
+   ],
+   [
+    "Azerbaycan",
+    "manat"
+   ]
+  ],
+  "Zıt anlam": [
+   [
+    "büyük",
+    "küçük"
+   ],
+   [
+    "uzun",
+    "kısa"
+   ],
+   [
+    "sıcak",
+    "soğuk"
+   ],
+   [
+    "açık",
+    "kapalı"
+   ],
+   [
+    "hızlı",
+    "yavaş"
+   ],
+   [
+    "eski",
+    "yeni"
+   ],
+   [
+    "ağır",
+    "hafif"
+   ],
+   [
+    "zengin",
+    "fakir"
+   ],
+   [
+    "güçlü",
+    "zayıf"
+   ],
+   [
+    "dolu",
+    "boş"
+   ],
+   [
+    "kalın",
+    "ince"
+   ],
+   [
+    "kolay",
+    "zor"
+   ]
+  ],
+  "Eril → dişil": [
+   [
+    "kral",
+    "kraliçe"
+   ],
+   [
+    "baba",
+    "anne"
+   ],
+   [
+    "erkek",
+    "kadın"
+   ],
+   [
+    "oğul",
+    "kız"
+   ],
+   [
+    "amca",
+    "hala"
+   ],
+   [
+    "dayı",
+    "teyze"
+   ],
+   [
+    "dede",
+    "nine"
+   ],
+   [
+    "ağabey",
+    "abla"
+   ],
+   [
+    "damat",
+    "gelin"
+   ],
+   [
+    "prens",
+    "prenses"
+   ],
+   [
+    "horoz",
+    "tavuk"
+   ],
+   [
+    "koç",
+    "koyun"
+   ]
+  ],
+  "Tekil → çoğul": [
+   [
+    "ev",
+    "evler"
+   ],
+   [
+    "kitap",
+    "kitaplar"
+   ],
+   [
+    "araba",
+    "arabalar"
+   ],
+   [
+    "çocuk",
+    "çocuklar"
+   ],
+   [
+    "şehir",
+    "şehirler"
+   ],
+   [
+    "okul",
+    "okullar"
+   ],
+   [
+    "kalem",
+    "kalemler"
+   ],
+   [
+    "ağaç",
+    "ağaçlar"
+   ],
+   [
+    "kuş",
+    "kuşlar"
+   ],
+   [
+    "doktor",
+    "doktorlar"
+   ],
+   [
+    "masa",
+    "masalar"
+   ],
+   [
+    "yol",
+    "yollar"
+   ]
+  ],
+  "Mastar → geçmiş": [
+   [
+    "gitmek",
+    "gitti"
+   ],
+   [
+    "gelmek",
+    "geldi"
+   ],
+   [
+    "okumak",
+    "okudu"
+   ],
+   [
+    "yazmak",
+    "yazdı"
+   ],
+   [
+    "almak",
+    "aldı"
+   ],
+   [
+    "vermek",
+    "verdi"
+   ],
+   [
+    "görmek",
+    "gördü"
+   ],
+   [
+    "içmek",
+    "içti"
+   ],
+   [
+    "koşmak",
+    "koştu"
+   ],
+   [
+    "uyumak",
+    "uyudu"
+   ],
+   [
+    "satmak",
+    "sattı"
+   ],
+   [
+    "açmak",
+    "açtı"
+   ]
+  ],
+  "Meslek → yer": [
+   [
+    "doktor",
+    "hastane"
+   ],
+   [
+    "öğretmen",
+    "okul"
+   ],
+   [
+    "hâkim",
+    "mahkeme"
+   ],
+   [
+    "aşçı",
+    "mutfak"
+   ],
+   [
+    "çiftçi",
+    "tarla"
+   ],
+   [
+    "işçi",
+    "fabrika"
+   ],
+   [
+    "oyuncu",
+    "tiyatro"
+   ],
+   [
+    "garson",
+    "restoran"
+   ],
+   [
+    "imam",
+    "cami"
+   ],
+   [
+    "kaptan",
+    "gemi"
+   ],
+   [
+    "asker",
+    "kışla"
+   ],
+   [
+    "pilot",
+    "uçak"
+   ]
+  ],
+  "Neden → sonuç": [
+   [
+    "yağmur",
+    "sel"
+   ],
+   [
+    "ateş",
+    "duman"
+   ],
+   [
+    "virüs",
+    "hastalık"
+   ],
+   [
+    "kıvılcım",
+    "yangın"
+   ],
+   [
+    "kuraklık",
+    "kıtlık"
+   ],
+   [
+    "hız",
+    "kaza"
+   ],
+   [
+    "sigara",
+    "kanser"
+   ],
+   [
+    "gece",
+    "karanlık"
+   ],
+   [
+    "yorgunluk",
+    "uyku"
+   ],
+   [
+    "deprem",
+    "yıkım"
+   ],
+   [
+    "savaş",
+    "göç"
+   ],
+   [
+    "zam",
+    "enflasyon"
+   ]
+  ]
+ }
+}

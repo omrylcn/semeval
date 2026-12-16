@@ -16,8 +16,8 @@ from ..tasks import get_task_class
 class ResultsExporter:
     """Export evaluation results to various formats.
 
-    Supports JSON, CSV, and Markdown output formats for easy sharing
-    and analysis of evaluation results. Uses pandas for structured data handling.
+    JSON is the full result (with per-item scores); CSV and Markdown hold
+    the headline metrics per task.
 
     Examples
     --------
@@ -106,42 +106,13 @@ class ResultsExporter:
 
         return pd.DataFrame(rows)
 
-    def export_json(
-        self, result, output_path: str, indent: int = 2, ensure_ascii: bool = False
-    ) -> None:
-        """Export results to JSON format.
+    def export_json(self, result, output_path: str) -> None:
+        """Write the full result, including per-item scores.
 
-        Parameters
-        ----------
-        result : EvaluationResult
-            Evaluation result to export
-        output_path : str
-            Path to output JSON file
-        indent : int, optional
-            JSON indentation level (default: 2)
-        ensure_ascii : bool, optional
-            Whether to escape non-ASCII characters (default: False)
-
-        Examples
-        --------
-        >>> exporter = ResultsExporter()
-        >>> exporter.export_json(result, "results.json")
+        Same file as ``EvaluationResult.save``; ``semeval compare`` and
+        ``semeval report`` read it.
         """
-        output_path = Path(output_path)
-        output_path.parent.mkdir(parents=True, exist_ok=True)
-
-        summary = result.get_summary()
-
-        # Add export metadata
-        export_data = {
-            "export_timestamp": datetime.now().isoformat(),
-            "export_format": "json",
-            **summary,
-        }
-
-        with open(output_path, "w", encoding="utf-8") as f:
-            json.dump(export_data, f, indent=indent, ensure_ascii=ensure_ascii)
-
+        result.save(output_path)
         print(f"✅ JSON exported to: {output_path}")
 
     def export_csv(

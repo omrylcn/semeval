@@ -1,0 +1,72 @@
+# Model profiles for evaluation.
+#
+# Each profile fixes how a model is loaded and which instruction prefix is
+# requested for each text role. Tokenizer preprocessing can change the effective prefix.
+#
+# Roles:
+#   query     retrieval query side
+#   document  retrieval corpus side
+#   sts       symmetric similarity (both sides get the same prefix)
+#
+# Prompts are copied from each model's own model card or
+# config_sentence_transformers.json (checked 2026-12-12). A role that is
+# missing or empty means "no prefix".
+#
+# dtype: float32 by default. The local GPU (RTX 2070, Turing) has no native
+# bfloat16 support, so models published in bfloat16 run in float32 or float16
+# here. A model is switched to float16 only after checking that it matches
+# float32 (see the note on the profile).
+
+bilge-1b:
+  path: models/Bilge-embedding-1B          # local copy; sha256 matches the HF repo
+  hf_id: BILGEM-AI/Bilge-embedding-1B
+  revision: fe3d333f21dca7dc28d62bffc9d9a8660f2efd16
+  trust_remote_code: true                  # custom bidirectional Llama code
+  # float16 checked against float32 on 2026-12-12: similarity difference at
+  # most 0.0002, model card reproduced within 0.0010, no NaN/inf, no triplet
+  # decision changed. Halves GPU memory (5.4 GB -> 2.7 GB peak), ~3.5x faster.
+  dtype: float16
+  max_seq_length: 512
+  prompts:
+    query: "Yönerge: Bir soru verildiğinde, soruyu yanıtlayan pasajları getirin\nSorgu: "
+    # The card specifies one space. Sentence Transformers 5.1.2 strips it
+    # before tokenization: documents have no effective prefix in this path.
+    # HuggingFaceEncoder passes it through. Query/STS instructions survive.
+    document: " "
+    sts: "Yönerge: Anlamsal olarak benzer metni getirin\nSorgu: "
+
+bge-m3:
+  path: BAAI/bge-m3
+  hf_id: BAAI/bge-m3
+  revision: 5617a9f61b028005a4858fdac845db406aefb181
+  trust_remote_code: false
+  dtype: float32
+  max_seq_length: 512
+  prompts: {}                              # card: no instruction needed
+
+ytu-cosmos-e5-large:
+  path: ytu-ce-cosmos/turkish-e5-large
+  hf_id: ytu-ce-cosmos/turkish-e5-large
+  revision: 02e2362d503bbdeafcb17143b2165c0743f9fdb1
+  trust_remote_code: false
+  dtype: float32
+  max_seq_length: 512
+  prompts:
+    # Card's recommended instruction; fine-tuned from multilingual-e5-large-instruct.
+    query: "Instruct: Given a Turkish search query, retrieve relevant passages written in Turkish that best answer the query\nQuery: "
+    document: ""
+    # Standard STS instruction of the e5-instruct family, used on both sides.
+    sts: "Instruct: Retrieve semantically similar text.\nQuery: "
+
+qwen3-emb-0.6b:
+  path: Qwen/Qwen3-Embedding-0.6B
+  hf_id: Qwen/Qwen3-Embedding-0.6B
+  revision: 97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3
+  trust_remote_code: false
+  dtype: float32
+  max_seq_length: 512
+  prompts:
+    # From config_sentence_transformers.json. The card recommends English instructions.
+    query: "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery:"
+    document: ""
+    sts: "Instruct: Retrieve semantically similar text.\nQuery:"

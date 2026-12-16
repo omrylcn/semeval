@@ -155,15 +155,25 @@ class TestEvalCommand:
         # Mock encoder
         mock_encoder = Mock()
         mock_encoder.get_embedding_dim.return_value = 768
+        mock_encoder.model_name = "test-model"
         mock_encoder_class.return_value = mock_encoder
 
         # Mock runner and result
         mock_result = Mock()
         mock_result.get_summary.return_value = {
+            "metadata": {},
             "total_runtime": 1.5,
-            "semantic_similarity": {"accuracy": 0.95},
+            "tasks": {
+                "semantic_similarity": {
+                    "status": "success",
+                    "runtime": 1.2,
+                    "metrics": {"accuracy": 0.95},
+                    "error": None,
+                }
+            },
         }
         mock_result.save = Mock()
+        mock_result.task_results = []
 
         mock_runner = Mock()
         mock_runner.run.return_value = mock_result
@@ -199,12 +209,18 @@ class TestEvalCommand:
         # Mock encoder
         mock_encoder = Mock()
         mock_encoder.get_embedding_dim.return_value = 512
+        mock_encoder.model_name = "test-model"
         mock_encoder_class.return_value = mock_encoder
 
         # Mock runner and result
         mock_result = Mock()
-        mock_result.get_summary.return_value = {"total_runtime": 1.0}
+        mock_result.get_summary.return_value = {
+            "metadata": {},
+            "total_runtime": 1.0,
+            "tasks": {},
+        }
         mock_result.save = Mock()
+        mock_result.task_results = []
 
         mock_runner = Mock()
         mock_runner.run.return_value = mock_result
@@ -240,12 +256,18 @@ class TestEvalCommand:
         # Mock encoder
         mock_encoder = Mock()
         mock_encoder.get_embedding_dim.return_value = 768
+        mock_encoder.model_name = "test-model"
         mock_encoder_class.return_value = mock_encoder
 
         # Mock runner
         mock_result = Mock()
-        mock_result.get_summary.return_value = {"total_runtime": 1.0}
+        mock_result.get_summary.return_value = {
+            "metadata": {},
+            "total_runtime": 1.0,
+            "tasks": {},
+        }
         mock_result.save = Mock()
+        mock_result.task_results = []
 
         mock_runner = Mock()
         mock_runner.run.return_value = mock_result
@@ -297,39 +319,54 @@ class TestEvalCommand:
         assert result.exit_code == 1
         assert "Unknown encoder" in result.stdout or "error" in result.stdout.lower()
 
-    def test_eval_with_config_file(self, cli_runner, valid_test_data_file):
-        """Test eval command with config file (should show not implemented)."""
-        config_data = {"model": "test-model", "device": "cpu"}
+    def test_eval_has_no_config_option(self, cli_runner, valid_test_data_file):
+        """--config was never implemented and is removed (usage error)."""
+        app = typer.Typer()
+        app.command()(eval_cmd)
+        result = cli_runner.invoke(
+            app, ["--model", "m", "--data", valid_test_data_file, "--config", "x.yaml"]
+        )
+        assert result.exit_code == 2
 
-        with tempfile.NamedTemporaryFile(
-            mode="w", suffix=".yaml", delete=False
-        ) as config_file:
-            json.dump(config_data, config_file)
-            config_path = config_file.name
+    @patch("semeval.core.runner.TaskRunner")
+    @patch("semeval.core.encoders.SentenceTransformerEncoder")
+    def test_eval_batch_size_and_failed_task_exit_code(
+        self, mock_encoder_class, mock_runner_class, cli_runner, valid_test_data_file
+    ):
+        """--batch-size reaches the runner settings; a failed task exits 1."""
+        mock_encoder = Mock()
+        mock_encoder.get_embedding_dim.return_value = 8
+        mock_encoder.model_name = "test-model"
+        mock_encoder_class.return_value = mock_encoder
+        failed = Mock(task_name="semantic_similarity")
+        failed.is_success.return_value = False
+        mock_result = Mock()
+        mock_result.get_summary.return_value = {
+            "metadata": {},
+            "total_runtime": 1.0,
+            "tasks": {
+                "semantic_similarity": {
+                    "status": "failed",
+                    "runtime": 0.1,
+                    "metrics": {},
+                    "error": "boom",
+                }
+            },
+        }
+        mock_result.task_results = [failed]
+        mock_runner_class.return_value.run.return_value = mock_result
 
-        try:
-            app = typer.Typer()
-            app.command()(eval_cmd)
-
-            with tempfile.TemporaryDirectory() as tmpdir:
-                result = cli_runner.invoke(
-                    app,
-                    [
-                        "--model",
-                        "test-model",
-                        "--data",
-                        valid_test_data_file,
-                        "--output",
-                        tmpdir,
-                        "--config",
-                        config_path,
-                    ],
-                )
-
-            assert result.exit_code == 1
-            assert "not yet implemented" in result.stdout.lower()
-        finally:
-            Path(config_path).unlink(missing_ok=True)
+        app = typer.Typer()
+        app.command()(eval_cmd)
+        with tempfile.TemporaryDirectory() as tmpdir:
+            result = cli_runner.invoke(
+                app,
+                ["--model", "test-model", "--data", valid_test_data_file,
+                 "--output", tmpdir, "--batch-size", "4"],
+            )
+        assert mock_runner_class.call_args[1]["settings"].model.batch_size == 4
+        assert result.exit_code == 1
+        assert "Failed tasks: semantic_similarity" in result.stdout
 
     @patch("semeval.core.runner.TaskRunner")
     @patch("semeval.core.encoders.SentenceTransformerEncoder")
@@ -340,12 +377,18 @@ class TestEvalCommand:
         # Mock encoder
         mock_encoder = Mock()
         mock_encoder.get_embedding_dim.return_value = 768
+        mock_encoder.model_name = "test-model"
         mock_encoder_class.return_value = mock_encoder
 
         # Mock runner
         mock_result = Mock()
-        mock_result.get_summary.return_value = {"total_runtime": 1.0}
+        mock_result.get_summary.return_value = {
+            "metadata": {},
+            "total_runtime": 1.0,
+            "tasks": {},
+        }
         mock_result.save = Mock()
+        mock_result.task_results = []
 
         mock_runner = Mock()
         mock_runner.run.return_value = mock_result

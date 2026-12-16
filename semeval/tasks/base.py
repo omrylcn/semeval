@@ -4,15 +4,15 @@ This module defines the interface that all evaluation task implementations
 must follow.
 """
 
+import logging
 from abc import ABC, abstractmethod
 from datetime import datetime
 from typing import Any, Dict, List, Optional
 
 from pydantic import BaseModel, Field
 
-from ..core.logging import get_logger
-
-logger = get_logger("semeval")
+# Plain logging here: importing semeval.core from this module would be circular.
+logger = logging.getLogger("semeval")
 
 
 class TaskResult(BaseModel):
@@ -53,6 +53,7 @@ class TaskResult(BaseModel):
     runtime_seconds: float
     timestamp: str = Field(default_factory=lambda: datetime.now().isoformat())
     error_message: Optional[str] = None
+    item_scores: List[Dict[str, Any]] = Field(default_factory=list)
     metadata: Dict[str, Any] = Field(default_factory=dict)
 
     class Config:
@@ -146,6 +147,7 @@ class BaseTask(ABC):
         task_data: Any,
         device: Optional[str] = None,
         verbose: bool = False,
+        batch_size: int = 32,
     ):
         """Initialize base task.
 
@@ -159,8 +161,11 @@ class BaseTask(ABC):
             Device for computation
         verbose : bool, optional
             Verbosity flag
+        batch_size : int, optional
+            Encoding batch size
         """
         self.encoder = encoder
+        self.batch_size = batch_size
         self.task_data = task_data
         self.device = device
         self.verbose = verbose

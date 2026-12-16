@@ -1,0 +1,426 @@
+kimlik	alan	v4	v4.1
+q0	query	TCMB faiz artırınca enflasyon nasıl yavaşlar?	Merkez Bankası faizi yükseltince fiyatların artışı nasıl yavaşlıyor?
+q1	negatives	"[""c149"", ""c150"", ""c151""]"	"[""c149"", ""c150"", ""c151"", ""c10""]"
+q1	query	17 Nisan 2024 BIST 100 kapanış puanı ve günlük değişim	17 Nisan 2024’te BIST 100 günü kaç puanda kapattı, yüzde kaç değişti?
+q2	negatives	"[""c152"", ""c153"", ""c154""]"	"[""c152"", ""c153"", ""c154"", ""c17""]"
+q2	query	2024'ün ilk çeyreğinde konut kredisi faizleri kaç baz puan değişti?	2024’ün ilk üç ayında ev kredisi faizleri kaç baz puan oynadı?
+q3	negatives	"[""c148"", ""c155"", ""c156"", ""c157""]"	"[""c148"", ""c155"", ""c156"", ""c157"", ""c22""]"
+q3	query	17 Nisan 2024 tarihli örnek bültende dolar/TL nasıl hareket etti?	17 Nisan 2024'te dolar/TL kuru nasıl hareket etti?
+q4	negatives	"[""c158"", ""c159"", ""c160""]"	"[""c158"", ""c159"", ""c160"", ""c7""]"
+q4	query	17 Nisan 2024'te hangi banka hisse başına ne kadar temettü dağıtacağını duyurdu?	17 Nisan 2024’te hangi banka hisse başına ne kadar kâr payı vereceğini açıkladı?
+q5	negatives	"[""c161"", ""c162"", ""c163""]"	"[""c161"", ""c162"", ""c163"", ""c29""]"
+q5	query	17 Nisan 2024 Hazine ihalesi 10 yıllık tahvil borçlanma tutarı ve bileşik faiz	17 Nisan 2024’te Hazine 10 yıl vadeli tahvil satışından ne kadar para topladı? Bileşik faiz kaçtı?
+q7	negatives	"[""c167"", ""c168"", ""c169""]"	"[""c167"", ""c168"", ""c169"", ""c34""]"
+q7	query	Türkiye'nin Eylül 2024 cari açığı kaç dolardı?	eylül 2024 türkiye cari açık kaç dolar
+q8	negatives	"[""c170"", ""c171"", ""c172""]"	"[""c170"", ""c171"", ""c172"", ""c27""]"
+q8	query	22 Nisan 2024'te hangi şirketin halka arzı için talep toplanmaya başlayacak?	Hangi şirketin halka arzı için 22 Nisan 2024’te talep toplanması planlanmıştı?
+q9	query	17 Nisan 2024'te gram ve ons altın önceki kapanışa göre yükseldi mi?	17 Nisan 2024’te altının gramı da onsu da önceki kapanışın üstüne çıktı mı?
+q10	query	Türkiye 2024'ün üçüncü çeyreğinde bir önceki yılın aynı dönemine göre ne kadar büyüdü?	Temmuz–Eylül 2024 döneminde Türkiye ekonomisi geçen yılın aynı dönemine göre yüzde kaç büyüdü?
+q11	grades	"{""c0"": 2, ""c1"": 2, ""c2"": 2, ""c5"": 2, ""c3"": 2, ""c35"": 2, ""c145"": 1, ""c146"": 1}"	"{""c0"": 2, ""c1"": 2, ""c2"": 2, ""c5"": 2, ""c3"": 2, ""c35"": 2, ""c145"": 1, ""c146"": 2}"
+q11	query	Türkiye'deki TÜFE ve ÜFE verileri veya TCMB'nin faiz politikası üzerine yazılar	Türkiye’de TÜFE, ÜFE veya Merkez Bankasının faiz kararları ve etkileriyle ilgili yazılar
+q12	query	Eylül 2024'te ilk kez yenilenen bir yıllık konut kirasında zam sınırı neye göre hesaplanır?	Eylül 2023’te bir yıllığına ev tuttum. Eylül 2024’te ilk kez sözleşme yenilerken ev sahibinin yapabileceği en yüksek zam neye bağlı?
+q13	query	Ev sahibim oğlunun evlenip daireye taşınacağını söylüyor. Bir yıllık sözleşmemiz bitince bizi çıkarabilir mi?	Ev sahibi, evlenecek oğlu oturacak diye bizi çıkarabilir mi? Bir yıllık kontratımız bitiyor.
+q14	query	1 yılı doldurmadan istifa edersem kıdem tazminatı alır mıyım	işe gireli bir yıl olmadı kendim ayrılırsam kıdem alabilir miyim
+q15	query	Belirsiz süreli sözleşmeyle 4 yıldır çalışan bir işçiyi çıkarırken en az kaç hafta önce haber vermek gerekir?	Süresiz kontratla dört yıldır bizde çalışan birine işten çıkaracağımızı en az kaç hafta önceden söylemeliyiz?
+q17	query	Boşandık, küçük kızımın velayeti bende. Masrafları için eski eşimden her ay para isteyebilir miyim?	Kızım küçük, boşanınca velayeti bana verildi. Babasından masrafları için her ay para isteyebilir miyim?
+q18	query	internetten aldığım montu iade etmek için satıcıya kaç gün içinde haber vermeliyim	internetten mont aldım vazgeçtim kaç gün içinde satıcıya söylemem lazım
+q19	grades	"{""c68"": 2, ""c69"": 1}"	"{""c68"": 2}"
+q19	negatives	"[""c66"", ""c67"", ""c202"", ""c203"", ""c204""]"	"[""c66"", ""c67"", ""c202"", ""c203"", ""c204"", ""c69""]"
+q19	query	Mağazadan aldığım çamaşır makinesi arızalı çıktı. Satıcıdan değişim dışında ne talep edebilirim?	Mağazadan aldığım çamaşır makinesi bozuk çıktı. Yenisini istemiyorum, satıcıdan başka ne isteyebilirim?
+q20	query	Tip 2 şeker hastalığının ilk belirtileri neler?	tip 2 şeker hastası olduğunu insan başta nasıl fark eder
+q21	query	HbA1c diyabet tanı eşiği yüzde kaç	HbA1c yüzde kaçtan itibaren diyabet sayılıyor?
+q22	query	Yetişkinler için önerilen günlük tuz sınırı kaç gram? Tuzu azaltmanın yüksek tansiyona etkisi ne?	Yetişkin biri günde en fazla kaç gram tuz tüketmeli? Daha az tuz yemek yüksek tansiyonu nasıl etkiler?
+q23	query	muayenede büyük tansiyon 14 küçük 9 çıktı yetişkin için yüksek mi	doktor tansiyonumu 14'e 9 ölçtü yetişkin için yüksek mi
+q25	query	grip aşısında öncelikli gruplar	grip aşısında kimlere öncelik veriliyor
+q29	grades	"{""c96"": 2, ""c97"": 1}"	"{""c96"": 2}"
+q29	negatives	"[""c98"", ""c94"", ""c232"", ""c233"", ""c234"", ""c239""]"	"[""c98"", ""c94"", ""c232"", ""c233"", ""c234"", ""c239"", ""c97""]"
+q29	query	Maaş zammı tek başına neden kalıcı bir motivasyon sağlamayabilir?	Maaşa zam gelince iş hevesi neden bir süre sonra sönebiliyor?
+q30	grades	"{""c99"": 2, ""c100"": 1}"	"{""c99"": 2}"
+q30	negatives	"[""c102"", ""c101"", ""c235"", ""c236"", ""c237""]"	"[""c102"", ""c101"", ""c235"", ""c236"", ""c237"", ""c100""]"
+q31	query	Marx'a göre bir fabrika işçisi neden kendi emeğine ve ürettiği mala yabancılaşır?	Marx’a göre fabrikada çalışan biri nasıl oluyor da hem işine hem ürettiği şeye yabancılaşıyor?
+q32	query	D'Hondt yönteminde oylar milletvekili sayılarına nasıl çevrilir?	d’hondt hesabıyla partilerin kaç vekil çıkaracağı nasıl bulunur
+q33	query	Türkiye'de 2022 değişikliğiyle milletvekili seçimlerinde ülke barajı yüzde kaça indi?	2022’de Türkiye’de milletvekili seçimi için ülke barajını yüzde kaça düşürdüler?
+q35	grades	"{""c109"": 2, ""c107"": 1, ""c110"": 1}"	"{""c109"": 2}"
+q35	negatives	"[""c111"", ""c112"", ""c250"", ""c251"", ""c252"", ""c293""]"	"[""c111"", ""c112"", ""c250"", ""c251"", ""c252"", ""c293"", ""c107"", ""c110""]"
+q35	query	Kendi görüşümüzü destekleyen haberleri neden daha inandırıcı buluyoruz?	kendi fikrime uyan haberler neden bana daha doğru geliyor
+q44	query	Vadeli TL hesabıma yatan faizden vergi kesiliyor mu?	TL’yi vadeli hesaba yatırdım. Faiz hesabıma geçerken vergi kesiliyor mu?
+q46	query	Bir yılda mevduatım yüzde 45, fiyatlar yüzde 60 arttı. Paramın alım gücü nasıl değişti?	Bir yılda bankadaki param %45 arttı, fiyatlar da %60 yükseldi. Alım gücüm ne kadar değişti?
+q47	query	kredi kartının asgarisini son ödeme tarihine kadar yatırmazsam ne olur	son gün geçerse ve kartın asgarisini bile ödememişsem ne olur
+c2	text	TCMB'nin faiz artırımı piyasalarda olumlu karşılandı. Analistler, sıkı para politikasının enflasyon beklentilerini düşüreceğini öngörüyor.	TCMB'nin faiz artırımı piyasalarda olumlu karşılandı. Analistler, enflasyon beklentileri gerilerse işletmelerin satış fiyatlarına daha düşük zam yapabileceğini belirtiyor.
+c7	text	Örnek şirket bülteni — Gediz Bankası hisseleri 22 Nisan 2024'te yüzde 5,2 değer kazandı. Bankanın açıkladığı güçlü bilanço yatırımcılar tarafından olumlu karşılandı; öz kaynak kârlılığı yüzde 18'e yükseldi.	Örnek şirket bülteni — Gediz Bankası 22 Nisan 2024’te hisse başına 2 TL temettü dağıtacağını duyurdu. Bankanın hisseleri günü yüzde 5,2 artışla kapattı.
+c10	text	Teknik analizde direnç seviyesi 8.500'de görülüyor. Bu seviye aşılırsa BIST 100'ün 9.000'e doğru yükseliş potansiyeli var. RSI göstergesi 65 seviyesinde.	Örnek piyasa bülteni, 16 Nisan 2024 — BIST 100 endeksi günü yüzde 0,6 düşüşle 8.220 puandan kapattı. Teknik analizde bir sonraki direnç 8.500 puanda görülüyor.
+c17	text	Tüketici kredisi faizleri yüzde 40 seviyesini aştı. Bireysel ihtiyaç kredisi talepleri düşüş gösteriyor. Bankalar riskli kredilerde teminat istiyor.	Örnek kredi bülteni — 2024’ün ikinci çeyreğinde konut kredilerinde ortalama yıllık faiz 100 baz puan gerileyerek yüzde 35 oldu. Tüketici kredilerine talep arttı.
+c22	text	Döviz tevdiat hesaplarında tutulan toplam miktar 280 milyar dolara yaklaştı. Vatandaşlar dolarizasyon eğilimi gösteriyor.	Örnek piyasa bülteni, 18 Nisan 2024 — Dolar/TL kuru yüzde 0,3 düşüşle 32,40’a indi. Bankalardaki döviz mevduatı 280 milyar dolara yaklaştı.
+c27	text	Şirket tahvilleri piyasasında ihraç hacmi arttı. A+ notu olan şirketler yatırımcılar tarafından tercih ediliyor. Getiri oranları yüzde 30-35 arasında.	Örnek şirket bülteni — Yelken Lojistik’in halka arzında talep toplama 17 Nisan 2024’te başlayacak. Şirket, elde ettiği gelirle tahvil borcunun bir kısmını kapatmayı planlıyor.
+c29	text	Tahvil piyasasında vade uzadıkça getiri yükseliyor. 5 yıllık tahvil faizi yüzde 27 iken, 10 yıllık tahvilin faizi yüzde 29 seviyesinde.	Örnek ihale bülteni — Hazine 16 Nisan 2024’teki 10 yıllık tahvil ihalesinde 12 milyar TL borçlandı. Bileşik faiz yüzde 29 oldu.
+c34	text	Bütçe açığı hedefin üzerinde seyrediyor. Hazine, yıl sonu hedefini revize edebilir. Vergi gelirleri beklentilerin altında kaldı.	Örnek ekonomi bülteni — Türkiye’nin Ağustos 2024’teki cari açığı 3,8 milyar dolar oldu. Aynı ay bütçe açığı da tahminleri aştı.
+c35	text	Politika faizindeki artışın etkisini manavdaki domatesin fiyatında aynı gün görmeyebilirsiniz. Etki zincirleme ilerler: politika faizi yükselince bankalar kredi ve mevduat faizlerini yukarı çekebilir, borçla alınan konut, otomobil ve beyaz eşyaya talep azalabilir ve tasarruf etmek daha cazip hâle gelebilir. Kur artışı yavaşlarsa ithal ürünlerdeki maliyet baskısı da hafifleyebilir. Bu etkilerin enflasyonu yavaşlatması zaman alır.	TCMB’nin politika faizindeki artışın etkisini manavdaki domatesin fiyatında aynı gün görmeyebilirsiniz. Etki zincirleme ilerler: politika faizi yükselince bankalar kredi ve mevduat faizlerini yukarı çekebilir, borçla alınan konut, otomobil ve beyaz eşyaya talep azalabilir ve tasarruf etmek daha cazip hâle gelebilir. Kur artışı yavaşlarsa ithal ürünlerdeki maliyet baskısı da hafifleyebilir. Bu etkilerin enflasyonu yavaşlatması zaman alır.
+c41	text	Hesap basit aslında. Mevduatın bir yılda yüzde 45 artarken fiyatlar yüzde 60 artarsa alım gücün azalır. Getiri, enflasyonun 15 puan gerisinde. Reel getiriyi (1,45 / 1,60) − 1 formülüyle hesaplarsan yaklaşık yüzde 9,4 kaybettiğini görürsün. Bu duruma negatif reel faiz deniyor. Bir yıl sonra hesabında daha çok lira olur ama o parayla bugünkünden daha az şey alırsın.	Hesaptaki tutar artarken alım gücü düşebilir. Örneğin yıl başında 100 liraya aldığın ürünler yıl sonunda 160 lira tutuyor. Bankadaki 100 liran ise 145 liraya çıkmış. Başlangıçtaki sepetin ancak 145/160 kadarını alabiliyorsun. Bu da alım gücünde yaklaşık yüzde 9,4 kayıp demek.
+c175	text	Altının onsu Eylül 2011'de 1.900 doların üzerine çıkarak o güne kadarki en yüksek seviyesini gördü. Avrupa borç krizi ve ABD'nin kredi notunun düşürülmesi güvenli liman talebini artırmıştı. Sonraki yıllarda ise ABD ekonomisinin toparlanması ve Fed'in parasal genişlemeyi sonlandırma sinyalleriyle fiyatlar geriledi; ons 2015'in sonunda 1.050 dolar civarına kadar indi.	Örnek piyasa bülteni, 18 Nisan 2024 — Ons altın önceki kapanıştaki 2.050 dolardan 2.043 dolara indi. Gram altın da 1.850 TL’den 1.840 TL’ye geriledi.
+c177	text	Almanya'da sanayi üretimi Ekim ayında beklentilerin aksine aylık bazda yüzde 1 geriledi. Otomotiv ve kimya sektörlerindeki zayıflık düşüşte belirleyici oldu. Ekonomistler, Avrupa'nın en büyük ekonomisinde imalat sanayisinin yüksek enerji maliyetleri ve zayıf dış talep nedeniyle bir süre daha baskı altında kalacağını düşünüyor.	Örnek ekonomi bülteni — Türkiye ekonomisi 2024’ün ikinci çeyreğinde geçen yılın aynı dönemine göre yüzde 3,2 büyüdü. Sanayi üretimindeki artışta otomotiv sektörü öne çıktı.
+tf9	positive	Firma paylarını halka satışa sunuyor.	Firmanın payları halka sunuluyor.
+tg3	positive	Akşam yemeği olarak pizza yedik.	Akşam yemekte pizza yedik.
+tg12	positive	Yapay zekâ alanında hızlı bir teknolojik ilerleme yaşanıyor.	Yapay zekâ teknolojisinde hızlı ilerlemeler oluyor.
+tf70	anchor	Büyük aracı kurum, kendisinden küçük olan rakibini satın aldı.	İki aracı kurumdan daha büyük olanı diğerini satın aldı.
+tf70	negative	Küçük aracı kurum büyük rakibini satın aldı.	İki aracı kurumdan küçüğü büyüğünü satın aldı.
+tf70	positive	Büyük aracı kurum küçük rakibini satın aldı.	İki aracı kurumdan büyüğü küçüğünü satın aldı.
+tf72	anchor	Eski genel müdürün şirketi 3 milyon lira dolandırdığı ortaya çıktı.	Sonradan anlaşıldı ki eski genel müdür şirketi 3 milyon lira dolandırmış.
+tf72	negative	Eski genel müdürün şirket tarafından 3 milyon lira dolandırıldığı ortaya çıktı.	Eski genel müdürün şirket tarafından 3 milyon lira dolandırıldığı sonradan ortaya çıktı.
+tf72	positive	Şirketin eski genel müdür tarafından 3 milyon lira dolandırıldığı ortaya çıktı.	Şirketin eski genel müdür tarafından 3 milyon lira dolandırıldığı sonradan ortaya çıktı.
+tf113	positive	Komşumdan bahçemize sarkan ağaç dallarını kesmesini isteme hakkım var mı?	Bahçemize sarkan ağaç dallarını budamasını komşumdan isteme hakkım var mı?
+tf119	positive	Gözaltında tutulabileceği süre bittiği için şüpheli salıverildi.	Gözaltı süresi bittiğinde şüpheli salıverildi.
+tf120	positive	Yeterli kanıt bulunamadığı için sanık aklandı.	Mahkeme, kanıtları yetersiz bulduğu için sanığın beraatine karar verdi.
+tf126	positive	Grip yüzünden iki gündür işe gidemiyorum.	Gribe yakalandım, iki gündür işe gidemiyorum.
+tf127	positive	Doktorum önerdiği için hamile kaldığımdan beri folik asit alıyorum.	Gebeliğimin başından bu yana doktorumun tavsiye ettiği folik asidi alıyorum.
+tf128	positive	Fırçalama sırasında diş etimden kan geliyor.	Dişlerimi fırçaladığım sırada diş etlerimden kan geliyor.
+tf136	positive	Hastanedeki yatakların onda dokuzundan fazlası şu an dolu.	Hastanede dolu yatakların oranı onda dokuzun üzerine çıktı.
+tf139	positive	Toroslardaki bir köyde düğünlerin nasıl yapıldığını antropologlar araştırdı.	Antropologlar Toroslardaki bir köyün düğün âdetlerini araştırdı.
+tf146	positive	Kırsaldan kentlere göçle birlikte büyük şehirlerde gecekondu yapımı hız kazandı.	Köyden kente göç büyük şehirlerde gecekonduların daha hızlı inşa edilmesine yol açtı.
+tf148	positive	Ekonominin sarsıldığı dönemlerde daha çok çift evliliğini bitiriyor.	Ekonomik kriz dönemlerinde daha çok çiftin evliliğini bitirdiği gözleniyor.
+tf152	positive	Twitter, Facebook gibi platformlar siyasi kamplar arasındaki ayrışmayı keskinleştiriyor.	Sosyal medyanın etkisiyle siyasi kamplar arasındaki ayrışma keskinleşiyor.
+m0	contrast	null	Maaşın bugün yattı.
+m0	modified	Bankadaki mevduatımı vadesinden önce çektim.	Benim maaşım bugün yattı.
+m0	original	Bankadaki mevduatı vadesinden önce çektim.	Maaşım bugün yattı.
+m1	contrast	null	Bankadan sizin kredinizin onaylandığı haberi geldi.
+m1	modified	Bankanın onayladığı kredim hesaba yarın yatacak.	Bankadan bizim kredimizin onaylandığı haberi geldi.
+m1	original	Bankanın onayladığı kredi hesaba yarın yatacak.	Bankadan kredimizin onaylandığı haberi geldi.
+m2	category	çoğul	çoğul_uyumu
+m2	contrast	null	Şirketin ortakları toplantıya katılacak.
+m2	modified	Şirketin hisseleri bugün borsada değer kazandı.	Şirketin ortakları toplantıya katıldılar.
+m2	original	Şirketin hissesi bugün borsada değer kazandı.	Şirketin ortakları toplantıya katıldı.
+m3	category	çoğul	çoğul_uyumu
+m3	contrast	null	Tahvil alan yatırımcılar bankaya gidecekler.
+m3	modified	Hazine bu ay yeni tahviller ihraç edecek.	Tahvil alan yatırımcılar bankaya gitti.
+m3	original	Hazine bu ay yeni tahvil ihraç edecek.	Tahvil alan yatırımcılar bankaya gittiler.
+m4	category	hal_eki	zarf_fiil
+m4	contrast	null	Borcu bankaya gitmeden ödedim.
+m4	modified	Kredi kartı borcumu bankanın şubesinde ödedim.	Borcu bankaya gidip ödedim.
+m4	original	Kredi kartı borcumu bankanın şubesinden ödedim.	Borcu bankaya giderek ödedim.
+m5	contrast	null	Geçen yıl borsa dışında para kazandım.
+m5	modified	Bu yıl borsadan epey para kazandım.	Geçen yıl borsadan para kazandım.
+m5	original	Bu yıl borsada epey para kazandım.	Geçen yıl borsada para kazandım.
+m6	category	ilgi	tamlama
+m6	contrast	null	Deflasyonun seyrini izliyoruz.
+m6	modified	Merkez Bankası enflasyonun seyrini yakından izliyor.	Enflasyonun seyrini izliyoruz.
+m6	original	Merkez Bankası enflasyon seyrini yakından izliyor.	Enflasyon seyrini izliyoruz.
+m7	contrast	null	Ekonomistler büyüme hedefini tartışıyor.
+m7	modified	Ekonomistler büyümenin kalitesini sorgulamaya başladı.	Ekonomistler büyümenin hızını tartışıyor.
+m7	original	Ekonomistler büyüme kalitesini sorgulamaya başladı.	Ekonomistler büyüme hızını tartışıyor.
+m8	category	karmaşık	tamlama
+m8	contrast	null	Şirket tahvillerinin değeri düştü.
+m8	modified	Şirketin hissesinin fiyatı bugün sert düştü.	Şirketin hisselerinin değeri düştü.
+m8	original	Şirketin hisse fiyatı bugün sert düştü.	Şirket hisselerinin değeri düştü.
+m9	category	karmaşık	ilgi
+m9	contrast	null	Merkez Bankası kararları piyasaları rahatlattı.
+m10	category	çoğul	çoğul_uyumu
+m10	contrast	null	Tanıklar duruşmada ifadelerini okumadılar.
+m10	modified	Dünkü duruşmada tanık ifadeleri tutanağa geçirildi, karar ise ertelendi.	Tanıklar duruşmada ifadelerini okudu.
+m10	original	Dünkü duruşmada tanık ifadesi tutanağa geçirildi, karar ise ertelendi.	Tanıklar duruşmada ifadelerini okudular.
+m11	category	çoğul	çoğul_uyumu
+m11	contrast	null	Hemşireler hastayı sabah ziyaret etmediler.
+m11	modified	Hastanın tahlil sonuçları yarın öğleden sonra çıkacak.	Hemşireler hastayı sabah ziyaret etti.
+m11	original	Hastanın tahlil sonucu yarın öğleden sonra çıkacak.	Hemşireler hastayı sabah ziyaret ettiler.
+m12	category	çoğul	çoğul_uyumu
+m12	contrast	null	Görüştüğümüz aileler Konya’ya yerleşmeyecekler.
+m12	modified	Saha çalışmasında görüştüğümüz göçmen aileler Konya'ya yerleşmiş.	Görüştüğümüz aileler Konya’ya yerleşti.
+m12	original	Saha çalışmasında görüştüğümüz göçmen aile Konya'ya yerleşmiş.	Görüştüğümüz aileler Konya’ya yerleştiler.
+m13	category	çoğul	çoğul_uyumu
+m13	contrast	null	Yolcular iskelede vapuru beklemedi.
+m13	modified	Yoğun kar yağışı yüzünden sabahki vapur seferleri iptal edildi.	Yolcular iskelede vapuru beklediler.
+m13	original	Yoğun kar yağışı yüzünden sabahki vapur seferi iptal edildi.	Yolcular iskelede vapuru bekledi.
+m14	contrast	null	Dosyanı teslim aldım.
+m14	modified	Dava dosyamı yarın öğleden önce adliyeden alacağım.	Kendi dosyamı teslim aldım.
+m14	original	Dava dosyasını yarın öğleden önce adliyeden alacağım.	Dosyamı teslim aldım.
+m15	contrast	null	Senin ilacın eczanede kalmış.
+m15	modified	Tansiyon ilacım eczanede kalmış, yarın gidip alacağım.	İlacım eczanede kalmış.
+m15	original	Tansiyon ilacı eczanede kalmış, yarın gidip alacağım.	Benim ilacım eczanede kalmış.
+m16	contrast	null	Senin tezlerin göçle ilgili.
+m16	modified	Yüksek lisans tezim kuşaklar arası değer değişimini inceliyor.	Tezin göçle ilgili.
+m16	original	Yüksek lisans tezi kuşaklar arası değer değişimini inceliyor.	Senin tezin göçle ilgili.
+m17	contrast	null	Sizin arabanızın ön lastiği patladı.
+m17	modified	Arabamın lastiği şehir dışına çıkarken yolda patladı.	Bizim arabamızın ön lastiği patladı.
+m17	original	Arabanın lastiği şehir dışına çıkarken yolda patladı.	Arabamızın ön lastiği patladı.
+m18	contrast	null	Duruşmada iki avukat da söz aldı.
+m18	modified	Avukat dün mahkemeye dilekçeyi sundu ve ek süre istedi.	Duruşmada iki avukatın biri söz aldı.
+m18	original	Avukat dün mahkemeye dilekçe sundu ve ek süre istedi.	Duruşmada iki avukattan biri söz aldı.
+m19	category	hal_eki	karşılaştırma
+m19	contrast	null	Bu kış geçen yazdan daha fazla vaka görüldü.
+m19	modified	Bu yıl geçen yıla göre daha fazla grip vakası görüldü.	Bu kış geçen kışa göre daha fazla vaka görüldü.
+m19	original	Bu yıl geçen yıldan daha fazla grip vakası görüldü.	Bu kış geçen kıştan daha fazla vaka görüldü.
+m20	contrast	null	Katılımcılardan biri soruları boş bıraktı.
+m20	modified	Katılımcıların bazıları demografik soruları boş bıraktı.	Katılımcıların bir kısmı soruları boş bıraktı.
+m20	original	Katılımcılardan bazıları demografik soruları boş bıraktı.	Katılımcılardan bazıları soruları boş bıraktı.
+m21	contrast	null	Annemle akşam yüz yüze konuştuk.
+m21	modified	Annemle akşam telefonla uzun uzun konuştuk.	Annemle akşam telefonla konuştuk.
+m21	original	Annemle akşam telefonda uzun uzun konuştuk.	Annemle akşam telefonda konuştuk.
+m22	contrast	null	Mahkeme kararları dün açıklandı.
+m22	modified	Mahkemenin kararı geçen hafta taraflara tebliğ edildi.	Mahkemenin kararı dün açıklandı.
+m22	original	Mahkeme kararı geçen hafta taraflara tebliğ edildi.	Mahkeme kararı dün açıklandı.
+m23	contrast	null	Hastane girişinde sigara içmek yasak.
+m23	modified	Geçen aydan beri hastanenin bahçesinde de sigara içmek yasak.	Hastanenin bahçesinde sigara içmek yasak.
+m23	original	Geçen aydan beri hastane bahçesinde de sigara içmek yasak.	Hastane bahçesinde sigara içmek yasak.
+m24	contrast	null	Çamlıbel'in nüfusu son on yılda azaldı.
+m24	modified	Çamlıköy'ün nüfusu son yirmi yılda yarı yarıya azaldı.	Çamlıköy nüfusu son on yılda azaldı.
+m24	original	Çamlıköy nüfusu son yirmi yılda yarı yarıya azaldı.	Çamlıköy'ün nüfusu son on yılda azaldı.
+m25	contrast	null	Apartmanın kapıları gece kilitleniyor.
+m25	modified	Apartmanın kapısı gece yarısından sonra kilitleniyor.	Apartman kapısı gece kilitleniyor.
+m25	original	Apartman kapısı gece yarısından sonra kilitleniyor.	Apartmanın kapısı gece kilitleniyor.
+m26	contrast	null	Bu mağaza her pazar onda açılırdı.
+m26	modified	Bu mağaza her pazar sabah onda açılıyor.	Bu mağaza her pazar onda açılıyor.
+m26	original	Bu mağaza her pazar sabah onda açılır.	Bu mağaza her pazar onda açılır.
+m27	contrast	null	Avukatımdan öğrendim, duruşma 14 Mayıs'a ertelendi.
+m28	contrast	null	Kliniğimizde her kış grip vakaları artıyordu.
+m28	modified	Kliniğimizde her kış grip vakaları artıyor.	Kliniğimizde her kış grip vakaları artar.
+m28	original	Kliniğimizde her kış grip vakaları artar.	Kliniğimizde her kış grip vakaları artıyor.
+m29	contrast	null	Bu köyde aileler her yaz yaylaya çıkardı.
+m29	modified	Kente göç eden ailelerde çocuk sayısı bir iki kuşak içinde düşüyor.	Bu köyde aileler her yaz yaylaya çıkıyor.
+m29	original	Kente göç eden ailelerde çocuk sayısı bir iki kuşak içinde düşer.	Bu köyde aileler her yaz yaylaya çıkar.
+m30	contrast	null	Bu perşembe faiz kararı açıklanmayacak.
+m30	modified	Bu perşembe PPK toplantısının ardından faiz kararı saat 14.00'te açıklanacak.	Bu perşembe faiz kararı açıklanıyor.
+m30	original	Bu perşembe PPK toplantısının ardından faiz kararı saat 14.00'te açıklanıyor.	Bu perşembe faiz kararı açıklanacak.
+m31	contrast	null	Kira artışında yasal bir üst sınır var mıydı?
+m32	contrast	null	Bu ilacın aç karnına alınması gerekli miydi?
+m32	modified	Doktorun yazdığı ilacı aç karnına almalı mıyım?	Bu ilacın aç karnına alınması gerekli midir?
+m32	original	Doktorun yazdığı ilacı aç karnına mı almalıyım?	Bu ilacın aç karnına alınması gerekli mi?
+m33	contrast	null	Vade sonunda ödeme yapılır mıydı?
+m33	modified	Vadeli hesabı erken bozarsam faizin tamamı yanar mı?	Vade sonunda ödeme yapılır mı?
+m33	original	Vadeli hesabı erken bozarsam faizin tamamı mı yanar?	Vade sonunda ödeme yapılır mıdır?
+m34	contrast	null	İç göç kira artışını hızlandırıyor muydu?
+m34	modified	İç göç büyükşehirlerdeki kira artışını hızlandırıyor mudur?	İç göç kira artışını hızlandırıyor mudur?
+m34	original	İç göç büyükşehirlerdeki kira artışını hızlandırıyor mu?	İç göç kira artışını hızlandırıyor mu?
+m35	contrast	null	Tren seferleri düzenli miydi?
+m35	modified	Yarınki tren seferleri iptal edildi mi?	Tren seferleri düzenli midir?
+m35	original	Yarınki tren seferleri iptal mi edildi?	Tren seferleri düzenli mi?
+m36	category	karmaşık	tamlama
+m36	contrast	null	Sözleşmedeki maddeler geçen ay değiştirildi.
+m36	modified	Sözleşmedeki madde iki tarafın onayıyla geçen ay değiştirildi.	Sözleşme maddesi geçen ay değiştirildi.
+m36	original	Sözleşme maddesi iki tarafın onayıyla geçen ay değiştirildi.	Sözleşmedeki madde geçen ay değiştirildi.
+m37	category	karmaşık	tamlama
+m37	contrast	null	Hastanelerdeki doluluk oranı arttı.
+m37	modified	Kış aylarında yoğun bakım ünitesindeki doluluk oranı yüzde 92'ye çıktı.	Hastanenin doluluk oranı arttı.
+m37	original	Kış aylarında yoğun bakım ünitesinin doluluk oranı yüzde 92'ye çıktı.	Hastanedeki doluluk oranı arttı.
+m38	category	karmaşık	tamlama
+m38	contrast	null	Kadınların istihdam süresi son on yılda arttı.
+m38	modified	Kadınların istihdam oranı son on yılda arttı ama hâlâ OECD ortalamasının altında.	Kadın istihdam oranı son on yılda arttı.
+m38	original	Kadın istihdam oranı son on yılda arttı ama hâlâ OECD ortalamasının altında.	Kadınların istihdam oranı son on yılda arttı.
+m39	category	karmaşık	tamlama
+m39	contrast	null	Bayram dönüşü otoyollardaki trafik akşam yoğunlaştı.
+m39	modified	Bayram dönüşü otoyoldaki trafik akşam saatlerinde yoğunlaştı.	Bayram dönüşü otoyol trafiği akşam yoğunlaştı.
+m39	original	Bayram dönüşü otoyol trafiği akşam saatlerinde yoğunlaştı.	Bayram dönüşü otoyoldaki trafik akşam yoğunlaştı.
+n0	rewrite1	null	Kredi çekmek bence mantıklı.
+n0	rewrite2	null	Kredi çekmek bence mantıksız.
+n0	sentence1	Kredi çekmek mantıklı bir karar.	Kredi çekmek bence akıllıca.
+n0	sentence2	Kredi çekmek mantıklı bir karar değil.	Kredi çekmek bence akılsızca.
+n0	type	değil	zıt_kelime
+n1	rewrite1	null	Borsa İstanbul'da ana endeks bugün arttı.
+n1	rewrite2	null	Borsa İstanbul'da ana endeks bugün artmadı.
+n2	rewrite1	null	Faiz oranları geriledi.
+n2	rewrite2	null	Faiz oranları gerilemedi.
+n3	rewrite1	null	Bu yatırım kazanç getiriyor.
+n3	rewrite2	null	Bu yatırım kayıp getiriyor.
+n3	sentence1	Bu yatırım kârlı.	Bu yatırım kâr getiriyor.
+n3	sentence2	Bu yatırım kârlı değil.	Bu yatırım zarar getiriyor.
+n3	type	değil	zıt_kelime
+n4	rewrite1	null	Yıllık enflasyon eylülde arttı.
+n4	rewrite2	null	Yıllık enflasyon eylülde geriledi.
+n5	rewrite1	null	Dolar bu hafta TL karşısında yükseldi.
+n5	rewrite2	null	Dolar bu hafta TL karşısında düştü.
+n6	rewrite1	null	Borsa bu yıl yatırımcısına kâr sağladı.
+n6	rewrite2	null	Borsa bu yıl yatırımcısına zarar ettirdi.
+n7	rewrite1	null	Bankalar konut kredisi faizini bu ay yükseltti.
+n7	rewrite2	null	Bankalar konut kredisi faizini bu ay düşürdü.
+n8	rewrite1	null	Enflasyon yükseldi ve ekonomik büyüme devam etti.
+n8	rewrite2	null	Enflasyon yükseldi ve ekonomik büyüme sona erdi.
+n8	sentence1	Enflasyon arttı ve ekonomik büyüme sürdü.	Enflasyon yükseldi ve ekonomik büyüme sürdü.
+n8	sentence2	Enflasyon arttı ve ekonomik büyüme durdu.	Enflasyon yükseldi ve ekonomik büyüme durdu.
+n9	rewrite1	null	Veriler açıklandıktan sonra borsa değer kazandı.
+n9	rewrite2	null	Veriler açıklandıktan sonra borsa değer kaybetti.
+n10	rewrite1	null	Mahkeme tazminat talebini kabul etti.
+n10	rewrite2	null	Mahkeme tazminat talebini kabul etmedi.
+n10	sentence1	Mahkeme, davacının manevi tazminat talebini kabul etti.	Mahkeme tazminat talebini onayladı.
+n10	sentence2	Mahkeme, davacının manevi tazminat talebini kabul etmedi.	Mahkeme tazminat talebini onaylamadı.
+n11	rewrite1	null	Yeni tedavi yöntemi hastanın ağrısını hafifletti.
+n11	rewrite2	null	Yeni tedavi yöntemi hastanın ağrısını hafifletmedi.
+n12	rewrite1	null	Bu bulguların herkese genellenmesi olanaklı.
+n12	rewrite2	null	Bu bulguların herkese genellenmesi imkânsız.
+n12	sentence1	Bu araştırmanın bulguları tüm topluma genellenebilir.	Bu bulguların herkese genellenmesi mümkün.
+n12	sentence2	Bu araştırmanın bulguları tüm topluma genellenemez.	Bu bulguların herkese genellenmesi mümkün değil.
+n12	type	olumsuzluk_eki	değil
+n13	rewrite1	null	Valiliğin açıklamasına göre yarın okullar eğitime devam edecek.
+n13	rewrite2	null	Valiliğin açıklamasına göre yarın okullar tatil olacak.
+n13	sentence1	Valilik, okulların yarın tatil edileceğini açıkladı.	Valiliğin açıklamasına göre yarın okullar açık.
+n13	sentence2	Valilik, okulların yarın tatil edilmeyeceğini açıkladı.	Valiliğin açıklamasına göre yarın okullar kapalı.
+n13	type	olumsuzluk_eki	zıt_kelime
+n14	rewrite1	null	Sözleşmeye göre kiracının yazılı onayı zorunlu.
+n14	rewrite2	null	Sözleşmeye göre kiracının yazılı onayı gerekmiyor.
+n14	sentence1	Bu sözleşmeye göre kira artışı için kiracının yazılı onayı gerekli.	Sözleşmeye göre kiracının yazılı onayı gerekli.
+n14	sentence2	Bu sözleşmeye göre kira artışı için kiracının yazılı onayı gerekli değil.	Sözleşmeye göre kiracının yazılı onayı gerekli değil.
+n15	rewrite1	null	Doktora göre hastanın ağrısı çok fazla.
+n15	rewrite2	null	Doktora göre hastanın ağrısı çok az.
+n15	sentence1	Doktora göre hastanın böbrek fonksiyonlarındaki bozulma ciddi.	Doktora göre hastanın ağrısı şiddetli.
+n15	sentence2	Doktora göre hastanın böbrek fonksiyonlarındaki bozulma ciddi değil.	Doktora göre hastanın ağrısı hafif.
+n15	type	değil	zıt_kelime
+n16	rewrite1	null	Anket için seçilen örneklem yeterli büyüklükte.
+n16	rewrite2	null	Anket için seçilen örneklem yetersiz büyüklükte.
+n16	sentence1	Anketin örneklemi ülke nüfusunu temsil edecek kadar geniş.	Anket için seçilen örneklem yeterince büyük.
+n16	sentence2	Anketin örneklemi ülke nüfusunu temsil edecek kadar geniş değil.	Anket için seçilen örneklem fazla küçük.
+n16	type	değil	zıt_kelime
+n17	rewrite1	null	Kütüphane hafta sonları hizmet veriyor.
+n17	rewrite2	null	Kütüphane hafta sonları hizmet vermiyor.
+n17	sentence1	Yeni açılan kütüphane hafta sonları ziyaretçilere açık.	Kütüphane hafta sonları açık.
+n17	sentence2	Yeni açılan kütüphane hafta sonları ziyaretçilere açık değil.	Kütüphane hafta sonları kapalı.
+n17	type	değil	zıt_kelime
+n18	rewrite1	null	Bu kira sözleşmesinde ceza şartı var.
+n18	rewrite2	null	Bu kira sözleşmesinde ceza şartı yok.
+n18	sentence1	Bu kira sözleşmesinde erken tahliye hâlinde ceza şartı var.	Bu kira sözleşmesinde ceza şartı bulunuyor.
+n18	sentence2	Bu kira sözleşmesinde erken tahliye hâlinde ceza şartı yok.	Bu kira sözleşmesinde ceza şartı bulunmuyor.
+n18	type	yok	olumsuzluk_eki
+n19	rewrite1	null	Avukata göre sanığın adli sicil kaydı bulunuyor.
+n19	rewrite2	null	Avukata göre sanığın adli sicil kaydı bulunmuyor.
+n19	sentence1	Avukatın söylediğine göre sanığın adli sicil kaydı var.	Avukata göre sanığın adli sicil kaydı var.
+n19	sentence2	Avukatın söylediğine göre sanığın adli sicil kaydı yok.	Avukata göre sanığın adli sicil kaydı yok.
+n20	rewrite1	null	Epikrizde hastanın penisiline alerjisi bulunduğu yazıyor.
+n20	rewrite2	null	Epikrizde hastanın penisiline alerjisi bulunmadığı yazıyor.
+n20	sentence1	Epikrize “Hastanın penisiline alerjisi var” diye not düşülmüş.	Epikrizde hastanın penisiline alerjisi olduğu yazıyor.
+n20	sentence2	Epikrize “Hastanın penisiline alerjisi yok” diye not düşülmüş.	Epikrizde hastanın penisiline alerjisi olmadığı yazıyor.
+n20	type	yok	olumsuzluk_eki
+n21	rewrite1	null	Çalışmada iki grup arasında anlamlı fark bulundu.
+n21	rewrite2	null	Çalışmada iki grup arasında anlamlı fark bulunmadı.
+n21	sentence1	Araştırmada kadın ve erkek katılımcıların yanıtları arasında anlamlı bir fark var.	Çalışmada iki grup arasında anlamlı fark saptandı.
+n21	sentence2	Araştırmada kadın ve erkek katılımcıların yanıtları arasında anlamlı bir fark yok.	Çalışmada iki grup arasında anlamlı fark saptanmadı.
+n21	type	yok	olumsuzluk_eki
+n22	rewrite1	null	Akşamki Ankara treninde boş koltuk mevcut.
+n22	rewrite2	null	Akşamki Ankara treninde boş koltuk bulunmuyor.
+n23	rewrite1	null	Gece ikide ilçede açık eczane var.
+n23	rewrite2	null	Gece ikide ilçede açık eczane yok.
+n23	sentence1	Gece ikide ilçede açık eczane var, nöbetçi listesine baktım.	Gece ikide ilçede açık eczane bulunuyor.
+n23	sentence2	Gece ikide ilçede açık eczane yok, nöbetçi listesine baktım.	Gece ikide ilçede açık eczane bulunmuyor.
+n23	type	yok	olumsuzluk_eki
+n24	rewrite1	null	Bu ilacın yan etkisi olmadığı iddia edilemez.
+n24	rewrite2	null	Bu ilacın yan etkisi olmadığı iddia edilebilir.
+n24	sentence1	Bu ilacın hiç yan etkisi olmadığı söylenemez.	Bu ilacın yan etkisi olmadığı söylenemez.
+n24	sentence2	Bu ilacın hiç yan etkisi olmadığı söylenebilir.	Bu ilacın yan etkisi olmadığı söylenebilir.
+n25	rewrite1	null	Delillere göre sanık masum değil.
+n25	rewrite2	null	Delillere göre sanık masum.
+n25	sentence1	Duruşmadaki deliller incelendiğinde sanığın suçsuz olmadığı anlaşıldı.	Delillere göre sanık suçsuz değil.
+n25	sentence2	Duruşmadaki deliller incelendiğinde sanığın suçsuz olduğu anlaşıldı.	Delillere göre sanık suçsuz.
+n26	rewrite1	null	Şirketin borçlarını ödeyememe ihtimali yok sayılamaz.
+n26	rewrite2	null	Şirketin borçlarını ödeyememe ihtimali yok sayılabilir.
+n27	rewrite1	null	Uzmanlara göre bu iddia dayanaksız.
+n27	rewrite2	null	Uzmanlara göre bu iddia bir temele dayanıyor.
+n27	sentence1	Uzmanlara göre gençlerin siyasete ilgisiz olduğu iddiası temelsiz değil.	Uzmanlara göre bu iddia temelsiz.
+n27	sentence2	Uzmanlara göre gençlerin siyasete ilgisiz olduğu iddiası temelsiz.	Uzmanlara göre bu iddia temelsiz değil.
+n28	rewrite1	null	Belediye, mahalle sakinlerinin itirazını geri çevirmedi.
+n28	rewrite2	null	Belediye, mahalle sakinlerinin itirazını geri çevirdi.
+n29	rewrite1	null	Davada beraat eden sanık bulunmuyor.
+n29	rewrite2	null	Davada beraat eden sanık bulunuyor.
+n29	sentence1	Yolsuzluk davasında yargılanan sanıkların hepsi beraat etti.	Davada beraat eden sanık yok.
+n29	sentence2	Yolsuzluk davasında yargılanan sanıkların hiçbiri beraat etmedi.	Davada beraat eden sanık var.
+n29	type	niceleyici	yok
+n30	rewrite1	null	Yasa teklifini destekleyen vekil sayısı oldukça düşük.
+n30	rewrite2	null	Yasa teklifini destekleyen vekil sayısı oldukça yüksek.
+n30	sentence1	Kanun teklifine bütün milletvekilleri olumlu oy verdi.	Yasa teklifini destekleyen vekil sayısı çok az.
+n30	sentence2	Kanun teklifine hiçbir milletvekili olumlu oy vermedi.	Yasa teklifini destekleyen vekil sayısı çok fazla.
+n31	rewrite1	null	Çalışmada ateşi düşen hastaların oranı oldukça fazla.
+n31	rewrite2	null	Çalışmada ateşi düşen hastaların oranı oldukça az.
+n31	sentence1	Klinik çalışmaya katılan hastaların tamamında ateş düştü.	Çalışmada ateşi düşen hastaların oranı çok yüksek.
+n31	sentence2	Klinik çalışmaya katılan hastaların hiçbirinde ateş düşmedi.	Çalışmada ateşi düşen hastaların oranı çok düşük.
+n32	rewrite1	null	Yeni müfredatı öğretmenlerin büyük bölümü destekliyor.
+n32	rewrite2	null	Yeni müfredatı öğretmenlerin küçük bir bölümü destekliyor.
+n32	sentence1	Görüşülen öğretmenlerin hepsi yeni müfredatı destekliyor.	Yeni müfredatı öğretmenlerin çoğu destekliyor.
+n32	sentence2	Görüşülen öğretmenlerin hiçbiri yeni müfredatı desteklemiyor.	Yeni müfredatı öğretmenlerin çok azı destekliyor.
+n33	rewrite1	null	Otobüs her zaman tam saatinde kalkar.
+n33	rewrite2	null	Otobüs çok seyrek tam saatinde kalkar.
+n33	sentence1	Bu otobüs her zaman tam saatinde kalkar.	Otobüs daima tam saatinde kalkar.
+n33	sentence2	Bu otobüs hiçbir zaman tam saatinde kalkmaz.	Otobüs nadiren tam saatinde kalkar.
+n34	rewrite1	null	Mahallede yeni park projesinden memnun olanların sayısı oldukça yüksek.
+n34	rewrite2	null	Mahallede yeni park projesinden memnun olanların sayısı oldukça düşük.
+n34	sentence1	Mahallede herkes yeni park projesinden memnun.	Mahallede yeni park projesinden memnun olanların sayısı çok fazla.
+n34	sentence2	Mahallede kimse yeni park projesinden memnun değil.	Mahallede yeni park projesinden memnun olanların sayısı çok az.
+n35	rewrite1	null	Geçen hafta faiz de döviz kuru da arttı.
+n35	rewrite2	null	Geçen hafta faiz de döviz kuru da artmadı.
+n35	sentence1	Geçen hafta hem faiz hem de döviz kuru yükseldi.	Geçen hafta faiz de döviz kuru da yükseldi.
+n35	sentence2	Geçen hafta ne faiz ne de döviz kuru yükseldi.	Geçen hafta faiz de döviz kuru da yükselmedi.
+n36	rewrite1	null	Toplantıya genel müdür de yardımcısı da gelecek.
+n36	rewrite2	null	Toplantıya genel müdür de yardımcısı da gelmeyecek.
+n36	sentence1	Toplantıya ya genel müdür ya da yardımcısı katılacak.	Toplantıya genel müdür de yardımcısı da katılacak.
+n36	sentence2	Toplantıya ne genel müdür ne de yardımcısı katılacak.	Toplantıya genel müdür de yardımcısı da katılmayacak.
+n37	rewrite1	null	Muayenede ateş de döküntü de belirlendi.
+n37	rewrite2	null	Muayenede ateş de döküntü de belirlenmedi.
+n37	sentence1	Muayenede hem ateş hem de döküntü tespit edildi.	Muayenede ateş de döküntü de saptandı.
+n37	sentence2	Muayenede ne ateş ne de döküntü tespit edildi.	Muayenede ateş de döküntü de saptanmadı.
+n38	rewrite1	null	Sözleşmeyi feshetmek için yazılı bildirim şart.
+n38	rewrite2	null	Sözleşmeyi feshetmek için yazılı bildirim tercihe bırakılmış.
+n38	sentence1	Kiracı ancak yazılı bildirimde bulunursa sözleşmeyi feshedebilir.	Sözleşmeyi feshetmek için yazılı bildirim zorunlu.
+n38	sentence2	Kiracı yazılı bildirimde bulunmasa da sözleşmeyi feshedebilir.	Sözleşmeyi feshetmek için yazılı bildirim isteğe bağlı.
+n38	type	bağlaç	gereklilik
+n39	rewrite1	null	Katılımcıların eğitim ve gelir düzeyleri benzer.
+n39	rewrite2	null	Katılımcıların eğitim ve gelir düzeyleri farklı.
+n39	sentence1	Katılımcılar hem eğitim hem de gelir düzeyi bakımından benzerdi.	Katılımcıların eğitim ve gelir düzeyleri birbirine yakın.
+n39	sentence2	Katılımcılar ne eğitim ne de gelir düzeyi bakımından benzerdi.	Katılımcıların eğitim ve gelir düzeyleri birbirinden uzak.
+n39	type	bağlaç	zıt_kelime
+t0	scope	null	tek
+t3	scope	null	toplu
+t4	scope	null	tek
+t4	type	harf_değişimi	harf_takası
+t5	scope	null	tek
+t6	scope	null	tek
+t6	type	harf_değişimi	harf_takası
+t7	scope	null	tek
+t8	scope	null	tek
+t9	scope	null	toplu
+t10	scope	null	toplu
+t11	scope	null	toplu
+t12	scope	null	toplu
+t13	scope	null	tek
+t13	typo	Mahkene, davalının süre aşımı itirazını haklı bıldu.	Mahkene, davalının süre aşımı itirazını haklı buldu.
+t14	scope	null	tek
+t14	typo	Tansiyonumu her sabah aynı saattw ölçüyorum ama değerler çok oynıyor.	Tansiyonumu her sabah aynı saattw ölçüyorum ama değerler çok oynuyor.
+t15	scope	null	tek
+t16	scope	null	tek
+t16	typo	Yarın sabsh erkenden yola çıkacağız, eşyaları akşamdan hazırka.	Yarın sabsh erkenden yola çıkacağız, eşyaları akşamdan hazırla.
+t17	scope	null	tek
+t18	scope	null	tek
+t18	typo	Taraflar uyuşmazlığı arabuluculk yoluyla çözmeye karar vedi.	Taraflar uyuşmazlığı arabuluculk yoluyla çözmeye karar verdi.
+t19	scope	null	tek
+t20	scope	null	tek
+t21	scope	null	tek
+t22	scope	null	tek
+t23	scope	null	tek
+t24	scope	null	tek
+t25	scope	null	tek
+t25	type	harf_değişimi	harf_takası
+t26	scope	null	tek
+t26	type	harf_değişimi	harf_takası
+t27	scope	null	tek
+t27	type	harf_değişimi	harf_takası
+t28	correct	Kazadan sonra ambulans yaklaşık on dakika içinde olay yerine ulaştı.	Ambulans kazadan on dakika sonra geldi.
+t28	scope	null	tek
+t28	typo	Kazadan sonra ambülans yaklaşık on dakka içinde olay yerine ulaştı.	Ambulans kazadan on dakka sonra geldi.
+t29	scope	null	tek
+t29	type	türkçe_ses	harf_takası
+t30	scope	null	tek
+t30	typo	Görüşmeye katılan herkez en çok yanlız yaşamaktan yakındı.	Görüşmeye katılan herkez en çok yalnız yaşamaktan yakındı.
+t31	scope	null	tek
+t31	typo	Telefonumun şarzı bitti, heralde akşama kadar ulaşamazsın.	Telefonumun şarzı bitti, herhalde akşama kadar ulaşamazsın.
+t32	scope	null	tek
+t33	scope	null	tek
+t34	scope	null	tek
+t34	typo	Bende aynı ilacı kullanıyorum, banada baş ağrısı yaptı.	Bende aynı ilacı kullanıyorum, bana da baş ağrısı yaptı.
+t35	scope	null	tek
+t36	scope	null	tek
+t36	typo	Faiz kararı bugün açıklanacakmı, yoksa toplantı ertelendimi?	Faiz kararı bugün açıklanacakmı, yoksa toplantı ertelendi mi?
+t37	scope	null	tek
+t38	scope	null	toplu
+t39	scope	null	toplu
+t40	scope	null	tek
+t41	scope	null	tek
+a5	category	derece	sıfat_karşıtlığı
+a6	category	derece	sıfat_karşıtlığı
+a9	category	derece	sıfat_karşıtlığı
+a17	c	talep	borçlu
+a17	category	zıtlık	karşılıklı_roller
+a17	d	arz	alacaklı
+a33	category	derece	sıfat_karşıtlığı
+a44	category	morfoloji_lik	morfoloji_lik_nesne
+a45	category	morfoloji_lik	morfoloji_lik_soyut

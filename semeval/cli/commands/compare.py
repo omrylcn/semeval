@@ -1,61 +1,77 @@
-"""Compare command - compare multiple models."""
+"""Compare command - paired comparison of saved results."""
 
+import json
 from pathlib import Path
+from typing import List, Optional
 
 import typer
 
-from ..utils.output import console, error, warning
+from ..utils.output import console, error, success, warning
 
 
 def compare(
-    models: str = typer.Option(
-        ..., "--models", "-m", help="Comma-separated list of model names"
+    results: List[Path] = typer.Argument(
+        ..., help="Two or more result JSON files written by 'semeval eval'", exists=True
     ),
-    data: Path = typer.Option(
-        ..., "--data", "-d", help="Path to test data JSON file", exists=True
+    data: Optional[Path] = typer.Option(
+        None,
+        "--data",
+        "-d",
+        help="Test data file. Needed for retrieval in older result files; "
+        "checked against the data hash stored in the results.",
+        exists=True,
     ),
-    output: Path = typer.Option(
-        "comparison.html", "--output", "-o", help="Output HTML file for comparison"
+    output: Optional[Path] = typer.Option(
+        None,
+        "--output",
+        "-o",
+        help="Also write the comparison: .md (Markdown), .html or .json",
     ),
-    device: str = typer.Option(
-        "auto", "--device", help="Device to use: auto, cpu, cuda, mps"
-    ),
-    verbose: bool = typer.Option(False, "--verbose", "-v", help="Verbose output"),
 ):
-    """Compare multiple models on the same test data.
+    """Compare saved results item by item (no model is loaded).
+
+    For each task and each pair of models: items only A gets right, items
+    only B gets right, the exact McNemar p value, and a 95% Wilson interval
+    for each model's rate. Fails if the results come from different data or
+    have different item ids.
 
     Examples:
-        # Compare two models
-        semeval compare --models "model1,model2" --data test.json
-
-        # Save to custom location
-        semeval compare -m "model1,model2,model3" -d test.json -o results/compare.html
+        semeval compare results/a.json results/b.json
+        semeval compare results/*.json -o comparison.md
     """
+    import warnings
+
+    from semeval.postprocess.paired import (
+        ComparisonError,
+        compare_runs,
+        comparison_blocks,
+        load_run,
+    )
+    from semeval.postprocess.report import to_html, to_markdown
+
     try:
-        model_list = [m.strip() for m in models.split(",")]
+        runs = {str(p): load_run(str(p)) for p in results}
+        with warnings.catch_warnings():
+            # Warnings are printed below and kept in the output.
+            warnings.simplefilter("ignore")
+            comparison = compare_runs(runs, str(data) if data else None)
+    except ComparisonError as e:
+        error(str(e))
+        raise typer.Exit(code=1) from None
 
-        console.print(f"\n🔬 Comparing {len(model_list)} models:")
-        for i, model in enumerate(model_list, 1):
-            console.print(f"  {i}. [cyan]{model}[/cyan]")
+    for message in comparison["warnings"]:
+        warning(message)
+    blocks = comparison_blocks(comparison)
+    markdown = to_markdown(blocks)
+    console.print(markdown, markup=False, highlight=False)
 
-        console.print(f"\n📊 Test data: [yellow]{data}[/yellow]")
-        console.print(f"💾 Output: [yellow]{output}[/yellow]\n")
-
-        # TODO: Implement model comparison
-        warning(
-            "Model comparison not yet implemented. This will evaluate each model and generate a comparison report."
-        )
-
-        console.print("\n[bold]Planned features:[/bold]")
-        console.print("  • Side-by-side metric comparison")
-        console.print("  • Statistical significance tests")
-        console.print("  • Performance charts")
-        console.print("  • Speed/accuracy trade-off analysis")
-
-        console.print(
-            "\n💡 [dim]For now, run 'semeval eval' separately for each model[/dim]"
-        )
-
-    except Exception as e:
-        error(f"{type(e).__name__}: {e}")
-        raise typer.Exit(code=1)
+    if output:
+        output.parent.mkdir(parents=True, exist_ok=True)
+        if output.suffix == ".json":
+            text = json.dumps(comparison, ensure_ascii=False, indent=2)
+        elif output.suffix in (".html", ".htm"):
+            text = to_html(blocks, title="Paired comparison")
+        else:
+            text = markdown
+        output.write_text(text, encoding="utf-8")
+        success(f"Comparison written to {output}")

@@ -251,6 +251,7 @@ class MorphologyPair(BaseModel):
     id: str
     original: str
     modified: str
+    contrast: Optional[str] = None
     category: str
     expected_similarity: Literal["high", "low"] = "high"
 
@@ -275,6 +276,7 @@ class TypoPair(BaseModel):
     id: str
     correct: str
     typo: str
+    scope: Optional[Literal["tek", "toplu"]] = None
     type: str
     expected_similarity: Literal["high", "low"] = "high"
 
@@ -299,6 +301,8 @@ class NegationPair(BaseModel):
     id: str
     sentence1: str
     sentence2: str
+    rewrite1: Optional[str] = None
+    rewrite2: Optional[str] = None
     type: str
     expected_similarity: Literal["high", "low"] = "low"
 
@@ -346,6 +350,53 @@ class LinguisticRobustnessData(BaseModel):
     typo: List[TypoPair] = Field(default_factory=list)
     negation: List[NegationPair] = Field(default_factory=list)
     config: RobustnessConfig = Field(default_factory=RobustnessConfig)
+
+    @model_validator(mode="after")
+    def check_contrasts(self):
+        for rows, fields, required in [
+            (self.morphology, ("original", "modified"), ("contrast",)),
+            (self.negation, ("sentence1", "sentence2"), ("rewrite1", "rewrite2")),
+        ]:
+            if not any(getattr(r, k) is not None for r in rows for k in required):
+                continue
+            for r in rows:
+                texts = [(getattr(r, k) or "").strip() for k in fields + required]
+                if not all(texts) or len(set(texts)) != len(texts):
+                    raise ValueError(f"{r.id}: missing or duplicate contrast text")
+        return self
+
+    def relative_triplets(self):
+        """Compare each anchor with two alternatives, never its original opposite."""
+        groups = {"morphology": [], "negation": []}
+        for r in self.morphology:
+            if r.contrast:
+                groups["morphology"].append(
+                    TripletData(
+                        id=r.id,
+                        anchor=r.original,
+                        positive=r.modified,
+                        negative=r.contrast,
+                        category=r.category,
+                        difficulty="zor",
+                    )
+                )
+        for r in self.negation:
+            if r.rewrite1:
+                for suffix, anchor, pos, neg in (
+                    ("A", r.sentence1, r.rewrite1, r.rewrite2),
+                    ("B", r.sentence2, r.rewrite2, r.rewrite1),
+                ):
+                    groups["negation"].append(
+                        TripletData(
+                            id=f"{r.id}/{suffix}",
+                            anchor=anchor,
+                            positive=pos,
+                            negative=neg,
+                            category=r.type,
+                            difficulty="zor",
+                        )
+                    )
+        return {k: v for k, v in groups.items() if v}
 
 
 class AnalogyData(BaseModel):
@@ -410,6 +461,7 @@ class ArithmeticConfig(BaseModel):
 
     top_k: List[int] = Field(default=[1, 5, 10])
     vocabulary_expansion: bool = True
+    extra_candidates: List[str] = Field(default_factory=list)
     vocabulary_sources: List[str] = Field(default=["analogies", "corpus"])
 
 

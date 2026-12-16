@@ -1,0 +1,27 @@
+{
+ "encoder": {
+  "encoder": "SentenceTransformerEncoder",
+  "model": "ytu-cosmos-e5-large",
+  "path": "ytu-ce-cosmos/turkish-e5-large",
+  "revision": "02e2362d503bbdeafcb17143b2165c0743f9fdb1",
+  "device": "cuda:0",
+  "dtype": "float32",
+  "max_seq_length": 512,
+  "prompts": {
+   "query": "Instruct: Given a Turkish search query, retrieve relevant passages written in Turkish that best answer the query\nQuery: ",
+   "document": "",
+   "sts": "Instruct: Retrieve semantically similar text.\nQuery: "
+  }
+ },
+ "python": "3.11.13",
+ "packages": {
+  "semeval": "0.1.0",
+  "torch": "2.9.0",
+  "transformers": "4.57.1",
+  "sentence-transformers": "5.1.2",
+  "numpy": "2.3.4"
+ },
+ "batch_size": 8,
+ "role": "sts",
+ "data_sha256": "d7e9cb11849b20b254642c41e79069d729d835caed76362b743ae1bdb11e612a"
+}

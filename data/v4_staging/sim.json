@@ -1,0 +1,1450 @@
+{
+  "name": "Semantic Similarity (Triplet Tests)",
+  "enabled": true,
+  "triplets": [
+    {
+      "id": "tf0",
+      "anchor": "Enflasyon yükseliyor.",
+      "positive": "Fiyatlar giderek daha hızlı artıyor.",
+      "negative": "Şirket yeni bir CEO atadı.",
+      "difficulty": "kolay",
+      "category": "enflasyon",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf1",
+      "anchor": "TÜFE bu ay yüzde 3 arttı.",
+      "positive": "Bu ay tüketici fiyat endeksinde %3 artış oldu.",
+      "negative": "ÜFE verileri açıklandı.",
+      "difficulty": "orta",
+      "category": "enflasyon",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf2",
+      "anchor": "Merkez bankası enflasyonla mücadele ediyor.",
+      "positive": "Merkez bankası fiyat artışlarını dizginlemeye çalışıyor.",
+      "negative": "Hazine tahvil ihalesine çıktı.",
+      "difficulty": "orta",
+      "category": "enflasyon",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf3",
+      "anchor": "Türkiye Cumhuriyet Merkez Bankası politika faizini artırdı.",
+      "positive": "TCMB politika faizini yükseltti.",
+      "negative": "Dolar kuru düştü.",
+      "difficulty": "kolay",
+      "category": "faiz",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf4",
+      "anchor": "Sıkı para politikası uygulanıyor.",
+      "positive": "Para politikası sıkı tutuluyor.",
+      "negative": "Bütçe açığı arttı.",
+      "difficulty": "orta",
+      "category": "faiz",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf5",
+      "anchor": "Kredi faizleri yükseldi.",
+      "positive": "Kredilere uygulanan faiz oranları arttı.",
+      "negative": "Mevduat faizleri sabit kaldı.",
+      "difficulty": "orta",
+      "category": "faiz",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf6",
+      "anchor": "BIST 100 endeksi düştü.",
+      "positive": "Borsa İstanbul ana endeksi değer kaybetti.",
+      "negative": "Dolar/TL yükseldi.",
+      "difficulty": "orta",
+      "category": "borsa",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf7",
+      "anchor": "Hisse senetleri ralli yaptı.",
+      "positive": "Hisse fiyatlarında güçlü bir yükseliş yaşandı.",
+      "negative": "Tahvil faizleri düştü.",
+      "difficulty": "orta",
+      "category": "borsa",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf8",
+      "anchor": "Yeşilırmak Bankası hisseleri yüzde 5 değer kazandı.",
+      "positive": "Yeşilırmak Bankası'nın payları %5 yükseldi.",
+      "negative": "Karaburun Çimento temettü dağıtacak.",
+      "difficulty": "kolay",
+      "category": "borsa",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf9",
+      "anchor": "Şirketin hisseleri halka arz ediliyor.",
+      "positive": "Firma paylarını halka satışa sunuyor.",
+      "negative": "Şirket bir rakibini satın alacak.",
+      "difficulty": "kolay",
+      "category": "borsa",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf10",
+      "anchor": "Dolar/TL kuru yükseldi.",
+      "positive": "Türk lirası dolar karşısında değer kaybetti.",
+      "negative": "Döviz bürolarında alım satım hacmi arttı.",
+      "difficulty": "orta",
+      "category": "döviz",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf11",
+      "anchor": "Merkez bankasının döviz rezervleri azaldı.",
+      "positive": "Merkez bankasının elindeki döviz miktarı düştü.",
+      "negative": "Cari açık arttı.",
+      "difficulty": "orta",
+      "category": "döviz",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf12",
+      "anchor": "TL güçlendi.",
+      "positive": "Türk parası değer kazandı.",
+      "negative": "Bankalar yeni şubeler açtı.",
+      "difficulty": "kolay",
+      "category": "döviz",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf13",
+      "anchor": "Konut kredisi çekmek istiyorum.",
+      "positive": "Ev almak için bankadan kredi kullanmak niyetindeyim.",
+      "negative": "Kredi kartı borcumu kapatacağım.",
+      "difficulty": "orta",
+      "category": "kredi",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf14",
+      "anchor": "Kredi notu yüksek olanlar daha düşük faizle borçlanıyor.",
+      "positive": "Kredi puanı yüksek kişilere daha düşük faiz uygulanıyor.",
+      "negative": "Tüketici kredisi talebi arttı.",
+      "difficulty": "orta",
+      "category": "kredi",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf15",
+      "anchor": "Hazine tahvillerinin faizleri yükseldi.",
+      "positive": "Hazinenin çıkardığı tahvillerde faizler arttı.",
+      "negative": "Şirket tahvili ihraç edildi.",
+      "difficulty": "orta",
+      "category": "tahvil",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf16",
+      "anchor": "Eurobond getirisi düştü.",
+      "positive": "Eurobond getirisinde düşüş görüldü.",
+      "negative": "Hazine iç borçlanmaya yöneldi.",
+      "difficulty": "orta",
+      "category": "tahvil",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf17",
+      "anchor": "Cari açık daraldı.",
+      "positive": "Cari işlemler dengesindeki açık geriledi.",
+      "negative": "Bütçe fazlası arttı.",
+      "difficulty": "orta",
+      "category": "makro",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf18",
+      "anchor": "Ekonomi resesyona girdi.",
+      "positive": "Ekonomide resesyon dönemi başladı.",
+      "negative": "Büyüme hızlandı.",
+      "difficulty": "orta",
+      "category": "makro",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf19",
+      "anchor": "GSYİH büyümesi beklenenin üzerinde gerçekleşti.",
+      "positive": "Gayrisafi yurt içi hasıladaki artış tahminleri aştı.",
+      "negative": "İşsizlik oranı açıklandı.",
+      "difficulty": "orta",
+      "category": "makro",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tg0",
+      "anchor": "Türkiye'nin başkenti neresidir?",
+      "positive": "Türkiye'nin başkenti hangi şehir?",
+      "negative": "İstanbul'da hava durumu nasıl?",
+      "difficulty": "kolay",
+      "category": "coğrafya",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tg1",
+      "anchor": "İstanbul, Türkiye'nin en kalabalık şehridir.",
+      "positive": "Türkiye'de nüfusu en fazla olan şehir İstanbul'dur.",
+      "negative": "Ankara 1923 yılında başkent oldu.",
+      "difficulty": "orta",
+      "category": "coğrafya",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tg2",
+      "anchor": "Bugün hava çok soğuk.",
+      "positive": "Bugün dışarısı buz gibi.",
+      "negative": "Yarın yağmur yağacak.",
+      "difficulty": "orta",
+      "category": "hava_durumu",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tg3",
+      "anchor": "Akşam yemeğinde pizza yedik.",
+      "positive": "Akşam yemeği olarak pizza yedik.",
+      "negative": "Sabah kahvaltıda börek vardı.",
+      "difficulty": "orta",
+      "category": "yemek",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tg4",
+      "anchor": "Arabam bozuldu, tamirciye götürmem lazım.",
+      "positive": "Arabam arızalandı, tamirciye götürmem gerekiyor.",
+      "negative": "Yeni bir araba almayı düşünüyorum.",
+      "difficulty": "orta",
+      "category": "günlük",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tg5",
+      "anchor": "Galatasaray maçı kazandı.",
+      "positive": "Galatasaray maçtan galip ayrıldı.",
+      "negative": "Fenerbahçe yeni bir oyuncu transfer etti.",
+      "difficulty": "orta",
+      "category": "spor",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tg6",
+      "anchor": "Cristiano Ronaldo gol attı.",
+      "positive": "Cristiano Ronaldo ağları havalandırdı.",
+      "negative": "Messi en iyi futbolcudur.",
+      "difficulty": "orta",
+      "category": "spor",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tg7",
+      "anchor": "Başım çok ağrıyor, ağrı kesici almalıyım.",
+      "positive": "Şiddetli baş ağrım için ağrı kesici almam gerek.",
+      "negative": "Doktora gitmem gerekiyor.",
+      "difficulty": "orta",
+      "category": "sağlık",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tg8",
+      "anchor": "Düzenli egzersiz yapmak sağlıklı yaşam için önemlidir.",
+      "positive": "Sağlıklı bir yaşam için düzenli egzersizin önemi büyük.",
+      "negative": "Beslenmede protein önemlidir.",
+      "difficulty": "orta",
+      "category": "sağlık",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tg9",
+      "anchor": "Üniversite sınavına hazırlanıyorum.",
+      "positive": "Üniversiteye giriş sınavı için hazırlık yapıyorum.",
+      "negative": "Liseyi geçen sene bitirdim.",
+      "difficulty": "orta",
+      "category": "eğitim",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tg10",
+      "anchor": "Bu kitabı okumak bana çok zevk veriyor.",
+      "positive": "Bu kitabı okurken çok keyif alıyorum.",
+      "negative": "Kitap almayı seviyorum.",
+      "difficulty": "orta",
+      "category": "eğitim",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tg11",
+      "anchor": "Telefonumun şarjı bitti.",
+      "positive": "Cep telefonumun pili tükendi.",
+      "negative": "Yeni telefon almam gerekiyor.",
+      "difficulty": "orta",
+      "category": "teknoloji",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tg12",
+      "anchor": "Yapay zekâ teknolojisi hızla gelişiyor.",
+      "positive": "Yapay zekâ alanında hızlı bir teknolojik ilerleme yaşanıyor.",
+      "negative": "Robotlar gelecekte yaygınlaşacak.",
+      "difficulty": "orta",
+      "category": "teknoloji",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tg13",
+      "anchor": "İnternet bağlantım çok yavaş.",
+      "positive": "İnternetim kaplumbağa hızında.",
+      "negative": "Bilgisayarım çok eski.",
+      "difficulty": "orta",
+      "category": "teknoloji",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tg14",
+      "anchor": "Çok mutluyum bugün.",
+      "positive": "Bugün mutluluktan havalara uçuyorum.",
+      "negative": "Dün üzgündüm.",
+      "difficulty": "orta",
+      "category": "duygu",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tg15",
+      "anchor": "Bu film beni çok duygulandırdı.",
+      "positive": "Bu yapım kalbime çok dokundu.",
+      "negative": "Film çok uzundu.",
+      "difficulty": "orta",
+      "category": "duygu",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tg16",
+      "anchor": "Toplantı yarın sabah saat 10'da.",
+      "positive": "Yarınki toplantı sabah onda başlıyor.",
+      "negative": "Dün toplantı iptal edildi.",
+      "difficulty": "orta",
+      "category": "zaman",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tg17",
+      "anchor": "Türkiye'de cumhuriyet 1923 yılında ilan edildi.",
+      "positive": "Türkiye'de cumhuriyetin ilanı 1923'te gerçekleşti.",
+      "negative": "Atatürk 1881 yılında doğdu.",
+      "difficulty": "orta",
+      "category": "tarih",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tg18",
+      "anchor": "Bu sorunu çözmek için daha fazla zamana ihtiyacım var.",
+      "positive": "Bu problemi çözebilmem için ek süreye ihtiyacım var.",
+      "negative": "Bu sorunun cevabını biliyorum.",
+      "difficulty": "orta",
+      "category": "karmaşık",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tg19",
+      "anchor": "Projeyi zamanında teslim edemeyeceğim.",
+      "positive": "Projeyi teslim tarihine yetiştiremeyeceğim.",
+      "negative": "Proje çok başarılı oldu.",
+      "difficulty": "orta",
+      "category": "karmaşık",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf40",
+      "anchor": "Sulh ceza hâkimliği, müdafinin tutukluluğa itirazını kabul etti.",
+      "positive": "Sulh ceza hâkimliği, savunma avukatının tutukluluğa itirazını kabul etti.",
+      "negative": "Sulh ceza hâkimliği, savunma avukatının tutukluluğa itirazını kabul etmedi.",
+      "difficulty": "zor",
+      "category": "olumsuzluk",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf41",
+      "anchor": "Hemogram ve CRP sonuçlarında enfeksiyon bulgusu var.",
+      "positive": "Hemogram ve CRP sonuçlarında enfeksiyon bulgusu mevcut.",
+      "negative": "Hemogram ve CRP sonuçlarında enfeksiyon bulgusu yok.",
+      "difficulty": "zor",
+      "category": "olumsuzluk",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf42",
+      "anchor": "Bu fon anapara korumalı değil.",
+      "positive": "Bu fonda anapara koruması yok.",
+      "negative": "Bu fonda anapara koruması var.",
+      "difficulty": "zor",
+      "category": "olumsuzluk",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf43",
+      "anchor": "Ankete katılan öğretmenlerin çoğu yeni müfredatı benimsemiş görünüyor.",
+      "positive": "Ankete katılan öğretmenlerin çoğunluğu yeni müfredatı benimsemiş görünüyor.",
+      "negative": "Ankete katılan öğretmenlerin çoğu yeni müfredatı benimsememiş görünüyor.",
+      "difficulty": "zor",
+      "category": "olumsuzluk",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf44",
+      "anchor": "Onarımı süren köprüden tır ve kamyonlar şimdilik geçebiliyor.",
+      "positive": "Onarımı süren köprüden tırlar ve kamyonlar şimdilik geçiş yapabiliyor.",
+      "negative": "Onarımı süren köprüden tır ve kamyonlar şimdilik geçemiyor.",
+      "difficulty": "zor",
+      "category": "olumsuzluk",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf45",
+      "anchor": "Sözleşmemde erken çıkarsam ceza ödeyeceğime dair bir madde var.",
+      "positive": "Sözleşmemde erken çıkarsam ceza ödeyeceğime dair bir hüküm var.",
+      "negative": "Sözleşmemde erken çıkarsam ceza ödeyeceğime dair bir madde yok.",
+      "difficulty": "zor",
+      "category": "olumsuzluk",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf46",
+      "anchor": "Bu aşı gebelikte önerilen aşılar arasında.",
+      "positive": "Bu aşı gebelikte önerilen aşılar arasında yer alıyor.",
+      "negative": "Bu aşı gebelikte önerilen aşılar arasında yer almıyor.",
+      "difficulty": "zor",
+      "category": "olumsuzluk",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf47",
+      "anchor": "Son anket, gençlerin siyasete ilgisinin arttığını göstermiyor.",
+      "positive": "Son anket, gençlerin siyasete ilgisinde artış olduğunu göstermiyor.",
+      "negative": "Son anket, gençlerin siyasete ilgisinde artış olduğunu gösteriyor.",
+      "difficulty": "zor",
+      "category": "olumsuzluk",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf48",
+      "anchor": "Banka ihtiyaç kredilerinde azami vadeyi 36 aya çıkardı.",
+      "positive": "Banka ihtiyaç kredilerinin azami vadesini 36 aya çıkardı.",
+      "negative": "Banka ihtiyaç kredilerinin azami vadesini 24 aya çıkardı.",
+      "difficulty": "zor",
+      "category": "sayı",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf49",
+      "anchor": "Hastanın on günlük amoksisilin tedavisi başladı.",
+      "positive": "Hasta 10 günlük amoksisilin tedavisine başladı.",
+      "negative": "Hastanın on beş günlük amoksisilin tedavisi başladı.",
+      "difficulty": "zor",
+      "category": "sayı",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf50",
+      "anchor": "Kiracıya evi boşaltması için otuz gün süre tanındı.",
+      "positive": "Kiracının evi boşaltması için 30 gün süre tanındı.",
+      "negative": "Kiracıya evi boşaltması için altmış gün süre tanındı.",
+      "difficulty": "zor",
+      "category": "sayı",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf51",
+      "anchor": "Çalışanların yüzde otuzu evden çalışmayı tercih ediyor.",
+      "positive": "Çalışanların %30'u evden çalışmayı yeğliyor.",
+      "negative": "Çalışanların yüzde yetmişi evden çalışmayı tercih ediyor.",
+      "difficulty": "zor",
+      "category": "sayı",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf52",
+      "anchor": "Açılışı yapılan metro hattında toplam 12 istasyon bulunuyor.",
+      "positive": "Açılışı yapılan metro hattında toplam 12 istasyon var.",
+      "negative": "Yeni açılan metro hattında toplam 21 istasyon bulunuyor.",
+      "difficulty": "zor",
+      "category": "sayı",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf53",
+      "anchor": "Doktor en az 7 saat uyumam gerektiğini söyledi.",
+      "positive": "Doktor en az 7 saat uyumam gerektiğini belirtti.",
+      "negative": "Doktor en az dokuz saat uyumam gerektiğini söyledi.",
+      "difficulty": "zor",
+      "category": "sayı",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf54",
+      "anchor": "Sanık 5 yıl hapis cezasına çarptırıldı.",
+      "positive": "Sanık beş yıl hapis cezası aldı.",
+      "negative": "Sanık 5 ay hapis cezasına çarptırıldı.",
+      "difficulty": "zor",
+      "category": "sayı",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf55",
+      "anchor": "Market zincirinin net kârı bir önceki yıla göre yüzde 25 arttı.",
+      "positive": "Market zincirinin net kârında bir önceki yıla göre yüzde 25 artış oldu.",
+      "negative": "Market zincirinin net kârı bir önceki yıla göre yüzde on arttı.",
+      "difficulty": "zor",
+      "category": "sayı",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf56",
+      "anchor": "Osmanlılar İstanbul'u 1453'te fethetti.",
+      "positive": "İstanbul'u Osmanlılar 1453 yılında fethetti.",
+      "negative": "İstanbul'u Osmanlılar 1543 yılında fethetti.",
+      "difficulty": "zor",
+      "category": "tarih",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf57",
+      "anchor": "Değişiklik 1 Ocak'tan itibaren geçerli olacak.",
+      "positive": "Değişiklik 1 Ocak'ta yürürlüğe girecek.",
+      "negative": "Değişiklik 1 Temmuz'da yürürlüğe girecek.",
+      "difficulty": "zor",
+      "category": "tarih",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf58",
+      "anchor": "Gelir vergisi beyannamesi için son gün 31 Mart.",
+      "positive": "Gelir vergisi beyannamesi için son tarih 31 Mart.",
+      "negative": "Gelir vergisi beyannamesi için son gün 31 Aralık.",
+      "difficulty": "zor",
+      "category": "tarih",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf59",
+      "anchor": "Grip aşısı kampanyası ekimde başlıyor.",
+      "positive": "İnfluenza aşısı kampanyası ekimde başlıyor.",
+      "negative": "Grip aşısı kampanyası aralıkta başlıyor.",
+      "difficulty": "zor",
+      "category": "tarih",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf60",
+      "anchor": "Türkiye Büyük Millet Meclisi 23 Nisan 1920'de açıldı.",
+      "positive": "Türkiye Büyük Millet Meclisinin açılışı 23 Nisan 1920'de yapıldı.",
+      "negative": "Türkiye Büyük Millet Meclisi 23 Nisan 1923'te açıldı.",
+      "difficulty": "zor",
+      "category": "tarih",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf61",
+      "anchor": "Duruşma 15 Mart'a ertelendi.",
+      "positive": "Duruşma 15 Mart'a bırakıldı.",
+      "negative": "Duruşma 15 Haziran'a bırakıldı.",
+      "difficulty": "zor",
+      "category": "tarih",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf62",
+      "anchor": "Fransız İhtilali 1789'da başladı.",
+      "positive": "Fransız Devrimi 1789 yılında başladı.",
+      "negative": "Fransız İhtilali 1792'de başladı.",
+      "difficulty": "zor",
+      "category": "tarih",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf63",
+      "anchor": "Kontrol randevunuz 12 Mayıs saat 10.30 için ayarlandı.",
+      "positive": "Kontrol randevunuz 12 Mayıs saat 10.30 için planlandı.",
+      "negative": "Kontrol randevunuz 12 Temmuz saat 10.30 için ayarlandı.",
+      "difficulty": "zor",
+      "category": "tarih",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf64",
+      "anchor": "Kiracı, aidat borcu yüzünden ev sahibine karşı dava açtı.",
+      "positive": "Aidat borcu nedeniyle kiracı ev sahibini dava etti.",
+      "negative": "Aidat borcu nedeniyle ev sahibi kiracıyı dava etti.",
+      "difficulty": "zor",
+      "category": "rol",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf65",
+      "anchor": "Murat, Eren'e 15 bin lira borç verdi.",
+      "positive": "Eren, Murat'tan 15 bin lira ödünç aldı.",
+      "negative": "Murat, Eren'den 15 bin lira ödünç aldı.",
+      "difficulty": "zor",
+      "category": "rol",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf66",
+      "anchor": "Anne oğluna böbreğini bağışladı.",
+      "positive": "Anne böbreklerinden birini oğluna bağışladı.",
+      "negative": "Oğlu böbreklerinden birini annesine bağışladı.",
+      "difficulty": "zor",
+      "category": "rol",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf67",
+      "anchor": "Öğrenciler dönem sonunda öğretmenlerini değerlendirdi.",
+      "positive": "Öğrenciler dönem bitiminde kendi öğretmenlerini değerlendirdi.",
+      "negative": "Öğretmenler dönem bitiminde kendi öğrencilerini değerlendirdi.",
+      "difficulty": "zor",
+      "category": "rol",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf68",
+      "anchor": "Belediye otobüsü, kırmızı ışıkta bekleyen taksiye arkadan çarptı.",
+      "positive": "Belediye otobüsü, kırmızıda bekleyen taksiye arkadan vurdu.",
+      "negative": "Taksi, kırmızıda bekleyen belediye otobüsüne arkadan vurdu.",
+      "difficulty": "zor",
+      "category": "rol",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf69",
+      "anchor": "Şirket, eski çalışanından 200 bin liralık tazminat talep etti.",
+      "positive": "Firma, eski çalışanından 200 bin lira tazminat istedi.",
+      "negative": "Eski çalışan, firmadan 200 bin lira tazminat istedi.",
+      "difficulty": "zor",
+      "category": "rol",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf70",
+      "anchor": "Büyük aracı kurum, kendisinden küçük olan rakibini satın aldı.",
+      "positive": "Büyük aracı kurum küçük rakibini satın aldı.",
+      "negative": "Küçük aracı kurum büyük rakibini satın aldı.",
+      "difficulty": "zor",
+      "category": "rol",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf71",
+      "anchor": "Göçmenler yerel halktan destek gördü.",
+      "positive": "Yerel halk göçmenlere destek verdi.",
+      "negative": "Göçmenler yerel halka destek verdi.",
+      "difficulty": "zor",
+      "category": "rol",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf72",
+      "anchor": "Eski genel müdürün şirketi 3 milyon lira dolandırdığı ortaya çıktı.",
+      "positive": "Şirketin eski genel müdür tarafından 3 milyon lira dolandırıldığı ortaya çıktı.",
+      "negative": "Eski genel müdürün şirket tarafından 3 milyon lira dolandırıldığı ortaya çıktı.",
+      "difficulty": "zor",
+      "category": "çatı",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf73",
+      "anchor": "Acil serviste bir hemşire hasta yakını tarafından darbedildi.",
+      "positive": "Acil serviste bir hasta yakını hemşireyi darbetti.",
+      "negative": "Acil serviste bir hemşire hasta yakınını darbetti.",
+      "difficulty": "zor",
+      "category": "çatı",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf74",
+      "anchor": "Gazeteci ünlü oyuncuyu takip ediyordu. Oyuncu gazeteciyi tehdit etti.",
+      "positive": "Ünlü oyuncuyu takip eden gazeteci, oyuncu tarafından tehdit edildi.",
+      "negative": "Ünlü oyuncu, kendisini takip eden gazeteci tarafından tehdit edildi.",
+      "difficulty": "zor",
+      "category": "çatı",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf75",
+      "anchor": "Fon yönetim şirketi küçük yatırımcılar tarafından dava edildi.",
+      "positive": "Küçük yatırımcılar fon yönetim şirketine karşı dava açtı.",
+      "negative": "Fon yönetim şirketi küçük yatırımcılara karşı dava açtı.",
+      "difficulty": "zor",
+      "category": "çatı",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf76",
+      "anchor": "Meclis toplantısında muhalefet üyeleri belediye başkanı tarafından eleştirildi.",
+      "positive": "Belediye başkanı meclis toplantısında muhalefet üyelerine eleştiri yöneltti.",
+      "negative": "Muhalefet üyeleri meclis toplantısında belediye başkanına eleştiri yöneltti.",
+      "difficulty": "zor",
+      "category": "çatı",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf77",
+      "anchor": "Tanık, sanık tarafından tehdit edildiğini söyledi.",
+      "positive": "Tanık, sanığın kendisini tehdit ettiğini söyledi.",
+      "negative": "Tanık, kendisinin sanığı tehdit ettiğini söyledi.",
+      "difficulty": "zor",
+      "category": "çatı",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf78",
+      "anchor": "Hasta, ameliyatı yapan doktoru şikâyet etti.",
+      "positive": "Ameliyatı yapan doktor, hasta tarafından şikâyet edildi.",
+      "negative": "Hasta, ameliyatı yapan doktor tarafından şikâyet edildi.",
+      "difficulty": "zor",
+      "category": "çatı",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf79",
+      "anchor": "Deneyde araştırmacılar katılımcıları kasıtlı olarak yanılttı.",
+      "positive": "Deneyde katılımcılar araştırmacılar tarafından kasten yanıltıldı.",
+      "negative": "Deneyde araştırmacılar katılımcılar tarafından kasten yanıltıldı.",
+      "difficulty": "zor",
+      "category": "çatı",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf80",
+      "anchor": "Çalışmadaki 40 hastanın hepsi tedaviye yanıt verdi.",
+      "positive": "Çalışmadaki 40 hastanın tamamı tedaviye yanıt verdi.",
+      "negative": "Çalışmadaki 40 hastanın yalnızca dördü tedaviye yanıt verdi.",
+      "difficulty": "zor",
+      "category": "niceleyici",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf81",
+      "anchor": "Sanıkların hiçbiri suçlamaları kabul etmedi.",
+      "positive": "Suçlamaları kabul eden sanık olmadı.",
+      "negative": "Suçlamaları kabul eden üç sanık oldu.",
+      "difficulty": "zor",
+      "category": "niceleyici",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf82",
+      "anchor": "Mahalle sakinlerinin tamamı yeni park projesine karşı çıktı.",
+      "positive": "Mahallede yaşayanların tamamı yeni park projesine karşı çıktı.",
+      "negative": "Mahalle sakinlerinin yarısı yeni park projesine karşı çıktı.",
+      "difficulty": "zor",
+      "category": "niceleyici",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf83",
+      "anchor": "Fondaki hisselerin çoğu teknoloji şirketlerine ait.",
+      "positive": "Fondaki hisselerin çoğu teknoloji firmalarına ait.",
+      "negative": "Fondaki hisselerin çok azı teknoloji şirketlerine ait.",
+      "difficulty": "zor",
+      "category": "niceleyici",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf84",
+      "anchor": "Sis nedeniyle uçuşların tamamı iptal edildi.",
+      "positive": "Sis yüzünden uçuşların tümü iptal edildi.",
+      "negative": "Sis nedeniyle uçuşların yarısı iptal edildi.",
+      "difficulty": "zor",
+      "category": "niceleyici",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf85",
+      "anchor": "Ailemizin tamamı grip aşısı oldu.",
+      "positive": "Ailemizde herkes grip aşısı oldu.",
+      "negative": "Ailemizin üçte biri grip aşısı oldu.",
+      "difficulty": "zor",
+      "category": "niceleyici",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf86",
+      "anchor": "Öğrencilerin çoğu sınavı geçti.",
+      "positive": "Öğrencilerin büyük bölümü sınavı geçti.",
+      "negative": "Öğrencilerin küçük bir bölümü sınavı geçti.",
+      "difficulty": "zor",
+      "category": "niceleyici",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf87",
+      "anchor": "Anayasa Mahkemesi, itiraz edilen maddelerin tamamını iptal etti.",
+      "positive": "AYM, itiraz edilen maddelerin hepsini iptal etti.",
+      "negative": "AYM, itiraz edilen maddelerin sadece bir kısmını iptal etti.",
+      "difficulty": "zor",
+      "category": "niceleyici",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf88",
+      "anchor": "İlacı yemekten önce alın.",
+      "positive": "İlacı öğünden önce alın.",
+      "negative": "İlacı yemekten sonra alın.",
+      "difficulty": "zor",
+      "category": "zaman",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf89",
+      "anchor": "Sözleşme, kaparo ödendikten sonra imzalandı.",
+      "positive": "Önce kaparo ödendi, ardından sözleşme imzalandı.",
+      "negative": "Önce sözleşme imzalandı, ardından kaparo ödendi.",
+      "difficulty": "zor",
+      "category": "zaman",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf90",
+      "anchor": "Şirket, temettü dağıttıktan sonra bedelli sermaye artırımına gitti.",
+      "positive": "Şirket, bedelli sermaye artırımından önce temettü dağıttı.",
+      "negative": "Şirket, temettü dağıtımından önce bedelli sermaye artırımına gitti.",
+      "difficulty": "zor",
+      "category": "zaman",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf91",
+      "anchor": "Yağmur başlamadan eve vardık.",
+      "positive": "Eve vardığımızda yağmur henüz başlamamıştı.",
+      "negative": "Eve vardığımızda yağmur çoktan başlamıştı.",
+      "difficulty": "zor",
+      "category": "zaman",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf92",
+      "anchor": "Katılımcılar anketi seminerden önce doldurdu.",
+      "positive": "Katılımcılar anketi seminer başlamadan doldurdu.",
+      "negative": "Katılımcılar anketi seminerden sonra doldurdu.",
+      "difficulty": "zor",
+      "category": "zaman",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf93",
+      "anchor": "Ateş, döküntüler çıktıktan sonra yükseldi.",
+      "positive": "Ateş, döküntüler belirdikten sonra yükseldi.",
+      "negative": "Ateş, döküntüler çıkmadan önce yükseldi.",
+      "difficulty": "zor",
+      "category": "zaman",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf94",
+      "anchor": "Tutuklama kararı, şüphelinin ifadesi alındıktan sonra verildi.",
+      "positive": "Şüphelinin ifadesi alındıktan sonra tutuklama kararı çıktı.",
+      "negative": "Şüphelinin ifadesi alınmadan önce tutuklama kararı çıktı.",
+      "difficulty": "zor",
+      "category": "zaman",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf95",
+      "anchor": "Film bu akşam ana haber bülteninden sonra televizyonda gösterilecek.",
+      "positive": "Film bu akşam ana haber bülteninden sonra ekrana gelecek.",
+      "negative": "Film bu akşam ana haber bülteninden önce ekrana gelecek.",
+      "difficulty": "zor",
+      "category": "zaman",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf96",
+      "anchor": "Doktor tuzsuz beslenmemi istedi.",
+      "positive": "Hekim tuzsuz beslenmemi istedi.",
+      "negative": "Hekim tuzlu beslenmemi istedi.",
+      "difficulty": "zor",
+      "category": "ek",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf97",
+      "anchor": "Banka müşterisine tazminat ödedi.",
+      "positive": "Banka müşterisine tazminat ödemesi yaptı.",
+      "negative": "Banka müşterisine tazminat ödetti.",
+      "difficulty": "zor",
+      "category": "ek",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf98",
+      "anchor": "Şüpheli emniyette avukatsız ifade verdi.",
+      "positive": "Şüpheli emniyette avukatı olmadan ifade verdi.",
+      "negative": "Şüpheli emniyette avukatı eşliğinde ifade verdi.",
+      "difficulty": "zor",
+      "category": "ek",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf99",
+      "anchor": "Araştırma, çocuklu hanelerde yoksulluğun daha yaygın olduğunu gösterdi.",
+      "positive": "Araştırma, çocuklu hanelerde yoksulluğun daha sık görüldüğünü gösterdi.",
+      "negative": "Araştırma, çocuksuz hanelerde yoksulluğun daha sık görüldüğünü gösterdi.",
+      "difficulty": "zor",
+      "category": "ek",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf100",
+      "anchor": "Akşam annem bana pilav pişirdi.",
+      "positive": "Akşamleyin annem bana pilav pişirdi.",
+      "negative": "Akşam annem bana pilav pişirtti.",
+      "difficulty": "zor",
+      "category": "ek",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf101",
+      "anchor": "Hastaya şekerli serum takıldı.",
+      "positive": "Hastaya şekerli serum bağlandı.",
+      "negative": "Hastaya şekersiz serum takıldı.",
+      "difficulty": "zor",
+      "category": "ek",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf102",
+      "anchor": "Yanıtı avukatıma yazdırdım.",
+      "positive": "Cevabı avukatıma yazdırdım.",
+      "negative": "Cevabı avukatımla birlikte yazdım.",
+      "difficulty": "zor",
+      "category": "ek",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf103",
+      "anchor": "Öğretmen bu dönem öğrencilere Sait Faik'in öykülerini okuttu.",
+      "positive": "Öğretmen bu dönem öğrencilere Sait Faik'in hikâyelerini okuttu.",
+      "negative": "Öğretmen bu dönem öğrencilere Sait Faik'in öykülerini okudu.",
+      "difficulty": "zor",
+      "category": "ek",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf104",
+      "anchor": "Bankanın takipteki alacakları geçen çeyrekte arttı.",
+      "positive": "Geçen çeyrekte bankanın takipteki alacaklarında artış oldu.",
+      "negative": "Geçen çeyrekte bankanın takipteki alacaklarında düşüş oldu.",
+      "difficulty": "zor",
+      "category": "zıtlık",
+      "subcategory": "finans"
+    },
+    {
+      "id": "tf105",
+      "anchor": "İlaç verildikten sonra hastanın tansiyonu düştü.",
+      "positive": "İlaç verildikten sonra hastanın tansiyonu indi.",
+      "negative": "İlaç verildikten sonra hastanın tansiyonu yükseldi.",
+      "difficulty": "zor",
+      "category": "zıtlık",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf106",
+      "anchor": "Yargıtay, yerel mahkemenin kararını onadı.",
+      "positive": "Yargıtay, yerel mahkemenin verdiği kararı onadı.",
+      "negative": "Yargıtay, yerel mahkemenin kararını bozdu.",
+      "difficulty": "zor",
+      "category": "zıtlık",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf107",
+      "anchor": "Kırsaldan kente göç son on yılda hızlandı.",
+      "positive": "Kırsaldan kente göç son on yılda hız kazandı.",
+      "negative": "Kırsaldan kente göç son on yılda hız kaybetti.",
+      "difficulty": "zor",
+      "category": "zıtlık",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf108",
+      "anchor": "Bu yaz deniz her zamankinden sıcaktı.",
+      "positive": "Bu yaz deniz sıcaklığı her zamankinden yüksekti.",
+      "negative": "Bu yaz deniz sıcaklığı her zamankinden düşüktü.",
+      "difficulty": "zor",
+      "category": "zıtlık",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf109",
+      "anchor": "Kardiyoloğum, düzenli yürüyüşün kalp krizi riskimi azaltacağını söyledi.",
+      "positive": "Kardiyoloğum, düzenli yürüyüşün kalp krizi riskimi düşüreceğini söyledi.",
+      "negative": "Kardiyoloğum, düzenli yürüyüşün kalp krizi riskimi artıracağını söyledi.",
+      "difficulty": "zor",
+      "category": "zıtlık",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf110",
+      "anchor": "Yeni kararla sanığın hapis süresi kısaldı.",
+      "positive": "Yeni kararla sanığın hapis süresi azaldı.",
+      "negative": "Yeni kararla sanığın hapis süresi uzadı.",
+      "difficulty": "zor",
+      "category": "zıtlık",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf111",
+      "anchor": "Araştırma, sosyal medya kullanımının yalnızlık hissini artırdığını ortaya koydu.",
+      "positive": "Araştırma, sosyal medya kullanımının yalnızlık hissinde artışa yol açtığını ortaya koydu.",
+      "negative": "Araştırma, sosyal medya kullanımının yalnızlık hissini azalttığını ortaya koydu.",
+      "difficulty": "zor",
+      "category": "zıtlık",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf112",
+      "anchor": "Boşanma davamız bir yıldır sürüyor.",
+      "positive": "Boşanma davamız başlayalı bir yıl oldu, hâlâ sonuçlanmadı.",
+      "negative": "Kiracı, kira artışına itiraz etmek için arabulucuya başvurdu.",
+      "difficulty": "kolay",
+      "category": "aile_hukuku",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf113",
+      "anchor": "Komşunun ağacının dalları bahçemize taşıyor. Ondan bu dalları budamasını isteyebilir miyim?",
+      "positive": "Komşumdan bahçemize sarkan ağaç dallarını kesmesini isteme hakkım var mı?",
+      "negative": "Apartman yönetimi, aidatını ödemeyen daireler için icra takibi başlattı.",
+      "difficulty": "kolay",
+      "category": "komşuluk_hukuku",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf114",
+      "anchor": "Avukat, tutuklu müvekkilinin tahliyesini talep etti.",
+      "positive": "Müdafi, tutuklu müvekkilinin serbest bırakılmasını istedi.",
+      "negative": "Kış lastiği fiyatları yeni sezonda yüzde 15 civarında arttı.",
+      "difficulty": "kolay",
+      "category": "ceza_muhakemesi",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf115",
+      "anchor": "Satıcı bu ürün için kanunen en az iki yıl garanti vermek zorunda.",
+      "positive": "Yasa gereği satıcının bu ürüne vereceği garanti iki yıldan kısa olamaz.",
+      "negative": "Mirasçılar, babalarından kalan tarlayı paylaşamayınca ortaklığın giderilmesi davası açtı.",
+      "difficulty": "kolay",
+      "category": "tüketici_hukuku",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf116",
+      "anchor": "Şirketin unvan değişikliği ticaret siciline tescil edildi.",
+      "positive": "Firmanın yeni unvanı ticaret siciline işlendi.",
+      "negative": "Kış lastiği takmayan ticari araç sürücülerine idari para cezası uygulanıyor.",
+      "difficulty": "kolay",
+      "category": "ticaret_hukuku",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf117",
+      "anchor": "Mirasçılar, terekenin paylaştırılması için sulh hukuk mahkemesine başvurdu.",
+      "positive": "Varisler sulh hukuk mahkemesine başvurarak mirasın paylaşılmasını istedi.",
+      "negative": "Ev sahibi takım, sezonun son maçında 1-1 berabere kaldı.",
+      "difficulty": "kolay",
+      "category": "miras_hukuku",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf118",
+      "anchor": "İşçinin kıdem tazminatı hakkı saklıdır.",
+      "positive": "İşçi kıdem tazminatı alma hakkını korur.",
+      "negative": "Kadıköy'deki galeride bu ay genç ressamların karma sergisi var.",
+      "difficulty": "kolay",
+      "category": "iş_hukuku",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf119",
+      "anchor": "Şüpheli, gözaltı süresi dolunca serbest bırakıldı.",
+      "positive": "Gözaltında tutulabileceği süre bittiği için şüpheli salıverildi.",
+      "negative": "Mahalledeki fırın artık sabah altıda açılıyor, ilk ekmek yedide çıkıyor.",
+      "difficulty": "kolay",
+      "category": "ceza_muhakemesi",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf120",
+      "anchor": "Sanık, delil yetersizliğinden beraat etti.",
+      "positive": "Yeterli kanıt bulunamadığı için sanık aklandı.",
+      "negative": "Sanık, adli kontrol şartıyla tutuksuz yargılanmak üzere serbest bırakıldı.",
+      "difficulty": "orta",
+      "category": "ceza_hukuku",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf121",
+      "anchor": "Fazla mesai ücretlerini ödemeyen işverene karşı dava açıldı.",
+      "positive": "İşveren, fazla çalışmanın karşılığını ödemediği için mahkemeye verildi.",
+      "negative": "Sendika ile işveren arasındaki toplu sözleşme görüşmeleri anlaşmayla sonuçlandı.",
+      "difficulty": "orta",
+      "category": "iş_hukuku",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf122",
+      "anchor": "Kira artışına yasal üst sınır getirildi.",
+      "positive": "Kiranın en fazla ne kadar artırılabileceği yasayla belirlendi.",
+      "negative": "Kiracılar, depozitonun iadesi için ev sahibine noter aracılığıyla ihtarname gönderdi.",
+      "difficulty": "orta",
+      "category": "kira_hukuku",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf123",
+      "anchor": "Anayasa Mahkemesi, başvurucunun ifade özgürlüğünün ihlal edildiğine hükmetti.",
+      "positive": "AYM, başvuru sahibinin ifade özgürlüğünün çiğnendiğine karar verdi.",
+      "negative": "Anayasa Mahkemesi, bireysel başvuru sayısının geçen yıla göre arttığını açıkladı.",
+      "difficulty": "orta",
+      "category": "anayasa_hukuku",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf124",
+      "anchor": "Noterden alınmış vekâletnameyle başkası adına araç satışı yapılabiliyor mu?",
+      "positive": "Başkasının adına araç satmak için noterden alınan vekâletname kullanılabilir mi?",
+      "negative": "İkinci el araç alırken ekspertiz raporu almak zorunlu hale geliyor mu?",
+      "difficulty": "orta",
+      "category": "noterlik",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf125",
+      "anchor": "Tüketici hakem heyeti, arızalı çıkan buzdolabının bedelinin iadesine karar verdi.",
+      "positive": "Tüketici hakem heyeti, bozuk buzdolabının parasının alıcıya geri verilmesini kararlaştırdı.",
+      "negative": "Tüketici hakem heyetlerine bu yıl yapılan başvuru sayısı geçen yılın rekorunu da geride bıraktı.",
+      "difficulty": "orta",
+      "category": "tüketici_hukuku",
+      "subcategory": "hukuk"
+    },
+    {
+      "id": "tf126",
+      "anchor": "Grip oldum, iki gündür işe gidemiyorum.",
+      "positive": "Grip yüzünden iki gündür işe gidemiyorum.",
+      "negative": "Geçen hafta aldığım ayakkabılar biraz dar geldi, değiştirmeyi düşünüyorum.",
+      "difficulty": "kolay",
+      "category": "grip",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf127",
+      "anchor": "Hamileliğimin başından beri doktorumun önerdiği folik asidi kullanıyorum.",
+      "positive": "Doktorum önerdiği için hamile kaldığımdan beri folik asit alıyorum.",
+      "negative": "Şehirlerarası otobüs biletlerine bayram öncesi yeniden zam geldi.",
+      "difficulty": "kolay",
+      "category": "gebelik",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf128",
+      "anchor": "Dişlerimi fırçalarken diş etlerim kanıyor.",
+      "positive": "Fırçalama sırasında diş etimden kan geliyor.",
+      "negative": "Göz numaram yine arttı, gözlüğümü yeniletmem gerekiyor.",
+      "difficulty": "kolay",
+      "category": "diş",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf129",
+      "anchor": "Açlık kan şekerim 130 çıktı, bu yüksek mi?",
+      "positive": "Aç karnına ölçülen glikoz değerim 130, normalin üstünde mi?",
+      "negative": "Kardeşim bu yıl üniversite sınavında ilk bine girdi.",
+      "difficulty": "kolay",
+      "category": "diyabet",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf130",
+      "anchor": "Çocuğun ateşi bir türlü düşmüyor.",
+      "positive": "Ufaklığın ateşi geçmek bilmiyor.",
+      "negative": "Akşama mercimek çorbası pişirdim, yanına da salata yaptım.",
+      "difficulty": "kolay",
+      "category": "ateş",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf131",
+      "anchor": "Kalp krizi geçiren hasta yoğun bakıma alındı.",
+      "positive": "Miyokart enfarktüsü geçiren hasta yoğun bakım ünitesine yatırıldı.",
+      "negative": "Hastanenin otoparkı ücretli olunca ziyaretçiler araçlarını sokağa bırakmaya başladı.",
+      "difficulty": "kolay",
+      "category": "kardiyoloji",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf132",
+      "anchor": "Polen mevsiminde alerjim azıyor.",
+      "positive": "Çiçek tozlarının arttığı dönemde alerjim şiddetleniyor.",
+      "negative": "Bu yaz tatil için Ege kıyısında küçük bir pansiyonda oda ayırttık.",
+      "difficulty": "kolay",
+      "category": "alerji",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf133",
+      "anchor": "Kolesterolüm yüksek çıkınca doktor bana ilaç yazdı.",
+      "positive": "Doktor, tahlilde yüksek çıkan kolesterolüm için ilaç reçete etti.",
+      "negative": "Doktor, kolesterol ölçümü için on iki saat aç kalarak kan vermemi istedi.",
+      "difficulty": "orta",
+      "category": "kolesterol",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf134",
+      "anchor": "Migren ağrım genelde başımın sadece bir tarafında oluyor.",
+      "positive": "Migren krizlerimde ağrı çoğunlukla tek taraflı.",
+      "negative": "Migren için kullandığım ilaç bazen midemi bulandırıyor.",
+      "difficulty": "orta",
+      "category": "migren",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf135",
+      "anchor": "Bebeklerin ilk altı ay yalnızca anne sütüyle beslenmesi öneriliyor.",
+      "positive": "Bebeklerin ilk altı ayda sadece anne sütü alması tavsiye ediliyor.",
+      "negative": "Anne sütünün, bebeği enfeksiyonlara karşı koruyan antikorlar içerdiği uzun zamandır biliniyor.",
+      "difficulty": "orta",
+      "category": "emzirme",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf136",
+      "anchor": "Hastanede yatak doluluk oranı yüzde 90'ı aştı.",
+      "positive": "Hastanedeki yatakların onda dokuzundan fazlası şu an dolu.",
+      "negative": "Hastanede 24 yataklı yeni yoğun bakım ünitesi hizmete açıldı.",
+      "difficulty": "orta",
+      "category": "hastane",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf137",
+      "anchor": "D vitaminim çok düşük çıktı, doktor kemik erimesi riskinden bahsetti.",
+      "positive": "Tahlilde D vitamini düzeyim çok düşük çıktı. Hekim osteoporoz riskinden söz etti.",
+      "negative": "Doktor, D vitamini için her gün yarım saat kadar güneşe çıkmamı ve balık yememi önerdi.",
+      "difficulty": "orta",
+      "category": "vitamin",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf138",
+      "anchor": "Sigarayı bırakalı bir yıl oldu, nefesim eskisine göre çok daha rahat.",
+      "positive": "On iki aydır sigara içmiyorum ve artık çok daha kolay soluk alıyorum.",
+      "negative": "Sigara paketlerinin üzerine önümüzdeki aydan itibaren yeni uyarı görselleri basılacak.",
+      "difficulty": "orta",
+      "category": "sigara",
+      "subcategory": "sağlık"
+    },
+    {
+      "id": "tf139",
+      "anchor": "Antropologlar, Toroslardaki bir köyde düğün geleneklerini inceledi.",
+      "positive": "Toroslardaki bir köyde düğünlerin nasıl yapıldığını antropologlar araştırdı.",
+      "negative": "Merkez Bankası politika faizini iki puan indirdi.",
+      "difficulty": "kolay",
+      "category": "antropoloji",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf140",
+      "anchor": "Nüfus yaşlandıkça sosyal hizmetlere olan talep artıyor.",
+      "positive": "Toplum yaşlandıkça sosyal hizmetler daha fazla talep görüyor.",
+      "negative": "Kentsel dönüşüm projelerinde mahalle sakinlerinin görüşü yeterince alınmıyor.",
+      "difficulty": "kolay",
+      "category": "demografi",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf141",
+      "anchor": "Sokrates hiç kitap yazmadı. Fikirlerini Platon'dan öğreniyoruz.",
+      "positive": "Sokrates'in yazdığı bir kitap yok. Düşüncelerini Platon'un anlattıklarından biliyoruz.",
+      "negative": "Descartes'a göre kesin bilgiye ulaşmanın yolu her şeyden şüphe etmekten geçer.",
+      "difficulty": "kolay",
+      "category": "felsefe",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf142",
+      "anchor": "Türkiye'de okuryazarlık oranı son elli yılda belirgin biçimde yükseldi.",
+      "positive": "Son yarım asırda Türkiye'de okuma yazma bilenlerin oranı epey arttı.",
+      "negative": "Hava yolu şirketi filosunu genişletmek için 20 yeni uçak sipariş etti.",
+      "difficulty": "kolay",
+      "category": "eğitim",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf143",
+      "anchor": "Sosyologlara göre geniş aile yerini giderek çekirdek aileye bırakıyor.",
+      "positive": "Toplumbilimcilere göre çekirdek aile giderek geniş ailenin yerini alıyor.",
+      "negative": "Futbol federasyonu yeni sezonun fikstürünü açıkladı.",
+      "difficulty": "kolay",
+      "category": "sosyoloji",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf144",
+      "anchor": "Çocuk psikologları, okul öncesi çocuklarda ekran süresinin kısıtlanmasını öneriyor.",
+      "positive": "Çocuk psikologları, okul öncesi çağda ekran başında geçirilen zamanın sınırlandırılmasını tavsiye ediyor.",
+      "negative": "Yarın 09.00 ile 15.00 arasında şehrin bazı mahallelerinde elektrik kesintisi yapılacak.",
+      "difficulty": "kolay",
+      "category": "psikoloji",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf145",
+      "anchor": "Seçimlerde katılım oranı yüzde 84,7 oldu.",
+      "positive": "Seçmenlerin yüzde 84,7'si sandığa gitti.",
+      "negative": "Kahve fiyatlarına bu ay yine zam geldi.",
+      "difficulty": "kolay",
+      "category": "siyaset",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf146",
+      "anchor": "Köyden kente göç, büyük şehirlerde gecekondulaşmayı hızlandırdı.",
+      "positive": "Kırsaldan kentlere göçle birlikte büyük şehirlerde gecekondu yapımı hız kazandı.",
+      "negative": "Kente göç edenlerin önemli bir kısmı geçimini tarımdan sağlıyordu.",
+      "difficulty": "orta",
+      "category": "kentleşme",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf147",
+      "anchor": "Psikoloğum, inandıklarımla yaptıklarım çeliştiği için huzursuz olduğumu söyledi.",
+      "positive": "Psikoloğuma göre huzursuzluğum, davranışlarımla inandıklarımın uyuşmamasından kaynaklanıyor.",
+      "negative": "Psikoloğum, olumsuz düşünce kalıplarımı değiştirmek için bilişsel davranışçı terapi önerdi.",
+      "difficulty": "orta",
+      "category": "psikoloji",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf148",
+      "anchor": "Ekonomik kriz yıllarında boşanmaların arttığı görülüyor.",
+      "positive": "Ekonominin sarsıldığı dönemlerde daha çok çift evliliğini bitiriyor.",
+      "negative": "Türkiye'de ortalama ilk evlenme yaşı son yirmi yılda yükseldi.",
+      "difficulty": "orta",
+      "category": "aile_sosyolojisi",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf149",
+      "anchor": "Okul öncesi eğitim alan çocukların sosyal becerileri daha gelişkin oluyor.",
+      "positive": "Okul öncesinde eğitim gören çocuklar sosyal beceriler açısından daha ileride oluyor.",
+      "negative": "Okul öncesi kurumlarda öğretmen başına düşen öğrenci sayısı geçen yıla göre azaldı.",
+      "difficulty": "orta",
+      "category": "eğitim",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf150",
+      "anchor": "Kadınların iş gücüne katılım oranı son on yılda arttı.",
+      "positive": "Çalışan ya da iş arayan kadınların oranı geçtiğimiz on yılda yükseldi.",
+      "negative": "Kadın girişimcilere yönelik yeni bir hibe programının başvuruları başladı.",
+      "difficulty": "orta",
+      "category": "çalışma_sosyolojisi",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf151",
+      "anchor": "Tımar sisteminde sipahi, toprağın vergisini toplar, karşılığında savaşa asker getirirdi.",
+      "positive": "Tımar düzeninde sipahi, topraktan topladığı vergi karşılığında sefere asker götürürdü.",
+      "negative": "Devşirme sistemiyle toplanan çocuklar, saray ve ordu hizmeti için yetiştirilirdi.",
+      "difficulty": "orta",
+      "category": "tarih",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf152",
+      "anchor": "Sosyal medya, siyasi kutuplaşmayı derinleştiriyor.",
+      "positive": "Twitter, Facebook gibi platformlar siyasi kamplar arasındaki ayrışmayı keskinleştiriyor.",
+      "negative": "Partiler bu seçimde kampanya bütçelerinin büyük kısmını sosyal medya reklamlarına ayırdı.",
+      "difficulty": "orta",
+      "category": "medya",
+      "subcategory": "sosyal_bilimler"
+    },
+    {
+      "id": "tf153",
+      "anchor": "Uçağım iki saat rötarlı kalktı.",
+      "positive": "Uçağım planlanandan iki saat geç havalandı.",
+      "negative": "Oğlum bu dönem piyano dersine başladı, haftada iki gün gidiyor.",
+      "difficulty": "kolay",
+      "category": "seyahat",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf154",
+      "anchor": "Dünyanın en yüksek dağı hangisi?",
+      "positive": "Yeryüzündeki en yüksek dağın adı ne?",
+      "negative": "Amazon Nehri hangi kıtadan geçer?",
+      "difficulty": "kolay",
+      "category": "coğrafya",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf155",
+      "anchor": "Hafta sonu sahilde uzun bir yürüyüş yaptık.",
+      "positive": "Hafta sonu deniz kenarında epey yürüdük.",
+      "negative": "Mutfak dolabının menteşesi kırıldı, kapağı yerinden çıktı.",
+      "difficulty": "kolay",
+      "category": "gündelik",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf156",
+      "anchor": "Yarın İzmir'e gidecek tren seferleri iptal edildi.",
+      "positive": "İzmir'e yarın yapılması planlanan tren seferleri iptal oldu.",
+      "negative": "Kızım okulda düzenlenen resim yarışmasında birinci oldu.",
+      "difficulty": "kolay",
+      "category": "ulaşım",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf157",
+      "anchor": "Ayasofya, Bizans döneminde katedral olarak inşa edildi.",
+      "positive": "Ayasofya, Bizans döneminde katedral olarak kullanılmak üzere yapıldı.",
+      "negative": "Ayasofya'nın kubbesi, yapıldığı dönemde dünyanın en büyük kubbelerinden biriydi.",
+      "difficulty": "orta",
+      "category": "mimari",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf158",
+      "anchor": "Kar nedeniyle yarın okullar tatil.",
+      "positive": "Kar yüzünden yarın okullarda eğitime ara verilecek.",
+      "negative": "Kar nedeniyle 40 köy yolu ulaşıma kapandı, ekipler çalışma başlattı.",
+      "difficulty": "orta",
+      "category": "hava_durumu",
+      "subcategory": "genel"
+    },
+    {
+      "id": "tf159",
+      "anchor": "Kredi kartında sadece asgari ödemeyi yaparsan kalan borca faiz işler.",
+      "positive": "Kredi kartı borcunun yalnızca asgari tutarını ödersen kalan kısma faiz uygulanır.",
+      "negative": "Kredi kartlarında yapılabilecek taksit sayısına bu ay yeni sınırlamalar getirildi.",
+      "difficulty": "orta",
+      "category": "kredi_kartı",
+      "subcategory": "finans"
+    }
+  ],
+  "config": {
+    "success_threshold": 0.85,
+    "margin_threshold": 0.2
+  }
+}

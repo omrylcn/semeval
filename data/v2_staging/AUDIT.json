@@ -1,0 +1,6027 @@
+{
+  "summary": {
+    "information_retrieval": {
+      "checked": 192,
+      "critical": 0,
+      "major": 2,
+      "minor": 8,
+      "checked_note": "48 sorgu ve 144 doküman"
+    },
+    "semantic_similarity": {
+      "checked": 160,
+      "critical": 0,
+      "major": 3,
+      "minor": 13
+    },
+    "linguistic_robustness": {
+      "checked": 120,
+      "critical": 0,
+      "major": 10,
+      "minor": 10
+    },
+    "vector_arithmetic": {
+      "checked": 80,
+      "critical": 0,
+      "major": 2,
+      "minor": 4
+    },
+    "retrieval_label_scan": {
+      "unlabeled_docs_in_any_top10": 753,
+      "listed_here": 319,
+      "note": "Listede yalnızca en az bir modelin ilk 5'e koyduğu etiketsiz dokümanlar ve özel gerekçe yazılanlar var. 6-10. sıradaki geri kalanların hepsi okundu ve hepsi keep_0.",
+      "add_2": 0,
+      "add_1": 1
+    }
+  },
+  "findings": [
+    {
+      "task": "information_retrieval",
+      "id": "q0",
+      "severity": "major",
+      "issue": "c2 yalnızca 'sıkı para politikası enflasyon beklentilerini düşürecek' diyor; faiz kararının enflasyonu NASIL etkilediğini anlatmıyor. Tam cevap olan c35 ile aynı dereceyi (2) almış.",
+      "action": "relabel",
+      "proposed": {
+        "relevant_docs.q0": {
+          "c35": 2,
+          "c2": 1,
+          "c0": 1,
+          "c3": 1
+        }
+      }
+    },
+    {
+      "task": "information_retrieval",
+      "id": "q11",
+      "severity": "major",
+      "issue": "Dereceler tutarsız: ÜFE verisi (c5) 2 alırken doğrudan merkez bankası politikasını anlatan c3 (enflasyon hedeflemesi) ve c35 (faiz-enflasyon aktarımı) 1 almış. Anahtar kelime sorgusunun iki ayağından birini tam karşılıyorlar. c4 (enflasyonun etkisi ve enflasyonla mücadele politikası) ise etiketsiz; dört modelin hepsi onu ilk 5'e koyuyor.",
+      "action": "relabel",
+      "proposed": {
+        "relevant_docs.q11": {
+          "c0": 2,
+          "c1": 2,
+          "c2": 2,
+          "c5": 2,
+          "c3": 2,
+          "c35": 2,
+          "c4": 1
+        }
+      }
+    },
+    {
+      "task": "information_retrieval",
+      "id": "q5",
+      "severity": "minor",
+      "issue": "c28 (bankaların DİBS portföyündeki ağırlık) ihale sonucu hakkında bilgi vermiyor; 1 puan cömert. c29 (getiri eğrisi) da sınırda ama tahvil faizi verdiği için 1 savunulabilir.",
+      "action": "relabel",
+      "proposed": {
+        "relevant_docs.q5": {
+          "c25": 2,
+          "c29": 1
+        }
+      }
+    },
+    {
+      "task": "information_retrieval",
+      "id": "q3",
+      "severity": "minor",
+      "issue": "c23 (TCMB swap ihaleleri) dolar kurunun bugün nasıl hareket ettiğini söylemiyor; 1 puan cömert. Dört modelden üçü onu ilk 10'a bile almıyor.",
+      "action": "relabel",
+      "proposed": {
+        "relevant_docs.q3": {
+          "c19": 2
+        }
+      }
+    },
+    {
+      "task": "information_retrieval",
+      "id": "c7",
+      "severity": "minor",
+      "issue": "Yapay isim: 'X Bankası'. Brief'in doğallık kuralına aykırı.",
+      "action": "fix",
+      "proposed": {
+        "corpus.c7": "Gediz Bankası hisseleri bugün yüzde 5,2 değer kazandı. Bankanın açıkladığı güçlü bilanço yatırımcılar tarafından olumlu karşılandı; özkaynak kârlılığı yüzde 18'e yükseldi."
+      }
+    },
+    {
+      "task": "information_retrieval",
+      "id": "c8",
+      "severity": "minor",
+      "issue": "Yapay isim: 'Y Teknoloji'.",
+      "action": "fix",
+      "proposed": {
+        "corpus.c8": "Halka arz tarihi açıklanan Tuzla Yazılım, 2 milyar TL değerlemeyle Borsa İstanbul'da işlem görmeye başlayacak. Talep toplama önümüzdeki hafta başlıyor."
+      }
+    },
+    {
+      "task": "information_retrieval",
+      "id": "c9",
+      "severity": "minor",
+      "issue": "Yapay isim: 'Z Bankası'. q4'ün tek cevap dokümanı olduğundan cevap da yapay duruyor.",
+      "action": "fix",
+      "proposed": {
+        "corpus.c9": "Temettü dağıtımında en cömert şirketler listesinde enerji ve bankacılık sektörü öne çıkıyor. Akçay Bankası hisse başına 1,5 TL temettü dağıtacağını açıkladı."
+      }
+    },
+    {
+      "task": "information_retrieval",
+      "id": "c3",
+      "severity": "minor",
+      "issue": "Ders kitabı cümlesi ('... kullandığı bir para politikası stratejisidir').",
+      "action": "fix",
+      "proposed": {
+        "corpus.c3": "Türkiye 2006'dan bu yana açık enflasyon hedeflemesi uyguluyor: Merkez Bankası yıl başında bir enflasyon hedefi açıklıyor, faiz kararlarını da bu hedefe ulaşmak için alıyor. Amaç fiyat istikrarı."
+      }
+    },
+    {
+      "task": "information_retrieval",
+      "id": "c11",
+      "severity": "minor",
+      "issue": "Ders kitabı cümlesi ('... incelemeyi içerir', '... önemli bir göstergedir').",
+      "action": "fix",
+      "proposed": {
+        "corpus.c11": "Temel analizde şirketin bilançosuna, gelir tablosuna ve sektörün gidişatına bakılır. En çok kullanılan oranlardan biri F/K, yani fiyatın hisse başı kâra oranı."
+      }
+    },
+    {
+      "task": "information_retrieval",
+      "id": "c59",
+      "severity": "minor",
+      "issue": "'İK birimleri bu süreleri sözleşmeyle artırabilir' hem yanlış hem yapay: süreyi İK birimi değil, iş sözleşmesi ya da toplu iş sözleşmesi artırır.",
+      "action": "fix",
+      "proposed": {
+        "corpus.c59 (son cümle)": "Bu süreler iş sözleşmesi ya da toplu iş sözleşmesiyle artırılabilir ama kanuni sürenin altına inilemez."
+      }
+    },
+    {
+      "task": "semantic_similarity",
+      "id": "tf112",
+      "severity": "major",
+      "issue": "Positive'teki 'ayrılık davası' Türk hukukunda boşanmadan ayrı bir kurumdur (TMK'deki ayrılık kararı). Hukuk domaininde positive farklı bir dava türünü anlatıyor.",
+      "action": "fix",
+      "proposed": {
+        "positive": "Eşimle aramızdaki boşanma süreci on iki aydır mahkemede bitmedi."
+      }
+    },
+    {
+      "task": "semantic_similarity",
+      "id": "tf67",
+      "severity": "major",
+      "issue": "Positive 'Dönemin sonunda hocalara öğrencileri not verdi' bozuk ve iki türlü okunabiliyor ('öğrencileri' özne mi nesne mi?). Bu bir rol testi; yönü belirsiz bir positive testi bozar.",
+      "action": "fix",
+      "proposed": {
+        "positive": "Dönem bitince öğretmenler için değerlendirme formlarını öğrenciler doldurdu."
+      }
+    },
+    {
+      "task": "semantic_similarity",
+      "id": "tf143",
+      "severity": "major",
+      "issue": "Positive'teki 'kalabalık aile' (çok çocuklu) ile anchor'daki 'geniş aile' (birkaç kuşağın birlikte yaşadığı aile) sosyolojide farklı kavramlar. Ayrıca 'Toplum bilimciler' bitişik yazılır.",
+      "action": "fix",
+      "proposed": {
+        "positive": "Toplumbilimciler, birkaç kuşağın bir arada yaşadığı ailelerin yerini anne, baba ve çocuklardan oluşan hanelerin aldığını söylüyor."
+      }
+    },
+    {
+      "task": "semantic_similarity",
+      "id": "tf68",
+      "severity": "minor",
+      "issue": "'Halk otobüsü' (özel işletme) ile 'belediye otobüsü' aynı şey değil; positive küçük bir bilgi değiştiriyor.",
+      "action": "fix",
+      "proposed": {
+        "positive": "Kırmızıda duran taksiye arkadan gelen belediye otobüsü vurdu."
+      }
+    },
+    {
+      "task": "semantic_similarity",
+      "id": "tf66",
+      "severity": "minor",
+      "issue": "Positive 'adam' diyerek oğlun yetişkin olduğunu varsayıyor; anchor'da bu bilgi yok.",
+      "action": "fix",
+      "proposed": {
+        "positive": "Annesi, diyalize giren oğlu için kendi böbreğini verdi."
+      }
+    },
+    {
+      "task": "semantic_similarity",
+      "id": "tf83",
+      "severity": "minor",
+      "issue": "Anchor hisselerin sayıca çoğunluğunu söylüyor, positive portföy ağırlığını (değer). Portföy tahvil de içerebilir; anlam tam örtüşmüyor.",
+      "action": "fix",
+      "proposed": {
+        "positive": "Fonun elindeki payların büyük kısmı teknoloji firmalarına ait."
+      }
+    },
+    {
+      "task": "semantic_similarity",
+      "id": "tf102",
+      "severity": "minor",
+      "issue": "Negative 'Dilekçeyi avukatıma yazdım' anlamca tuhaf (dilekçe avukata yazılmaz). Okuyan bunu yazım hatası sanabilir.",
+      "action": "fix",
+      "proposed": {
+        "negative": "Dilekçeyi avukatımla yazdım."
+      }
+    },
+    {
+      "task": "semantic_similarity",
+      "id": "tf113",
+      "severity": "minor",
+      "issue": "Positive'teki 'kesmesini' ağacın kesilmesi olarak da okunabilir; anchor yalnızca budamadan söz ediyor.",
+      "action": "fix",
+      "proposed": {
+        "positive": "Yan komşumun ağacı dallarını bizim tarafa sarkıtıyor; dalları kestirmesini isteme hakkım var mı?"
+      }
+    },
+    {
+      "task": "semantic_similarity",
+      "id": "tf135",
+      "severity": "minor",
+      "issue": "'Yenidoğan' ilk 28 günü kapsar; 'ilk yarım yıl' ile çelişiyor.",
+      "action": "fix",
+      "proposed": {
+        "positive": "Bebeklere ilk yarım yıl boyunca anne sütü dışında bir şey verilmemesi tavsiye ediliyor."
+      }
+    },
+    {
+      "task": "semantic_similarity",
+      "id": "tf156",
+      "severity": "minor",
+      "issue": "'Trenleri kaldırıldı' seferlerin temelli kaldırılması olarak da okunabilir; anchor yalnızca yarınki seferlerin iptalinden söz ediyor.",
+      "action": "fix",
+      "proposed": {
+        "positive": "Yarın İzmir'e tren yok, seferler yapılmayacak."
+      }
+    },
+    {
+      "task": "semantic_similarity",
+      "id": "tf133",
+      "severity": "minor",
+      "issue": "'Kan yağları' (trigliserit vb.) kolesterolden geniş bir kavram; küçük bilgi kayması.",
+      "action": "fix",
+      "proposed": {
+        "positive": "Tahlilde kolesterol yüksek çıkınca hekim bana ilaç verdi."
+      }
+    },
+    {
+      "task": "semantic_similarity",
+      "id": "tg0",
+      "severity": "minor",
+      "issue": "Ders kitabı dili: 'Ülkemizin yönetim merkezi olan şehir hangisidir?'",
+      "action": "fix",
+      "proposed": {
+        "positive": "Türkiye'de hükümet merkezi hangi şehir?"
+      }
+    },
+    {
+      "task": "semantic_similarity",
+      "id": "tg8",
+      "severity": "minor",
+      "issue": "Ders kitabı cümlesi; üç cümleden ikisi 'önemli' kelimesiyle bitiyor.",
+      "action": "fix",
+      "proposed": {
+        "positive": "Sağlıklı yaşamak istiyorsan sporu aksatmayacaksın."
+      }
+    },
+    {
+      "task": "semantic_similarity",
+      "id": "tg10",
+      "severity": "minor",
+      "issue": "Çeviri kokan positive: 'insana büyük keyif veren bir okuma sunuyor'.",
+      "action": "fix",
+      "proposed": {
+        "positive": "Bu kitabı okurken çok keyif alıyorum."
+      }
+    },
+    {
+      "task": "semantic_similarity",
+      "id": "tf142",
+      "severity": "minor",
+      "issue": "Positive'te çeviri kokan, kaskatı üslup ('kayda değer ölçüde', 'geçtiğimiz yarım asırda').",
+      "action": "fix",
+      "proposed": {
+        "positive": "Son yarım asırda ülkede okuma yazma bilenlerin oranı epey arttı."
+      }
+    },
+    {
+      "task": "semantic_similarity",
+      "id": "tf152",
+      "severity": "minor",
+      "issue": "'Toplumsal ağlar' sosyal medya için kullanılmayan, yapay bir karşılık.",
+      "action": "fix",
+      "proposed": {
+        "positive": "Twitter, Facebook gibi platformlar siyasi kamplar arasındaki ayrışmayı keskinleştiriyor."
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "m4",
+      "severity": "major",
+      "issue": "Tek kelimelik çift (banka/bankada). Brief'teki bilinen kusur 3 düzeltilmemiş; cümle modeli için bağlam yok.",
+      "action": "fix",
+      "proposed": {
+        "original": "Kredi kartı borcumu bankanın şubesinden ödedim.",
+        "modified": "Kredi kartı borcumu bankanın şubesinde ödedim."
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "m5",
+      "severity": "major",
+      "issue": "Tek kelimelik çift (borsa/borsada). Bilinen kusur 3.",
+      "action": "fix",
+      "proposed": {
+        "original": "Bu yıl borsada epey para kaybettim.",
+        "modified": "Bu yıl borsadan epey para kaybettim."
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "m8",
+      "severity": "major",
+      "issue": "İki kelimelik çift. Ayrıca 'hisse senetlerindeki' başı olmayan, askıda bir -deki yapısı; tek başına doğal değil.",
+      "action": "fix",
+      "proposed": {
+        "original": "Hisse senedi fiyatı bugün sert düştü.",
+        "modified": "Hisse senetlerinin fiyatları bugün sert düştü."
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "m9",
+      "severity": "major",
+      "issue": "İki kelimelik çift (merkez bankası/bankasının). Bilinen kusur 3.",
+      "action": "fix",
+      "proposed": {
+        "original": "Merkez bankası kararı piyasaları rahatlattı.",
+        "modified": "Merkez bankasının kararı piyasaları rahatlattı."
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "m34",
+      "severity": "major",
+      "issue": "Bildirim cümlesi soru cümlesine çevrilmiş: biri iddia ediyor, öteki soruyor. Anlamın korunduğu tartışmalı; anlam korunmalı kategorisinde yeri yok.",
+      "action": "fix",
+      "proposed": {
+        "original": "İç göç, büyükşehirlerdeki kira artışını hızlandırıyor mu?",
+        "modified": "İç göç, büyükşehirlerdeki kira artışını hızlandırır mı?"
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "m39",
+      "severity": "minor",
+      "issue": "'Bayram dönüşlerinde' (çoğul) belirli bir olayı alışkanlığa çeviriyor; anlam hafifçe kayıyor.",
+      "action": "fix",
+      "proposed": {
+        "modified": "Bayram dönüşünde otoyollardaki trafik akşam saatlerinde yoğunlaştı."
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "t0",
+      "severity": "major",
+      "issue": "Tek kelime (enflasyon/enfilasyon). Bilinen kusur 3.",
+      "action": "fix",
+      "proposed": {
+        "correct": "Enflasyon bu ay beklentilerin üzerinde geldi.",
+        "typo": "Enfilasyon bu ay beklentilerin üzerinde geldi."
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "t3",
+      "severity": "major",
+      "issue": "Tek kelime (yatırım/yatirim). Bilinen kusur 3.",
+      "action": "fix",
+      "proposed": {
+        "correct": "Yatırım fonlarında getiri bu yıl düşük kaldı.",
+        "typo": "Yatirim fonlarinda getiri bu yil dusuk kaldi."
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "t5",
+      "severity": "major",
+      "issue": "Tek kelime (faiz/faiiz). Bilinen kusur 3.",
+      "action": "fix",
+      "proposed": {
+        "correct": "Kredi kartı faizi yine arttı mı?",
+        "typo": "Kredi kartı faiizi yine arttı mı?"
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "t7",
+      "severity": "major",
+      "issue": "Tek kelime (büyüme/byüme). Bilinen kusur 3.",
+      "action": "fix",
+      "proposed": {
+        "correct": "Ekonomide büyüme üçüncü çeyrekte yavaşladı.",
+        "typo": "Ekonomide byüme üçüncü çeyrekte yavaşladı."
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "t9",
+      "severity": "major",
+      "issue": "Tek kelime (portföy/portfoy). Bilinen kusur 3.",
+      "action": "fix",
+      "proposed": {
+        "correct": "Portföyümün yarısı altında duruyor.",
+        "typo": "Portfoyumun yarisi altinda duruyor."
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "t12",
+      "severity": "minor",
+      "issue": "Türkçe karaktersiz yazım yarım: 'Göç' ve 'zorlanıyor' korunmuş, ötekiler bozulmuş. Gerçek kullanıcıda bu karışım pek görülmez.",
+      "action": "fix",
+      "proposed": {
+        "typo": "Goc eden ailelerin cocuklari okula uyum saglamakta zorlaniyor."
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "t39",
+      "severity": "minor",
+      "issue": "Tür etiketi yanlış: değişiklik büyük/küçük harf değil, küçük ı→i (noktalı/noktasız) karışıklığı.",
+      "action": "relabel",
+      "proposed": {
+        "type": "ı_i"
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "n22",
+      "severity": "minor",
+      "issue": "'hâlâ boş koltuk yok' doğal bir olumsuzlama değil ('hâlâ' ile 'yok' birlikte tuhaf duruyor).",
+      "action": "fix",
+      "proposed": {
+        "sentence2": "Akşamki Ankara treninde artık boş koltuk yok."
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "n28",
+      "severity": "minor",
+      "issue": "Tür etiketi yanlış: 'reddetmedi/reddetti' düz olumsuzluk ekidir, çift olumsuzluk değil.",
+      "action": "relabel",
+      "proposed": {
+        "type": "olumsuzluk_eki"
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "n1",
+      "severity": "minor",
+      "issue": "İki kelimelik, bağlamsız başlık cümlesi (eski set). Yeni öğelerin cümle uzunluğuyla uyumsuz.",
+      "action": "fix",
+      "proposed": {
+        "sentence1": "Borsa İstanbul'da ana endeks bugün yükseldi.",
+        "sentence2": "Borsa İstanbul'da ana endeks bugün yükselmedi."
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "n4",
+      "severity": "minor",
+      "issue": "İki kelimelik, bağlamsız başlık cümlesi (eski set). Yeni öğelerin cümle uzunluğuyla uyumsuz.",
+      "action": "fix",
+      "proposed": {
+        "sentence1": "Yıllık enflasyon eylülde yükseldi.",
+        "sentence2": "Yıllık enflasyon eylülde düştü."
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "n5",
+      "severity": "minor",
+      "issue": "İki kelimelik, bağlamsız başlık cümlesi (eski set). Yeni öğelerin cümle uzunluğuyla uyumsuz.",
+      "action": "fix",
+      "proposed": {
+        "sentence1": "Dolar bu hafta TL karşısında güçlendi.",
+        "sentence2": "Dolar bu hafta TL karşısında zayıfladı."
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "n6",
+      "severity": "minor",
+      "issue": "İki kelimelik, bağlamsız başlık cümlesi (eski set). Yeni öğelerin cümle uzunluğuyla uyumsuz.",
+      "action": "fix",
+      "proposed": {
+        "sentence1": "Borsa bu yıl yatırımcısına kazandırdı.",
+        "sentence2": "Borsa bu yıl yatırımcısına kaybettirdi."
+      }
+    },
+    {
+      "task": "linguistic_robustness",
+      "id": "n7",
+      "severity": "minor",
+      "issue": "İki kelimelik, bağlamsız başlık cümlesi (eski set). Yeni öğelerin cümle uzunluğuyla uyumsuz.",
+      "action": "fix",
+      "proposed": {
+        "sentence1": "Bankalar konut kredisi faizini bu ay artırdı.",
+        "sentence2": "Bankalar konut kredisi faizini bu ay azalttı."
+      }
+    },
+    {
+      "task": "vector_arithmetic",
+      "id": "a7",
+      "severity": "major",
+      "issue": "Cevap 'köpek', c'nin ('köpek yavrusu') içinde geçiyor; model c'nin kelime parçasından cevabı bulur, ilişkiyi öğrenmesine gerek kalmaz.",
+      "action": "fix",
+      "proposed": {
+        "a": "köpek",
+        "b": "enik",
+        "c": "kuzu",
+        "d": "koyun"
+      }
+    },
+    {
+      "task": "vector_arithmetic",
+      "id": "a19",
+      "severity": "major",
+      "issue": "Cevap 'tahvil piyasası' c'yi ('tahvil') içeriyor, yani yüzeysel ipucu var. 'borsa : hisse' ilişkisi de zayıf: borsada tahvil de işlem görür.",
+      "action": "drop",
+      "proposed": {}
+    },
+    {
+      "task": "vector_arithmetic",
+      "id": "a49",
+      "severity": "minor",
+      "issue": "d = 'daha ' + c. İlişki ek değil ayrı bir kelime; çözüm dizgiden okunuyor.",
+      "action": "fix",
+      "proposed": {
+        "a": "Türkçe",
+        "b": "Türk",
+        "c": "Alman",
+        "d": "Almanca",
+        "category": "morfoloji_ce"
+      }
+    },
+    {
+      "task": "vector_arithmetic",
+      "id": "a30",
+      "severity": "minor",
+      "issue": "'ordu : asker :: ? : gemi' için 'donanma' da makul bir cevap. Kelime dağarcığı kapalı olduğu için şu an zarar vermiyor ama vocabulary_sources 'corpus' ile genişlerse sorun çıkar.",
+      "action": "fix",
+      "proposed": {
+        "c": "koyun",
+        "d": "sürü"
+      }
+    },
+    {
+      "task": "vector_arithmetic",
+      "id": "a18",
+      "severity": "minor",
+      "issue": "Ekonomi dilinde büyümenin karşıtı olarak 'daralma' yerleşik terim; 'küçülme' daha az kullanılıyor.",
+      "action": "fix",
+      "proposed": {
+        "d": "daralma"
+      }
+    },
+    {
+      "task": "vector_arithmetic",
+      "id": "a66",
+      "severity": "minor",
+      "issue": "'faiz : mevduat :: ? : hisse' için hissenin getirisi yalnız temettü değil, değer artışı da olur. Kupon/temettü eşlemesi daha tartışmasız.",
+      "action": "fix",
+      "proposed": {
+        "a": "kupon",
+        "b": "tahvil",
+        "c": "hisse",
+        "d": "temettü"
+      }
+    }
+  ],
+  "retrieval_label_scan": [
+    {
+      "query_id": "q0",
+      "doc_id": "c4",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Enflasyonun alım gücüne etkisi ve devletin maliye politikası; merkez bankası faizinin enflasyona etkisini anlatmıyor."
+    },
+    {
+      "query_id": "q0",
+      "doc_id": "c42",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Fisher hipotezi: enflasyondan nominal faize giden ilişki; MB faiz kararının etkisi değil."
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "c107",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "c19",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "c26",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 9,
+        "ytu-cosmos-e5-large": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "c15",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "c24",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 10
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "c32",
+      "found_by": [
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "c34",
+      "found_by": [
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q1",
+      "doc_id": "c83",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q2",
+      "doc_id": "c17",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Tüketici kredisi faizi, konut kredisi değil."
+    },
+    {
+      "query_id": "q2",
+      "doc_id": "c37",
+      "found_by": [
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Taşıt kredisi faizi, konut değil."
+    },
+    {
+      "query_id": "q2",
+      "doc_id": "c141",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Konut kredisi erken ödeme tazminatı; faiz düzeyi hakkında bilgi yok."
+    },
+    {
+      "query_id": "q2",
+      "doc_id": "c48",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 7,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q2",
+      "doc_id": "c25",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q2",
+      "doc_id": "c26",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 6,
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q3",
+      "doc_id": "c6",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 9
+      },
+      "verdict": "keep_0",
+      "reason": "BIST 100 kapanışı; kurla ilgisi yok."
+    },
+    {
+      "query_id": "q3",
+      "doc_id": "c20",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Euro/TL paritesi; dolar kuru değil."
+    },
+    {
+      "query_id": "q3",
+      "doc_id": "c22",
+      "found_by": [
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Mevduattaki döviz miktarı; günlük kur hareketi yok."
+    },
+    {
+      "query_id": "q3",
+      "doc_id": "c45",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 8,
+        "bge-m3": 10,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q3",
+      "doc_id": "c26",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "bilge-1b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 9,
+        "bge-m3": 7,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q3",
+      "doc_id": "c7",
+      "found_by": [
+        "bilge-1b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q3",
+      "doc_id": "c21",
+      "found_by": [
+        "bge-m3",
+        "bilge-1b",
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 10,
+        "qwen3-emb-0.6b": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q4",
+      "doc_id": "c39",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "TMSF mevduat sigortası; temettü yok."
+    },
+    {
+      "query_id": "q4",
+      "doc_id": "c47",
+      "found_by": [
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Temettü verimi kavramı; hiçbir banka adı vermiyor."
+    },
+    {
+      "query_id": "q4",
+      "doc_id": "c14",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 8,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q4",
+      "doc_id": "c38",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 6,
+        "qwen3-emb-0.6b": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q4",
+      "doc_id": "c17",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bge-m3": 7,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q4",
+      "doc_id": "c28",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 8,
+        "ytu-cosmos-e5-large": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q4",
+      "doc_id": "c141",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 9,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "c27",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Şirket tahvili ihracı, Hazine ihalesi değil."
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "c26",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "bilge-1b",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Eurobond getirisi; ihale sonucu değil."
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "c54",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q5",
+      "doc_id": "c34",
+      "found_by": [
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "c41",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Reel faiz hesabı; kredi notuyla ilgisi yok."
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "c44",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Gecikmenin notu düşürdüğünü söylüyor ama notun nasıl hesaplandığını anlatmıyor."
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "c11",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "c103",
+      "found_by": [
+        "bilge-1b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "c42",
+      "found_by": [
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q6",
+      "doc_id": "c141",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 10,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q7",
+      "doc_id": "c34",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Bütçe açığı; cari açık değil."
+    },
+    {
+      "query_id": "q7",
+      "doc_id": "c114",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q7",
+      "doc_id": "c33",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q7",
+      "doc_id": "c32",
+      "found_by": [
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bge-m3": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q7",
+      "doc_id": "c26",
+      "found_by": [
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "ytu-cosmos-e5-large": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q7",
+      "doc_id": "c110",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q7",
+      "doc_id": "c22",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "ytu-cosmos-e5-large": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q7",
+      "doc_id": "c19",
+      "found_by": [
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q7",
+      "doc_id": "c109",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q7",
+      "doc_id": "c31",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q7",
+      "doc_id": "c127",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q8",
+      "doc_id": "c27",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Şirket tahvili ihracı; halka arz değil."
+    },
+    {
+      "query_id": "q8",
+      "doc_id": "c9",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q8",
+      "doc_id": "c12",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q8",
+      "doc_id": "c46",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Halka arzda pay dağıtım yöntemi; hangi şirketlerin arz edileceğini söylemiyor."
+    },
+    {
+      "query_id": "q8",
+      "doc_id": "c67",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "c45",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Gümüş fiyatı; altın değil."
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "c19",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "c2",
+      "found_by": [
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "c35",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 7,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "c5",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 9,
+        "ytu-cosmos-e5-large": 8,
+        "qwen3-emb-0.6b": 9
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "c24",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 9,
+        "bge-m3": 7,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "c1",
+      "found_by": [
+        "bilge-1b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "c26",
+      "found_by": [
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q9",
+      "doc_id": "c13",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q10",
+      "doc_id": "c142",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 1,
+      "ranks": {
+        "bilge-1b": 7,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 7,
+        "qwen3-emb-0.6b": 1
+      },
+      "verdict": "keep_0",
+      "reason": "Doğurganlık hızı; ekonomik büyümeyle ilgisi yok (Qwen 1. sıraya koyuyor)."
+    },
+    {
+      "query_id": "q10",
+      "doc_id": "c41",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 8,
+        "ytu-cosmos-e5-large": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q10",
+      "doc_id": "c32",
+      "found_by": [
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q10",
+      "doc_id": "c34",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 6,
+        "ytu-cosmos-e5-large": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q10",
+      "doc_id": "c7",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "ytu-cosmos-e5-large": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q10",
+      "doc_id": "c6",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 8,
+        "ytu-cosmos-e5-large": 10,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q10",
+      "doc_id": "c30",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q10",
+      "doc_id": "c12",
+      "found_by": [
+        "bilge-1b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q10",
+      "doc_id": "c5",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 10
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q10",
+      "doc_id": "c15",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q10",
+      "doc_id": "c35",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 7,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "c42",
+      "found_by": [
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 9,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Mevduat faizi ve enflasyon üzerine akademik özet; MB politikası ya da enflasyon verisi yok. Sınırda ama 0."
+    },
+    {
+      "query_id": "q11",
+      "doc_id": "c4",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "add_1",
+      "reason": "Enflasyonun etkileri ve enflasyonla mücadele politikası; anahtar kelime sorgusunda c3 düzeyinde kısmen ilgili."
+    },
+    {
+      "query_id": "q12",
+      "doc_id": "c30",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q12",
+      "doc_id": "c131",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q12",
+      "doc_id": "c53",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Kira ödememe ve iki haklı ihtar; artış sınırı değil."
+    },
+    {
+      "query_id": "q12",
+      "doc_id": "c13",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q12",
+      "doc_id": "c85",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q12",
+      "doc_id": "c51",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 10,
+        "ytu-cosmos-e5-large": 9
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q12",
+      "doc_id": "c1",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 7,
+        "bge-m3": 7,
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q12",
+      "doc_id": "c141",
+      "found_by": [
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q12",
+      "doc_id": "c45",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "c61",
+      "found_by": [
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 1,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 1,
+        "ytu-cosmos-e5-large": 10,
+        "qwen3-emb-0.6b": 1
+      },
+      "verdict": "keep_0",
+      "reason": "Anlaşmalı boşanma; sorgudaki 'evlenecek' kelimesine kapılma. Üç model ilk 2'ye koyuyor."
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "c49",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Zammı kabul etmeyen kiracı çıkarılamaz; ihtiyaç nedeniyle tahliyeyi anlatmıyor."
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "c64",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 9,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Velayet kararı; kira ile ilgisi yok."
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "c65",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 9
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "c54",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 5,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 10
+      },
+      "verdict": "keep_0",
+      "reason": "Tahliye taahhüdü; ihtiyaç nedeniyle tahliye değil."
+    },
+    {
+      "query_id": "q13",
+      "doc_id": "c62",
+      "found_by": [
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 5,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q14",
+      "doc_id": "c58",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 1,
+      "ranks": {
+        "bilge-1b": 1,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Deneme süresinde işverenin feshi; istifa ve kıdem tazminatı şartını vermiyor. Sınırda, 0."
+    },
+    {
+      "query_id": "q14",
+      "doc_id": "c53",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 8,
+        "ytu-cosmos-e5-large": 10,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q14",
+      "doc_id": "c57",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 10
+      },
+      "verdict": "keep_0",
+      "reason": "İhbar süreleri; istifada kıdem tazminatı sorusunu cevaplamıyor."
+    },
+    {
+      "query_id": "q14",
+      "doc_id": "c141",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 7,
+        "ytu-cosmos-e5-large": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q14",
+      "doc_id": "c60",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "İşsizlik ödeneği (istifada ödenmez); tazminat değil. Sınırda, 0."
+    },
+    {
+      "query_id": "q14",
+      "doc_id": "c59",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 7,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q14",
+      "doc_id": "c49",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "c58",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "c55",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 7,
+        "ytu-cosmos-e5-large": 7,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "c53",
+      "found_by": [
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "c59",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 7,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "c60",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "c52",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 9,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q15",
+      "doc_id": "c134",
+      "found_by": [
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 8,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 8,
+        "qwen3-emb-0.6b": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q16",
+      "doc_id": "c62",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 1,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 1
+      },
+      "verdict": "keep_0",
+      "reason": "Çekişmeli boşanma sebepleri; anlaşmalı boşanmanın şartlarını vermiyor. Sınırda, 0."
+    },
+    {
+      "query_id": "q16",
+      "doc_id": "c60",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q16",
+      "doc_id": "c134",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q16",
+      "doc_id": "c51",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 9,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q16",
+      "doc_id": "c65",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 8,
+        "ytu-cosmos-e5-large": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q16",
+      "doc_id": "c63",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q16",
+      "doc_id": "c55",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 9,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "c65",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 1,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 9,
+        "qwen3-emb-0.6b": 1
+      },
+      "verdict": "keep_0",
+      "reason": "Mal paylaşımı; çocuk için aylık nafaka değil (Qwen 1. sırada)."
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "c61",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 9
+      },
+      "verdict": "keep_0",
+      "reason": "Anlaşmalı boşanma şartları; iştirak nafakasından söz etmiyor."
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "c64",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 8,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Velayet ve kişisel ilişki; nafaka yok."
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "c50",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "c51",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "c55",
+      "found_by": [
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 7,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 10
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "c40",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 10,
+        "bge-m3": 8,
+        "ytu-cosmos-e5-large": 8,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "c62",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "c141",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q17",
+      "doc_id": "c52",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q18",
+      "doc_id": "c58",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Deneme süresi (iş hukuku); konu dışı."
+    },
+    {
+      "query_id": "q18",
+      "doc_id": "c69",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Garanti ve tamir süresi; cayma (iade) süresi değil."
+    },
+    {
+      "query_id": "q18",
+      "doc_id": "c59",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bge-m3": 9,
+        "ytu-cosmos-e5-large": 7,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q18",
+      "doc_id": "c134",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 7,
+        "ytu-cosmos-e5-large": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q18",
+      "doc_id": "c57",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bge-m3": 6,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q18",
+      "doc_id": "c40",
+      "found_by": [
+        "bilge-1b",
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 10,
+        "qwen3-emb-0.6b": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q18",
+      "doc_id": "c68",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 7,
+        "bge-m3": 8,
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q18",
+      "doc_id": "c52",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 9,
+        "ytu-cosmos-e5-large": 10,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q18",
+      "doc_id": "c135",
+      "found_by": [
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q19",
+      "doc_id": "c49",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 1,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 1
+      },
+      "verdict": "keep_0",
+      "reason": "Kira artışı; ayıplı mal değil (Qwen 1. sırada)."
+    },
+    {
+      "query_id": "q19",
+      "doc_id": "c50",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q19",
+      "doc_id": "c52",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "ytu-cosmos-e5-large": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q19",
+      "doc_id": "c67",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "bilge-1b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 3
+      },
+      "verdict": "keep_0",
+      "reason": "İade istisnaları; arızalı ürün hakları değil."
+    },
+    {
+      "query_id": "q19",
+      "doc_id": "c51",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q19",
+      "doc_id": "c66",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Mesafeli satışta cayma; soru mağazadan alınmış arızalı ürün. 0."
+    },
+    {
+      "query_id": "q20",
+      "doc_id": "c74",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Düşük şeker (hipoglisemi) belirtileri; diyabet belirtisi değil."
+    },
+    {
+      "query_id": "q20",
+      "doc_id": "c75",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "bilge-1b",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Tip 1/Tip 2 farkı; belirti listesi yok."
+    },
+    {
+      "query_id": "q20",
+      "doc_id": "c73",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Prediyabet eşikleri; belirti listesi yok."
+    },
+    {
+      "query_id": "q20",
+      "doc_id": "c136",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q20",
+      "doc_id": "c90",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 8,
+        "bge-m3": 8,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q20",
+      "doc_id": "c137",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 9,
+        "ytu-cosmos-e5-large": 8,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q21",
+      "doc_id": "c76",
+      "found_by": [
+        "bilge-1b",
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Tansiyon eşikleri; diyabet değil."
+    },
+    {
+      "query_id": "q21",
+      "doc_id": "c75",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q21",
+      "doc_id": "c71",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Diyabet belirtileri; HbA1c eşiği yok."
+    },
+    {
+      "query_id": "q21",
+      "doc_id": "c74",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "c77",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Evde tansiyon ölçümü; tuz miktarı yok."
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "c80",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Düşük tansiyon; tuz sınırı vermiyor."
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "c72",
+      "found_by": [
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 9,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 9,
+        "qwen3-emb-0.6b": 9
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "c76",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 8,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q22",
+      "doc_id": "c74",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 8,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 7,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q23",
+      "doc_id": "c80",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 1,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 1
+      },
+      "verdict": "keep_0",
+      "reason": "Düşük tansiyon eşiği (90/60); 140/90'ın yüksek olup olmadığını söylemiyor. Dört model ilk 2'ye koyuyor."
+    },
+    {
+      "query_id": "q23",
+      "doc_id": "c79",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q23",
+      "doc_id": "c78",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q23",
+      "doc_id": "c89",
+      "found_by": [
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 7,
+        "qwen3-emb-0.6b": 9
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q23",
+      "doc_id": "c132",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 10,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q23",
+      "doc_id": "c88",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 9,
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q24",
+      "doc_id": "c84",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Antibiyotiğin nasıl kullanılacağı; gripte işe yarayıp yaramadığını söylemiyor."
+    },
+    {
+      "query_id": "q24",
+      "doc_id": "c85",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q24",
+      "doc_id": "c87",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q24",
+      "doc_id": "c86",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "c86",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Pnömokok aşısı; grip aşısı değil."
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "c87",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Grip ile soğuk algınlığı farkı; aşı yok."
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "c82",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "c88",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "c83",
+      "found_by": [
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q25",
+      "doc_id": "c130",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q26",
+      "doc_id": "c90",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Sıcak çarpması; bebekte ateş değil."
+    },
+    {
+      "query_id": "q26",
+      "doc_id": "c140",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Ev yangını; konu dışı."
+    },
+    {
+      "query_id": "q26",
+      "doc_id": "c77",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 7,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q26",
+      "doc_id": "c49",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q26",
+      "doc_id": "c74",
+      "found_by": [
+        "bilge-1b",
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 8,
+        "ytu-cosmos-e5-large": 10,
+        "qwen3-emb-0.6b": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q26",
+      "doc_id": "c80",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 7,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q26",
+      "doc_id": "c87",
+      "found_by": [
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q27",
+      "doc_id": "c93",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 9
+      },
+      "verdict": "keep_0",
+      "reason": "Uyku apnesi; ilaçsız uykusuzluk önerisi değil."
+    },
+    {
+      "query_id": "q27",
+      "doc_id": "c129",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Deprem çantası; konu dışı (Qwen 2. sırada)."
+    },
+    {
+      "query_id": "q27",
+      "doc_id": "c74",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 7,
+        "bge-m3": 10,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q27",
+      "doc_id": "c84",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 9,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q27",
+      "doc_id": "c77",
+      "found_by": [
+        "bilge-1b",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "qwen3-emb-0.6b": 10
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q27",
+      "doc_id": "c136",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q27",
+      "doc_id": "c80",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q28",
+      "doc_id": "c97",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 8,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Öz-belirleme kuramı; Maslow basamakları değil."
+    },
+    {
+      "query_id": "q28",
+      "doc_id": "c96",
+      "found_by": [
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Herzberg; Maslow değil."
+    },
+    {
+      "query_id": "q28",
+      "doc_id": "c99",
+      "found_by": [
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "ytu-cosmos-e5-large": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q28",
+      "doc_id": "c101",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q28",
+      "doc_id": "c63",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q28",
+      "doc_id": "c98",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "ytu-cosmos-e5-large": 9,
+        "qwen3-emb-0.6b": 9
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q28",
+      "doc_id": "c76",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 7,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q28",
+      "doc_id": "c102",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q29",
+      "doc_id": "c55",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 1,
+      "ranks": {
+        "bge-m3": 7,
+        "ytu-cosmos-e5-large": 10,
+        "qwen3-emb-0.6b": 1
+      },
+      "verdict": "keep_0",
+      "reason": "Kıdem tazminatı şartları; motivasyon değil (Qwen 1. sırada)."
+    },
+    {
+      "query_id": "q29",
+      "doc_id": "c35",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Fiyat zammı ve enflasyon; 'zam' kelimesine kapılma. Üç model 2. sıraya koyuyor."
+    },
+    {
+      "query_id": "q29",
+      "doc_id": "c57",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q29",
+      "doc_id": "c4",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 8,
+        "bge-m3": 9,
+        "ytu-cosmos-e5-large": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q29",
+      "doc_id": "c101",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 9
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q29",
+      "doc_id": "c60",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q29",
+      "doc_id": "c49",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q29",
+      "doc_id": "c59",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q29",
+      "doc_id": "c48",
+      "found_by": [
+        "bilge-1b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q29",
+      "doc_id": "c58",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 6,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q29",
+      "doc_id": "c108",
+      "found_by": [
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q30",
+      "doc_id": "c102",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Weber ve bürokrasi; anomi değil."
+    },
+    {
+      "query_id": "q30",
+      "doc_id": "c95",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bge-m3": 8,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q30",
+      "doc_id": "c112",
+      "found_by": [
+        "bilge-1b",
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "ytu-cosmos-e5-large": 7,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q30",
+      "doc_id": "c97",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 7,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q30",
+      "doc_id": "c107",
+      "found_by": [
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 8,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 8,
+        "qwen3-emb-0.6b": 9
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q30",
+      "doc_id": "c101",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 9,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q30",
+      "doc_id": "c108",
+      "found_by": [
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 7,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 10
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q31",
+      "doc_id": "c96",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Herzberg motivasyon kuramı; Marx'ın yabancılaşması değil."
+    },
+    {
+      "query_id": "q31",
+      "doc_id": "c97",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "ytu-cosmos-e5-large": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q31",
+      "doc_id": "c99",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q31",
+      "doc_id": "c102",
+      "found_by": [
+        "bge-m3",
+        "bilge-1b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 8,
+        "bge-m3": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q31",
+      "doc_id": "c100",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q31",
+      "doc_id": "c98",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 10,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q31",
+      "doc_id": "c108",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q32",
+      "doc_id": "c104",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Saint-Laguë yöntemi; D'Hondt değil (iyi bir zor negatif)."
+    },
+    {
+      "query_id": "q32",
+      "doc_id": "c11",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q32",
+      "doc_id": "c56",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q32",
+      "doc_id": "c41",
+      "found_by": [
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bge-m3": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q32",
+      "doc_id": "c47",
+      "found_by": [
+        "bilge-1b",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "qwen3-emb-0.6b": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q32",
+      "doc_id": "c89",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 9,
+        "bge-m3": 7,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q32",
+      "doc_id": "c111",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "ytu-cosmos-e5-large": 10,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q32",
+      "doc_id": "c76",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 8,
+        "ytu-cosmos-e5-large": 8,
+        "qwen3-emb-0.6b": 9
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q32",
+      "doc_id": "c46",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 6,
+        "ytu-cosmos-e5-large": 9,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q32",
+      "doc_id": "c72",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q33",
+      "doc_id": "c103",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "D'Hondt hesabı; baraj oranı yok."
+    },
+    {
+      "query_id": "q33",
+      "doc_id": "c106",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Sandalye sayısı ve seçilme yaşı; baraj oranı yok."
+    },
+    {
+      "query_id": "q33",
+      "doc_id": "c48",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 7,
+        "ytu-cosmos-e5-large": 9
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q33",
+      "doc_id": "c104",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q33",
+      "doc_id": "c47",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q33",
+      "doc_id": "c25",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 10
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q33",
+      "doc_id": "c49",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 7,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "c109",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Doğrulama yanlılığı; bilişsel çelişki değil."
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "c100",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 9,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "c111",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "c112",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 7,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "c136",
+      "found_by": [
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 10,
+        "qwen3-emb-0.6b": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q34",
+      "doc_id": "c99",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "c111",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Dunning-Kruger etkisi; doğrulama yanlılığı değil."
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "c108",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Bilişsel çelişkinin sigara örneği; haber seçimini açıklamıyor. c107'deki 'uyumsuz bilgiden kaçınma' cümlesi bunda yok."
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "c96",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 10
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q35",
+      "doc_id": "c112",
+      "found_by": [
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 7,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "c116",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Pamukkale travertenleri; peribacası değil."
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "c122",
+      "found_by": [
+        "bilge-1b",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "qwen3-emb-0.6b": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "c121",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "c117",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 8,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "c115",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "bilge-1b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 10,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "c123",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "c125",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 10
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q36",
+      "doc_id": "c83",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q37",
+      "doc_id": "c113",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Peribacaları; Pamukkale değil."
+    },
+    {
+      "query_id": "q37",
+      "doc_id": "c117",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "bilge-1b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Hierapolis antik kenti; beyazlığın kaynağını söylemiyor."
+    },
+    {
+      "query_id": "q37",
+      "doc_id": "c127",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q37",
+      "doc_id": "c119",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q38",
+      "doc_id": "c121",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Fırat; Suriye ve Irak'tan da geçer, soru ölçütünü karşılamaz."
+    },
+    {
+      "query_id": "q38",
+      "doc_id": "c120",
+      "found_by": [
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Van Gölü; nehir değil."
+    },
+    {
+      "query_id": "q38",
+      "doc_id": "c139",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q38",
+      "doc_id": "c119",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 10
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q38",
+      "doc_id": "c122",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q39",
+      "doc_id": "c122",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Dicle'deki Ilısu Barajı; Atatürk Barajı değil."
+    },
+    {
+      "query_id": "q39",
+      "doc_id": "c118",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Kızılırmak barajları; Atatürk Barajı değil."
+    },
+    {
+      "query_id": "q39",
+      "doc_id": "c139",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q39",
+      "doc_id": "c119",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 10
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q39",
+      "doc_id": "c120",
+      "found_by": [
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q39",
+      "doc_id": "c113",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q40",
+      "doc_id": "c124",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Hücresel solunum; fotosentez değil."
+    },
+    {
+      "query_id": "q40",
+      "doc_id": "c143",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Ay evreleri; konu dışı."
+    },
+    {
+      "query_id": "q40",
+      "doc_id": "c125",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q40",
+      "doc_id": "c128",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q40",
+      "doc_id": "c127",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 6,
+        "ytu-cosmos-e5-large": 8,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q40",
+      "doc_id": "c101",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 10,
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q41",
+      "doc_id": "c143",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Ay evreleri; tutulmanın neden seyrek olduğunu açıklamıyor."
+    },
+    {
+      "query_id": "q41",
+      "doc_id": "c128",
+      "found_by": [
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Güneş tutulması; ay tutulması değil."
+    },
+    {
+      "query_id": "q41",
+      "doc_id": "c95",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q41",
+      "doc_id": "c40",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "ytu-cosmos-e5-large": 9
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q41",
+      "doc_id": "c125",
+      "found_by": [
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q41",
+      "doc_id": "c86",
+      "found_by": [
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 5,
+      "ranks": {
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q41",
+      "doc_id": "c142",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q42",
+      "doc_id": "c130",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Deprem anında ne yapılmalı; çanta içeriği değil."
+    },
+    {
+      "query_id": "q42",
+      "doc_id": "c132",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Deprem büyüklüğü ve şiddeti; çanta değil."
+    },
+    {
+      "query_id": "q42",
+      "doc_id": "c131",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 8,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q42",
+      "doc_id": "c115",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q42",
+      "doc_id": "c67",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q42",
+      "doc_id": "c90",
+      "found_by": [
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 5,
+        "qwen3-emb-0.6b": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "c140",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 1,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 1
+      },
+      "verdict": "keep_0",
+      "reason": "Ev yangınında ne yapılmalı; deprem değil. Dört model ilk 2'ye koyuyor."
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "c132",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Büyüklük ve şiddet tanımı; davranış önerisi yok."
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "c74",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "qwen3-emb-0.6b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 8,
+        "ytu-cosmos-e5-large": 10,
+        "qwen3-emb-0.6b": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "c129",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Deprem çantası (hazırlık); sarsıntı anında ne yapılacağı değil."
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "c131",
+      "found_by": [
+        "bilge-1b",
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 6,
+        "ytu-cosmos-e5-large": 6,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q43",
+      "doc_id": "c77",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q44",
+      "doc_id": "c39",
+      "found_by": [
+        "bilge-1b",
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Mevduat sigortası; faiz vergisi değil."
+    },
+    {
+      "query_id": "q44",
+      "doc_id": "c40",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Vadeli hesabı bozmak; vergi yok."
+    },
+    {
+      "query_id": "q44",
+      "doc_id": "c41",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 7,
+        "bge-m3": 2,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 10
+      },
+      "verdict": "keep_0",
+      "reason": "Reel getiri hesabı; vergi yok."
+    },
+    {
+      "query_id": "q44",
+      "doc_id": "c141",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 2,
+      "ranks": {
+        "bilge-1b": 8,
+        "ytu-cosmos-e5-large": 10,
+        "qwen3-emb-0.6b": 2
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q44",
+      "doc_id": "c18",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 7,
+        "ytu-cosmos-e5-large": 6
+      },
+      "verdict": "keep_0",
+      "reason": "KMH; vergi yok."
+    },
+    {
+      "query_id": "q44",
+      "doc_id": "c43",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q44",
+      "doc_id": "c44",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "bge-m3"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 6,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q45",
+      "doc_id": "c18",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 1,
+      "ranks": {
+        "bilge-1b": 2,
+        "bge-m3": 1,
+        "ytu-cosmos-e5-large": 1,
+        "qwen3-emb-0.6b": 1
+      },
+      "verdict": "keep_0",
+      "reason": "Kredili mevduat hesabı; banka batması yok. 'mevduat' kelimesine kapılma, dört model 1-2. sıraya koyuyor."
+    },
+    {
+      "query_id": "q45",
+      "doc_id": "c44",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 9,
+        "ytu-cosmos-e5-large": 9
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q45",
+      "doc_id": "c40",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "bge-m3",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 7
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q45",
+      "doc_id": "c141",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 5,
+        "ytu-cosmos-e5-large": 10,
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q45",
+      "doc_id": "c38",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 7,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q45",
+      "doc_id": "c41",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "bilge-1b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 10,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q45",
+      "doc_id": "c9",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q46",
+      "doc_id": "c35",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 1,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 3,
+        "ytu-cosmos-e5-large": 7,
+        "qwen3-emb-0.6b": 1
+      },
+      "verdict": "keep_0",
+      "reason": "Faiz artırımının enflasyona etkisi; reel getiri hesabı değil (Qwen 1. sırada)."
+    },
+    {
+      "query_id": "q46",
+      "doc_id": "c0",
+      "found_by": [
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 1,
+      "ranks": {
+        "bilge-1b": 8,
+        "bge-m3": 1,
+        "ytu-cosmos-e5-large": 2,
+        "qwen3-emb-0.6b": 8
+      },
+      "verdict": "keep_0",
+      "reason": "TCMB faiz kararı haberi; reel getiriyi cevaplamıyor (BGE-M3 1. sırada)."
+    },
+    {
+      "query_id": "q46",
+      "doc_id": "c1",
+      "found_by": [
+        "bilge-1b",
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 9,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "TÜFE verisi; reel getiri hesabı yok."
+    },
+    {
+      "query_id": "q46",
+      "doc_id": "c49",
+      "found_by": [
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 3,
+      "ranks": {
+        "ytu-cosmos-e5-large": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q46",
+      "doc_id": "c3",
+      "found_by": [
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "qwen3-emb-0.6b": 3
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q46",
+      "doc_id": "c13",
+      "found_by": [
+        "qwen3-emb-0.6b",
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 6,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 9,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q46",
+      "doc_id": "c2",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b",
+        "bilge-1b"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 7,
+        "ytu-cosmos-e5-large": 4,
+        "qwen3-emb-0.6b": 6
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q46",
+      "doc_id": "c19",
+      "found_by": [
+        "bilge-1b"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q46",
+      "doc_id": "c17",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bge-m3": 7,
+        "ytu-cosmos-e5-large": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q47",
+      "doc_id": "c141",
+      "found_by": [
+        "bilge-1b",
+        "bge-m3",
+        "ytu-cosmos-e5-large",
+        "qwen3-emb-0.6b"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 3,
+        "bge-m3": 5,
+        "ytu-cosmos-e5-large": 5,
+        "qwen3-emb-0.6b": 5
+      },
+      "verdict": "keep_0",
+      "reason": "Konut kredisi erken kapama; kredi kartı değil."
+    },
+    {
+      "query_id": "q47",
+      "doc_id": "c18",
+      "found_by": [
+        "ytu-cosmos-e5-large",
+        "bilge-1b",
+        "qwen3-emb-0.6b",
+        "bge-m3"
+      ],
+      "rank": 3,
+      "ranks": {
+        "bilge-1b": 4,
+        "bge-m3": 7,
+        "ytu-cosmos-e5-large": 3,
+        "qwen3-emb-0.6b": 4
+      },
+      "verdict": "keep_0",
+      "reason": "KMH; asgari ödeme değil."
+    },
+    {
+      "query_id": "q47",
+      "doc_id": "c39",
+      "found_by": [
+        "bge-m3",
+        "bilge-1b",
+        "ytu-cosmos-e5-large"
+      ],
+      "rank": 4,
+      "ranks": {
+        "bilge-1b": 9,
+        "bge-m3": 4,
+        "ytu-cosmos-e5-large": 9
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    },
+    {
+      "query_id": "q47",
+      "doc_id": "c40",
+      "found_by": [
+        "bilge-1b",
+        "ytu-cosmos-e5-large",
+        "bge-m3"
+      ],
+      "rank": 5,
+      "ranks": {
+        "bilge-1b": 5,
+        "bge-m3": 10,
+        "ytu-cosmos-e5-large": 8
+      },
+      "verdict": "keep_0",
+      "reason": "Yalnızca alan ya da kelime ortaklığı var; soruyu cevaplamıyor."
+    }
+  ],
+  "set_level": [
+    "Triplet tavan/taban etkisi: kolay (32) ve orta (56) öğelerde dört model de %94-100 başarılı (Bilge 87/88, BGE-M3 87/88, YTÜ 88/88, Qwen 83/88). 160 öğenin 88'i modelleri birbirinden ayıramıyor. Ayrımın tamamı 72 zor öğeden geliyor: zor doğruluk Bilge 34/72, YTÜ 11/72, BGE-M3 9/72, Qwen 2/72.",
+    "Bilinen kusur 1 yeni öğelerde tekrarlanmış: 26 yeni kolay triplet (tf112-119, tf126-132, tf139-145, tf153-156) tamamen konu dışı negative kullanıyor ('Kuru fasulye pilav olmadan bana hiç tat vermiyor.' gibi). Bunlar ölçüme bilgi katmıyor; dolgu gibi duruyorlar.",
+    "Zor triplet'lerde yüzeysel ipucu var, işareti tersine. 72 zor öğenin hepsinde negative, anchor'ın tek düzenlemeli kopyası. Bu yüzden 'kelime örtüşmesi düşük olanı seç' kuralı 72/72 doğru, 'uzunluğu anchor'dan daha çok farklı olanı seç' kuralı 62/72 doğru. Tasarım (PLAN 4) bunu bilerek yapıyor ama zor katman yalnızca 'kelime örtüşmesine kanmamayı' ölçüyor. Positive'in anchor'a kelimece yakın olduğu (anlamı koruyan tek kelime değişikliği) ve negative'in başka kelimelerle anlamı bozduğu ayna öğeler eklenmezse, kelime örtüşmesini görmezden gelen bir model ödüllendirilir.",
+    "Zor triplet kategorileri mekanik dağılmış: 9 kategori × tam 8 öğe. Kategori içi kalıp tekrarı göze batıyor: 'çatı' öğelerinin negative'lerinin 6/8'i '... tarafından ...-ildi' kalıbında, 'sayı' öğelerinin positive'lerinde rakamlar hep yazıyla, negative'lerde hep rakamla yazılmış.",
+    "Retrieval tavana yakın: nDCG@10 Bilge 0.964, YTÜ 0.952, BGE-M3 0.930, Qwen3 0.842. Kaba bir BM25 (5 harf kök) 0.742 alıyor ve 48 sorgunun 29'unda 1. sıraya 2 puanlık dokümanı getiriyor. İlk üç model arasındaki fark küçük; set bu haliyle onları güvenle sıralamaya yetmeyebilir.",
+    "Retrieval'da sözcük sızıntısı: q28 (maslow), q30 (Durkheim), q32 (d'hondt), q37 (pamukkale), q39 (Atatürk Barajı) sorgularında ayırt edici özel isim doğrudan cevap dokümanında geçiyor. Bu sorgular kolay.",
+    "Retrieval uzunluk dağılımı: eski dokümanlar (c0-c34) medyan 148 karakter, yeni dokümanlar 413. Etiketli dokümanların medyanı 418, etiketsizlerin 371; belirgin bir uzunluk ipucu yok. Eski sorgular (q0-q11) kısa, telgraf üslubundaki eski dokümanlara bağlı; iki üslup bir arada.",
+    "Retrieval domain dağılımı: finans 16 sorgu (q0-q11, q44-q47), hukuk, sağlık, sosyal bilimler ve genel 8'er sorgu. Finans ağırlığı sürüyor.",
+    "Model taraması: etiketsiz doküman içinde soruyu tam cevaplayan (add_2) çıkmadı. Tek ekleme önerisi q11-c4 (add_1). Modellerin üst sıraya taşıdığı etiketsiz dokümanlar çoğunlukla kelime tuzağı: q45'te dört model de KMH dokümanını (c18) 'mevduat' kelimesi yüzünden 1-2. sıraya koyuyor; q43'te yangın dokümanı (c140), q23'te düşük tansiyon dokümanı (c80) ve q13'te boşanma dokümanı (c61, 'evlenecek' yüzünden) de aynı şekilde öne çıkıyor. Bunlar iyi zor negatifler, etiket eksiği değil.",
+    "Etiketli dokümanların ilk 10'a girememesi: q3-c23 üç modelde, q11-c5 üç modelde (BGE, YTÜ, Qwen), q14-c56 iki modelde (Bilge, Qwen) ilk 10 dışında. Qwen bunlara ek olarak q1-c12, q5-c28, q12-c49, q19-c68/c70, q20-c72, q27-c92 ve q29-c97'yi de kaçırıyor. c23 ve c28 için zaten fazla etiket bulgusu var.",
+    "Analojide kelime dağarcığı kapalı: aday listesi yalnızca analoji terimlerinden oluşuyor (a, b, c hariç). Bu yüzden 'donanma/filo', 'daralma/küçülme' gibi belirsizlikler şu an skoru bozmuyor. Ancak config'deki vocabulary_sources: ['analogies','corpus'] ayarı kodda kullanılmıyor; bu ayar devreye girerse belirsiz öğeler sorun olur.",
+    "Analojide 19/80 öğede d, c'yi dizgi olarak içeriyor (a19, a36, a38-a49, a74, a76-a79); a7'de ise c, d'yi içeriyor. Morfoloji analojilerinde bu doğal (gel→geldi). Ama alt kelime parçalarıyla çalışan modeller bu öğeleri büyük ölçüde dizge benzerliğiyle çözer. Morfoloji skoru ayrı raporlanmalı.",
+    "Robustness'te bilinen kusur 3 kısmen sürüyor: morfolojide 4 (m4, m5, m8, m9) ve yazım hatasında 5 (t0, t3, t5, t7, t9) tek ya da iki kelimelik eski çift duruyor. Olumsuzlukta 5 eski çift (n1, n4-n7) iki kelimelik başlık cümlesi.",
+    "Görevler arası konu tekrarı: kira artışına yasal sınır (m31, tf122, q12), yeni park projesi (tf82, n34), öğretmenlerin yeni müfredatı benimsemesi (tf43, n32), göç ve kira (m34), tansiyon ve grip aşısı birçok görevde geçiyor. Birebir tekrar yok ama konu havuzu dar.",
+    "Cümle başlangıçları: triplet ve robustness cümlelerinin (600) hiçbir ilk iki kelimesi %5 eşiğini aşmıyor; en sık olan 'Merkez Bankası' 5 kez. Abartı kelimeleri seyrek ('önemli' 2, 'kritik' 0)."
+  ],
+  "naturalness_overall": "Yeni üretilen içerik genel olarak doğal. Üslup çeşitliliği (forum, haber, akademik özet, mevzuat, gündelik konuşma) özellikle retrieval dokümanlarında ve yazım hatası çiftlerinde iyi; yazım hataları gerçekçi ('herkez', 'yanlız', 'şarzı', 'dediki', 'açıklanacakmı', İ/I karışıklığı). Olgu doğruluğu yüksek: denetlediğim mevzuat, sağlık ve coğrafya iddialarının hiçbirinde bariz hata bulmadım (TBK 344/350/351/352, İş K. 17 ve 53, TMK 166/606, mesafeli satış, %7 baraj, ADA ve ESH eşikleri vb.). Zararlı sağlık tavsiyesi yok. Yapaylık en çok şu iki yerde: (1) eski setten kalan, telgraf üslubundaki kısa finans cümleleri ve dokümanları; (2) yeni kolay triplet'lerin rastgele, dolgu gibi duran negative'leri. Zor triplet'lerin negative'leri bilerek mekanik (anchor + tek değişiklik), bu tasarım gereği. Ama 'tarafından' ve rakam/yazı kalıpları kategori içinde tekrar ediyor. En yapay duran öğeler: IR c7, c8, c9 ('X Bankası', 'Y Teknoloji', 'Z Bankası'), IR c3 ve c11 (ders kitabı tanımı), triplet tg0 ('Ülkemizin yönetim merkezi olan şehir hangisidir?'), tg8 ve tg10 (ders kitabı ve çeviri üslubu), tf142 ve tf152 ('kayda değer ölçüde', 'Toplumsal ağlar'), tf67 (bozuk positive), robustness m8 ('hisse senetlerindeki') ve t12 (yarım bırakılmış karaktersiz yazım)."
+}

@@ -1,0 +1,247 @@
+{
+  "sha256": "6083dbdfa89f39296d1fbad426829a7d82a5a7694a1339112ac637d4b1d88ab4",
+  "models": {
+    "qwen3-emb-0.6b": {
+      "ndcg10": 0.7685352422098783,
+      "recall10": 0.9539930555555556,
+      "full_at_1": 28,
+      "first_not_full": {
+        "q0": "c144",
+        "q1": "c10",
+        "q4": "c7",
+        "q6": "c15",
+        "q9": "c175",
+        "q10": "c177",
+        "q13": "c184",
+        "q14": "c194",
+        "q16": "c62",
+        "q17": "c64",
+        "q19": "c202",
+        "q21": "c208",
+        "q23": "c80",
+        "q29": "c58",
+        "q30": "c236",
+        "q38": "c296",
+        "q39": "c297",
+        "q42": "c274",
+        "q43": "c274",
+        "q45": "c278"
+      },
+      "hard_correct": 50,
+      "hard_misses": [
+        "tf49",
+        "tf50",
+        "tf51",
+        "tf54",
+        "tf59",
+        "tf63",
+        "tf64",
+        "tf65",
+        "tf70",
+        "tf71",
+        "tf72",
+        "tf73",
+        "tf75",
+        "tf76",
+        "tf77",
+        "tf78",
+        "tf79",
+        "tf88",
+        "tf90",
+        "tf92",
+        "tf97",
+        "tf103"
+      ],
+      "typo_legacy": 1.0,
+      "analogy_mrr": 0.27567760985816714,
+      "analogy_top1": 15,
+      "affix_top1": 8,
+      "affix_top5": 18,
+      "morphology": {
+        "correct": 34,
+        "complete": 34,
+        "ties": 0,
+        "misses": [
+          "m16",
+          "m22",
+          "m32",
+          "m36",
+          "m37",
+          "m39"
+        ]
+      },
+      "negation": {
+        "correct": 73,
+        "complete": 33,
+        "ties": 0,
+        "misses": [
+          "n13/A",
+          "n25/B",
+          "n27/B",
+          "n28/B",
+          "n33/B",
+          "n35/A",
+          "n38/B"
+        ]
+      }
+    },
+    "bilge-1b": {
+      "ndcg10": 0.9512509361905052,
+      "recall10": 0.9826388888888888,
+      "full_at_1": 43,
+      "first_not_full": {
+        "q8": "c27",
+        "q10": "c177",
+        "q15": "c191",
+        "q19": "c202",
+        "q21": "c208"
+      },
+      "hard_correct": 64,
+      "hard_misses": [
+        "tf59",
+        "tf65",
+        "tf71",
+        "tf78",
+        "tf79",
+        "tf90",
+        "tf97",
+        "tf100"
+      ],
+      "typo_legacy": 0.975,
+      "analogy_mrr": 0.6871414971057274,
+      "analogy_top1": 44,
+      "affix_top1": 15,
+      "affix_top5": 19,
+      "morphology": {
+        "correct": 35,
+        "complete": 35,
+        "ties": 0,
+        "misses": [
+          "m9",
+          "m14",
+          "m16",
+          "m25",
+          "m39"
+        ]
+      },
+      "negation": {
+        "correct": 80,
+        "complete": 40,
+        "ties": 0,
+        "misses": []
+      }
+    },
+    "bge-m3": {
+      "ndcg10": 0.9047466450930629,
+      "recall10": 0.9774305555555556,
+      "full_at_1": 38,
+      "first_not_full": {
+        "q4": "c7",
+        "q7": "c34",
+        "q8": "c27",
+        "q10": "c177",
+        "q19": "c202",
+        "q21": "c208",
+        "q28": "c95",
+        "q39": "c297",
+        "q43": "c274",
+        "q45": "c18"
+      },
+      "hard_correct": 58,
+      "hard_misses": [
+        "tf49",
+        "tf50",
+        "tf51",
+        "tf62",
+        "tf65",
+        "tf71",
+        "tf72",
+        "tf75",
+        "tf77",
+        "tf78",
+        "tf90",
+        "tf97",
+        "tf100",
+        "tf103"
+      ],
+      "typo_legacy": 0.975,
+      "analogy_mrr": 0.4153994334595017,
+      "analogy_top1": 25,
+      "affix_top1": 10,
+      "affix_top5": 16,
+      "morphology": {
+        "correct": 38,
+        "complete": 38,
+        "ties": 0,
+        "misses": [
+          "m14",
+          "m16"
+        ]
+      },
+      "negation": {
+        "correct": 78,
+        "complete": 38,
+        "ties": 0,
+        "misses": [
+          "n28/A",
+          "n38/B"
+        ]
+      }
+    },
+    "ytu-cosmos-e5-large": {
+      "ndcg10": 0.9080477593003199,
+      "recall10": 0.9895833333333334,
+      "full_at_1": 38,
+      "first_not_full": {
+        "q5": "c29",
+        "q7": "c34",
+        "q10": "c177",
+        "q16": "c194",
+        "q17": "c64",
+        "q18": "c199",
+        "q21": "c208",
+        "q30": "c236",
+        "q43": "c275",
+        "q45": "c18"
+      },
+      "hard_correct": 60,
+      "hard_misses": [
+        "tf51",
+        "tf62",
+        "tf65",
+        "tf72",
+        "tf73",
+        "tf75",
+        "tf78",
+        "tf89",
+        "tf90",
+        "tf97",
+        "tf100",
+        "tf103"
+      ],
+      "typo_legacy": 0.975,
+      "analogy_mrr": 0.5375277841959919,
+      "analogy_top1": 34,
+      "affix_top1": 11,
+      "affix_top5": 17,
+      "morphology": {
+        "correct": 37,
+        "complete": 37,
+        "ties": 0,
+        "misses": [
+          "m0",
+          "m14",
+          "m16"
+        ]
+      },
+      "negation": {
+        "correct": 79,
+        "complete": 39,
+        "ties": 0,
+        "misses": [
+          "n38/B"
+        ]
+      }
+    }
+  }
+}
