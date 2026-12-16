@@ -1,7 +1,7 @@
-"""Modelleri çalıştırır ve ham puanları part1/sonuc altına yazar.
+"""Modelleri çalıştırır ve ham puanları yanındaki sonuc/ klasörüne yazar.
 
 Ana sorular (4 görev, 407 soru) semeval kütüphanesiyle, 4. görevin ekleri buradaki
-metin listesiyle ölçülür. Örnek: python part1/calistir.py --model bge-m3 --cihaz cpu
+metin listesiyle ölçülür. Örnek: python experiments/bilge-1b/part1/calistir.py --model bge-m3 --cihaz cpu
 """
 import argparse
 import gc
@@ -17,7 +17,7 @@ from semeval.core.model_profiles import load_encoder, load_profiles
 from semeval.core.runner import TaskRunner, run_record
 
 BURASI = Path(__file__).resolve().parent
-KOK = BURASI.parent
+KOK = BURASI.parents[2]
 SORU = KOK / "data" / "test_data_v4_1.json"
 EK = BURASI / "veri" / "bilgi_mantik_v1.json"
 SONUC = BURASI / "sonuc"

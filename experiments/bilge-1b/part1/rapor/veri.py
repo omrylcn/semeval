@@ -4,12 +4,13 @@ from collections import Counter
 from math import comb, log2
 from pathlib import Path
 
-KOK = Path(__file__).resolve().parents[2]
+BOLUM = Path(__file__).resolve().parents[1]
+KOK = BOLUM.parents[2]
 MODEL = {"bilge-1b": "Bilge", "ytu-cosmos-e5-large": "YTÜ E5", "bge-m3": "BGE-M3", "qwen3-emb-0.6b": "Qwen3"}
 MS = list(MODEL)
 B = MS[0]
 IR, TR, LR, AN = json.loads((KOK / "data/test_data_v4_1.json").read_text())["tasks"].values()
-_r = {m: json.loads((KOK / f"part1/sonuc/{m}.json").read_text())["task_results"] for m in MS}
+_r = {m: json.loads((BOLUM / f"sonuc/{m}.json").read_text())["task_results"] for m in MS}
 P = [{m: {r["id"]: r for r in _r[m][i]["item_scores"]} for m in MS} for i in range(4)]
 YAZIM = {m: _r[m][2]["metrics"]["typo"] for m in MS}
 KARSIT_ORT = _r[B][2]["metrics"]["negation"]["avg_similarity"]
@@ -143,8 +144,8 @@ def ornek_adaylari():
     }
 
 # Hakem incelemesinden sonra eklenen kontroller (hakem_deneyleri.py)
-HAK = {m: json.loads((KOK / f"part1/sonuc/{m}_hakem.json").read_text()) for m in MS}
-FP32 = json.loads((KOK / "part1/sonuc/bilge-1b_fp32.json").read_text())
+HAK = {m: json.loads((BOLUM / f"sonuc/{m}_hakem.json").read_text()) for m in MS}
+FP32 = json.loads((BOLUM / "sonuc/bilge-1b_fp32.json").read_text())
 etiket = Counter(tuple(sorted(v.values(), reverse=True)) for v in rel.values())
 
 

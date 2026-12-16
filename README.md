@@ -11,6 +11,12 @@ how uncertain it is. They do not grade models.
 Status: alpha (version 0.1.0), developed and tested with Python 3.11.
 License: MIT (see `LICENSE`).
 
+## Experiments
+
+Analyses made with this library, with data, notebook and saved scores, are in
+[`experiments/`](experiments). First one: how Bilge-embedding-1B handles Turkish
+([Part 1](experiments/bilge-1b/part1), in Turkish).
+
 ## Install
 
 From a checkout of this repository:

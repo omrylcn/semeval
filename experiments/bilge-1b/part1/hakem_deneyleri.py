@@ -18,7 +18,7 @@ from semeval.core.runner import run_record
 from semeval.metrics.similarity_metrics import cosine
 
 BURASI = Path(__file__).resolve().parent
-SORU = BURASI.parent / "data" / "test_data_v4_1.json"
+SORU = BURASI.parents[2] / "data" / "test_data_v4_1.json"
 G = json.loads(SORU.read_text())["tasks"]
 
 # (fiil, kaynakta fiilden önce gelen ek söz)

@@ -11,7 +11,7 @@ git clone https://github.com/omrylcn/semeval.git
 cd semeval
 python -m venv .venv && source .venv/bin/activate
 pip install -e . jupyterlab
-jupyter lab part1/part1.ipynb
+jupyter lab experiments/bilge-1b/part1/part1.ipynb
 ```
 
 Notebook'un ilk bölümü **kayıtlı puanlarla** çalışır: model indirmez, ekran kartı istemez, bir dakikadan kısa sürer. Son hücresi istersen modelleri baştan çalıştırır.
@@ -19,9 +19,9 @@ Notebook'un ilk bölümü **kayıtlı puanlarla** çalışır: model indirmez, e
 ## Modelleri baştan çalıştırmak
 
 ```bash
-python part1/calistir.py --model bge-m3             # tek model
-python part1/calistir.py                            # dört model
-python part1/calistir.py --cihaz cpu --yigin 4      # ekran kartı yoksa
+python experiments/bilge-1b/part1/calistir.py --model bge-m3             # tek model
+python experiments/bilge-1b/part1/calistir.py                            # dört model
+python experiments/bilge-1b/part1/calistir.py --cihaz cpu --yigin 4      # ekran kartı yoksa
 ```
 
 Her model 1,2–2,5 GB iner. En büyüğü Bilge, yaklaşık 3 GB ekran kartı belleği kullanıyor. Her koşu modelin sürümünü, yönergesini, sayı hassasiyetini, paket sürümlerini ve veri dosyasının özetini de kaydeder. Bilge'nin kendi model kodunu çalıştırması gerekir (`trust_remote_code`).
@@ -30,9 +30,9 @@ Her model 1,2–2,5 GB iner. En büyüğü Bilge, yaklaşık 3 GB ekran kartı b
 
 | Dosya | İçerik |
 |---|---|
-| [`../data/test_data_v4_1.json`](../data/test_data_v4_1.json) | Ana sorular: 48 retrieval, 160 triplet, 120 dilsel dayanıklılık, 79 analogy |
+| [`../../../data/test_data_v4_1.json`](../../../data/test_data_v4_1.json) | Ana sorular: 48 retrieval, 160 triplet, 120 dilsel dayanıklılık, 79 analogy |
 | [`veri/bilgi_mantik_v1.json`](veri/bilgi_mantik_v1.json) | 4. görevin ekleri: deyim, mecaz, ölçü, mantık ve 8 ilişki × 12 sözcük çifti |
-| [`../data/`](../data) | Ana soruların önceki sürümleri ve veri kartları |
+| [`../../../data/`](../../../data) | Ana soruların önceki sürümleri ve veri kartları |
 
 Sorular bu çalışma için yazıldı; finans bültenlerindeki şirket ve rakamlar kurgu. Farklı etiketleyicilerin uyumu ölçülmedi.
 
@@ -71,4 +71,4 @@ Ana dört görev 12 ve 17 Aralık 2026'da iki kez çalıştırıldı. Dört mode
 
 ## Lisans
 
-Kod [MIT](../LICENSE), veri seti ve rapor [CC BY 4.0](../data/LICENSE.md). Ölçülen modeller kendi lisanslarına tabidir.
+Kod [MIT](../../../LICENSE), veri seti ve rapor [CC BY 4.0](../../../data/LICENSE.md). Ölçülen modeller kendi lisanslarına tabidir.
