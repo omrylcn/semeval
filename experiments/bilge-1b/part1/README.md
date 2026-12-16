@@ -2,7 +2,7 @@
 
 Makalenin birinci bölümünün verisi, kodu ve sonuçları. Amaç modelleri sıralamak değil, bir embedding modelinin Türkçede nasıl davrandığını görmek.
 
-**Rapor:** [Bilge-V1-Bolum-1.pdf](Bilge-V1-Bolum-1.pdf) (sürüm 5, 36 sayfa) · [Hakem raporuna yanıt](HAKEM_YANIT.md)
+**Rapor:** [Bilge-V1-Bolum-1.pdf](Bilge-V1-Bolum-1.pdf) (sürüm 6, 36 sayfa) · [Hakem raporuna yanıt](HAKEM_YANIT.md)
 
 ## Hızlı başlangıç
 

@@ -1,6 +1,6 @@
 # Hakem raporuna yanıt
 
-Hakem raporu 4. sürüm için yazıldı. Sayfa numaraları 5. sürüme aittir. Madde düzeyindeki veriler [`tablolar/`](tablolar) klasöründe.
+Hakem raporu 4. sürüm için yazıldı. Sayfa numaraları 5. ve 6. sürüm için geçerli. 6. sürümde girişteki embedding tanımı hakem önerisiyle düzeltildi (s. 1, 2). Madde düzeyindeki veriler [`tablolar/`](tablolar) klasöründe.
 
 **Durum:** ✅ karşılandı · 🟡 kısmen · ⬜ yapılmadı, nedeni yazıldı.
 
@@ -11,7 +11,7 @@ Hakem raporu 4. sürüm için yazıldı. Sayfa numaraları 5. sürüme aittir. M
 | nDCG sıralarla bağdaşmıyor | ✅ Hesap doğruymuş, açıklama eksikmiş. 39 query'de tek ilgili belge, 9 query'de birden çok ve dereceli ilgili belge var. Tek belgeli 39 query'de ortalama 0,953, hepsinde 0,951. s. 6, `retrieval.csv` |
 | Rol ile sözcük sırasını ayır | ✅ 72 örnek yeniden bölündü (s. 13), 48 ailelik yeni deney yapıldı (s. 14) |
 | İddiaları daralt | ✅ "Yok", "biliyor", "ezber değil" gibi cümleler test ve payda ile yeniden yazıldı. s. 25–31 |
-| Veri ve çalıştırma sürümünü sabitle | ✅ Kod, veri, ham puanlar ve notebook açık depoda, `bilge-1b-part1-v5` etiketiyle. Ayarlar s. 5'te |
+| Veri ve çalıştırma sürümünü sabitle | ✅ Kod, veri, ham puanlar ve notebook açık depoda, `bilge-1b-part1-v6` etiketiyle. Ayarlar s. 5'te |
 
 ## 54 soru
 
@@ -25,7 +25,7 @@ Hakem raporu 4. sürüm için yazıldı. Sayfa numaraları 5. sürüme aittir. M
 | 6 | ✅ | 26 beklentinin özeti s. 32'de, tam metinleri `BEKLENTI.md` ve `BEKLENTI_HAKEM.md` içinde. Sonradan kurulan açıklama s. 13'te belirtildi |
 | 7 | ✅ | Revizyon, hassasiyet, kırpma, normalizasyon, kütüphaneler. s. 5 |
 | 8 | ✅ | Dört modelin query ve STS yönergeleri olduğu gibi verildi. s. 5 |
-| 9 | ✅ | Depo, veri özeti ve ham puanlar birbirine bağlı; sürüm `bilge-1b-part1-v5` etiketiyle sabitlendi. s. 1, 36 |
+| 9 | ✅ | Depo, veri özeti ve ham puanlar birbirine bağlı; sürüm `bilge-1b-part1-v6` etiketiyle sabitlendi. s. 1, 36 |
 | 10 | ✅ | `retrieval.csv`: tam ve kısmi belgeler |
 | 11 | ✅ | Aynı skorlar kullanılıyor. q10: doğru belge 2., tek ilgili belge, DCG 1,262, ideal 2, nDCG 0,631. İlk on `retrieval.csv` içinde |
 | 12 | ✅ | `rapor/veri.py` dört model için nDCG'yi ham sıralardan yeniden hesaplayıp kayıtlı değerle karşılaştırıyor; tutmazsa hata veriyor |

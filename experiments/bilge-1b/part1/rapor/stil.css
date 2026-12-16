@@ -149,3 +149,4 @@ figure small{margin-top:2px}figure{margin:10px 0}
 .kosullar td:nth-child(2),.kosullar td:nth-child(3),.kosullar th:nth-child(2),.kosullar th:nth-child(3){text-align:left}.kosullar td:first-child{width:116px}.kosullar td{vertical-align:top}.kosullar :is(td,th):nth-child(n+4){padding-left:8px}
 #p32 table{margin:4px 0;font-size:13px}#p32 td{padding-top:1.5px;padding-bottom:1.5px}#p32 h2{margin-top:7px;font-size:17px}
 #p14 main{font-size:14px;line-height:1.44}#p14 td{padding-top:2.8px;padding-bottom:2.8px}#p14 main p:not(.cevap){margin:5px 0}#p14 h2{margin-top:10px}#p27 .cevap{margin-bottom:8px}#p27 h2{margin-top:9px}
+.cover .words{font-size:104px}.cover .ozetk p{font-size:14.1px;line-height:1.47}

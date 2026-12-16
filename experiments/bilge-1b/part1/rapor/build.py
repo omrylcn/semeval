@@ -62,12 +62,13 @@ def sayfa(ust, h1, cevap, govde, sinif="", num=""):
 
 # 2
 sayfa("Başlangıç", "Neyi, neden ölçüyoruz?",
-      "Bir embedding modeli metni sayılara çevirir. Biz bu sayıların Türkçede anlamı ne kadar iyi taşıdığını ölçüyoruz.",
-      """<p>Bilgisayar “borç verdi” ile “ödünç aldı”nın ilişkisini yazıya bakarak bilemez. <strong>Embedding modeli</strong>, her metni uzun bir sayı dizisine, yani bir vektöre çevirir. Anlamı yakın metinlerin vektörleri de yakın olmalıdır.</p>
+      "Bir embedding modeli metni sayılara çevirir. Biz bu sayıların Türkçede metinler arasındaki ilişkileri ne kadar iyi taşıdığını ölçüyoruz.",
+      """<p>Bilgisayar “borç verdi” ile “ödünç aldı”nın ilişkisini yazıya bakarak bilemez. <strong>Embedding modeli</strong>, her metni uzun bir sayı dizisine, yani bir vektöre çevirir. Amaç, metinler arasındaki ilişkinin bu vektörlerin konumundan okunabilmesidir.</p>
 <p>İki vektörün yakınlığını <strong>cosine similarity</strong> ile ölçüyoruz. Puan 1’e yaklaştıkça model iki metni daha benzer buluyor demektir. Bu bir yüzde değildir: 0,90 puan “%90 aynı anlam” anlamına gelmez. Önemli olan, doğru metnin yanlış metinden yüksek puan almasıdır.</p>
 <h2>Bir embedding modelinden ne beklemeliyiz?</h2>
-<p>Temel beklenti basit: anlamı aynı olanlar yakın, farklı olanlar uzak olsun. Ama her metin çifti için kusursuz bir mesafe beklemek doğru olmaz. Bizim beklentimiz doğru <strong>sıralama</strong>. “Akşam yemek pişirdim” cümlesine, “akşamleyin yemek pişirdim” cümlesi “akşam yemek pişirttim” cümlesinden daha yakın olmalı.</p>
-<p>Yakın olmak iki görevde iki ayrı şey demek. Aramada doğru belge soruyla <strong>aynı şeyi söylemez, onu cevaplar</strong>. Cümle eşlemede ise iki cümlenin aynı olayı anlatması gerekir:</p>""" + tablo(["Cümle", "Kaynağa göre"], [["Murat, Eren’e borç verdi.", "Kaynak. Parayı veren Murat."], ["Eren, Murat’tan ödünç aldı.", '<span class="s">Aynı olay. Para yine Murat’tan Eren’e gidiyor.</span>'], ["Murat, Eren’den ödünç aldı.", '<span class="x">Başka olay. Paranın yönü ters.</span>']], "sol") + """
+<p>Hangi metinlerin yakın olması gerektiği, modeli ne için kullandığımıza bağlı:</p>""" + tablo(["Görev", "Yakın olması beklenenler"], [["Retrieval", "Soru ile onu cevaplayan belge"], ["STS, triplet", "Aynı şeyi anlatan iki cümle"], ["Semantic routing", "Aynı isteği dile getiren mesajlar"]], "sol sik") + """
+<p>Bu yüzden anlamı farklı olan her şey uzak olmak zorunda değil. “Faiz oranları yükseldi” ile “faiz oranları düştü” karşıt bilgiler veriyor, ama “İstanbul’da yağmur yağdı” cümlesine göre birbirine yakın olmaları doğal: konuları aynı.</p>
+<p>Bizim beklentimiz bu yüzden sabit bir uzaklık değil, doğru <strong>sıralama</strong>. Aynı olayı anlatan cümle, sözcükleri çok benzese de başka bir olayı anlatan cümleden daha yakın olmalı:</p>""" + tablo(["Cümle", "Kaynağa göre"], [["Murat, Eren’e borç verdi.", "Kaynak. Parayı veren Murat."], ["Eren, Murat’tan ödünç aldı.", '<span class="s">Aynı olay. Daha yakın olmalı.</span>'], ["Murat, Eren’den ödünç aldı.", '<span class="x">Başka olay. Paranın yönü ters.</span>']], "sol sik") + """
 <h2>Nerede işe yarar?</h2>
 <p>Arama, soru-cevap ve RAG uygulamalarında kullanıcıya ya da dil modeline verilecek metni çoğu zaman bu yakınlık seçer. Yanlış metnin öne geçmesi, sonraki adımların hata riskini artırır.</p>
 """)
@@ -407,7 +408,7 @@ def uce(ad, no):
 assert [dsay(a) for a in EU] == [12, 15, 15, 1, 9, 11] and EM["ilk"] == 0 and EM["kendi"] == 81
 sayfa("Görev 4 · Bilgi ve ilişki", "Dilden fazlasını taşıyor mu?",
       "Problem: Bir metnin anlamı sözcüklerin toplamından fazlası olabilir. Model ilişkileri, deyimleri, mantığı ve sayıları ne kadar taşıyor?",
-      """<p>Bir embedding modelinden hesap yapması ya da mantık yürütmesi beklenmez. Onun işi yakın anlamı yakın tutmak. Yine de eğitim sırasında bu bilgilerin izi vektörlere yerleşmiş olabilir. Bu görevde <strong>modelin eksiğini değil, taşıdığı izi arıyoruz</strong>.</p>
+      """<p>Bir embedding modelinden hesap yapması ya da mantık yürütmesi beklenmez. Onun işi, metinler arasındaki ilişkiyi vektörlerde yansıtmak. Yine de eğitim sırasında bu bilgilerin izi vektörlere yerleşmiş olabilir. Bu görevde <strong>modelin eksiğini değil, taşıdığı izi arıyoruz</strong>.</p>
 <h2>Dört alt test</h2>"""
       + tablo(["Alt test", "Örnek", "Ölçüm"], [
           ["<b>İlişki ve analogy</b><br><small>79 soru, 8 ilişki × 12 çift</small>", "Türkiye → Ankara ise Japonya → ?", "Beklenen sözcük ilk sırada mı?"],
@@ -669,7 +670,7 @@ sayfa("Kaynaklar", "Bu çalışma neye dayanıyor?",
       "Veri, kod ve notebook açık. Buradaki sayılar kayıtlı model puanlarından yeniden hesaplanabiliyor.",
       """<h2>Veri, kod ve notebook</h2>
 <p><a href="https://github.com/omrylcn/semeval/tree/main/experiments/bilge-1b/part1"><b>github.com/omrylcn/semeval/tree/main/experiments/bilge-1b/part1</b></a></p>
-<p>Ana sorular aynı depodaki <b>data/test_data_v4_1.json</b> dosyasında, önceki sürümleri de <b>data</b> klasöründe. Bu sürümün dosyaları depoda <b>bilge-1b-part1-v5</b> etiketiyle sabitlendi. Kod MIT, veri seti ve rapor CC BY 4.0 lisanslı.</p>
+<p>Ana sorular aynı depodaki <b>data/test_data_v4_1.json</b> dosyasında, önceki sürümleri de <b>data</b> klasöründe. Bu sürümün dosyaları depoda <b>bilge-1b-part1-v6</b> etiketiyle sabitlendi. Kod MIT, veri seti ve rapor CC BY 4.0 lisanslı.</p>
 <h2>İlgili çalışmalar</h2>
 <p>Burada gördüğümüz davranışların bir bölümü başka dillerde de incelendi. <a href="https://aclanthology.org/2023.eacl-main.268/"><b>Nikolaev ve Padó (2023)</b></a>, cümle modellerinde, iki cümlede ortak geçen adların benzerliği güçlü biçimde belirlediğini, rollerin etkisinin daha düşük kaldığını gösterdi. <a href="https://aclanthology.org/N19-1131/"><b>PAWS (2019)</b></a>, sözcükleri çok benzeyen ama anlamı farklı olabilen cümle çiftlerinden oluşuyor. <a href="https://aclanthology.org/W16-2503/"><b>Linzen (2016)</b></a>, analogy testlerinde son sözcüğün komşuluğunu denetlemenin neden gerekli olduğunu anlatıyor; biz de bu kontrolü uyguladık. <a href="https://aclanthology.org/2020.acl-main.442/"><b>CheckList (2020)</b></a>, modelleri tek puan yerine davranış testleriyle incelemeyi öneriyor. <a href="https://aclanthology.org/2024.eacl-long.139/"><b>NevIR (2024)</b></a>, aramada olumsuzluğu ölçüyor. Ölçülerin tanımları için <a href="https://en.wikipedia.org/wiki/Discounted_cumulative_gain"><b>nDCG</b></a>, <a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.contingency_tables.mcnemar.html"><b>McNemar</b></a> ve <a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.multitest.multipletests.html"><b>Holm</b></a> sayfalarına bakılabilir. Türkçede geniş bir başarı karşılaştırması için <a href="https://aclanthology.org/2025.findings-emnlp.471/"><b style="white-space:nowrap">TR-MTEB (2025)</b></a> var.</p>
 <h2>Modeller</h2>
@@ -677,7 +678,7 @@ sayfa("Kaynaklar", "Bu çalışma neye dayanıyor?",
 <h2>Bu çalışmanın sınırları</h2>
 <p>Soruları ve cevapları aynı ekip hazırladı. Alt gruplar küçük, bazı sorular aynı kalıbı paylaşıyor. Deyim ve mantık sorularında birden çok okuma mümkün. Dört model farklı boyutta ve farklı eğitilmiş; farkların nedenini bu çalışma söylemez. Sonuçlar gerçek kullanıcı sorguları için bir başarı oranı değildir.</p>
 <h2>Rapor sürümleri</h2>
-<p><b>1–2</b> · 16 Aralık 2026, ilk raporlar. <b>3</b> · 17 Aralık, baştan yazılan birinci bölüm. <b>4</b> · 17 Aralık, 4. görev genişletildi. <b>5</b> · 17 Aralık, hakem incelemesinden sonra: iddialar daraltıldı, rol deneyi, bozuk yazılmış arama ve ek kontroller eklendi.</p>""")
+<p><b>1–2</b> · 16 Aralık 2026, ilk raporlar. <b>3</b> · 17 Aralık, baştan yazılan birinci bölüm. <b>4</b> · 17 Aralık, 4. görev genişletildi. <b>5</b> · 17 Aralık, hakem incelemesinden sonra: iddialar daraltıldı, rol deneyi, bozuk yazılmış arama ve ek kontroller eklendi. <b>6</b> · 17 Aralık, girişteki embedding tanımı hakem önerisiyle düzeltildi.</p>""")
 
 # Birleştirme
 SIKI = {"Modeli hangi sorularla sınadık?", "Modellere tam olarak ne gönderdik?", "Doğru belgeyi bulabiliyor mu?", "Retrieval’da nerede yanılıyor?", "Yakın anlamlar gerçekten yakın mı?", "Bu dağılım ne anlatıyor?",
@@ -686,7 +687,7 @@ SIKI = {"Modeli hangi sorularla sınadık?", "Modellere tam olarak ne gönderdik
 assert SIKI <= {x[1] for x in S}, SIKI - {x[1] for x in S}
 S = [(a, b, c, d, f"{x} siki" if b in SIKI else x, y) for a, b, c, d, x, y in S]
 N = len(S) + 1
-kapak = f'''<section class="sheet cover" id="p01"><header><span>Bilge V1 araştırması · Birinci bölüm</span><span>Sürüm 5 · 17 Aralık 2026</span></header>
+kapak = f'''<section class="sheet cover" id="p01"><header><span>Bilge V1 araştırması · Birinci bölüm</span><span>Sürüm 6 · 17 Aralık 2026</span></header>
 <div class="words" aria-hidden="true"><span>borç verdi</span><span>borç <em>aldı</em></span></div>
 <p class="marka">Bilge-embedding-1B</p>
 <h1>Türkçeyi ne kadar iyi anlıyor?</h1>
@@ -696,12 +697,12 @@ kapak = f'''<section class="sheet cover" id="p01"><header><span>Bilge V1 araşt�
 <a href="#p09"><b>2</b><span><strong>Triplet (STS)</strong>Aynı anlamı başka sözlerle tanıyabiliyor mu?</span></a>
 <a href="#p17"><b>3</b><span><strong>Dilsel dayanıklılık</strong>Ekleri, karşıtlığı ve yazım hatasını doğru tartıyor mu?</span></a>
 <a href="#p21"><b>4</b><span><strong>Bilgi ve ilişki</strong>Analogy, deyim, mantık ve sayıların izini taşıyor mu?</span></a></div>
-<div class="ozetk"><h2>Özet</h2><p>Bir embedding modelinin temel amacı, yakın anlamlı metinleri birbirine yakın, farklı anlamlıları uzak yerleştirmektir. Bilge-embedding-1B’nin Türkçede bu amaca ne ölçüde uyduğunu, kendi hazırladığımız dört görevde inceledik. Amacımız modelleri sıralamak değil, davranışı analiz etmek. Bilge 48 query’nin 43’ünde doğru belgeyi ilk sıraya, 160 triplet’in 151’inde aynı anlamlı cümleyi öne koydu. Triplet hataları, işi kimin yaptığı değiştiğinde yoğunlaşıyor. 48 cümle ailesiyle kurduğumuz kontrollü deneyde, kişi adlarının sırası doğru cümleyi desteklediğinde hepsini bildi; yanlış cümleyi desteklediğinde yalnız 14’ünü bildi. 0’dan 100’e sayıların yazılışını 101’de 100 doğrulukla buluyor, ama 81 toplamanın hiçbirinde sonucu en yakın sayı olarak bulmuyor. Sonuçlar bu soru setindeki tercihleri betimler.</p></div>
+<div class="ozetk"><h2>Özet</h2><p>Bir embedding modeli, metinleri vektörlere dönüştürerek aralarındaki ilişkileri vektör uzayında temsil etmeyi amaçlar. Hangi metinlerin yakın olması gerektiği, modelin eğitim hedefine ve kullanım amacına bağlıdır. Bu çalışmada Bilge-embedding-1B’nin Türkçede anlam benzerliğini, dilsel farkları ve sözcükler arasındaki ilişkileri ne ölçüde temsil ettiğini dört görevde inceledik. Amacımız modelleri sıralamak değil, davranışı analiz etmek. Bilge 48 query’nin 43’ünde doğru belgeyi ilk sıraya, 160 triplet’in 151’inde aynı anlamlı cümleyi öne koydu. Triplet hataları, işi kimin yaptığı değiştiğinde yoğunlaşıyor. 48 cümle ailesiyle kurduğumuz kontrollü deneyde, kişi adlarının sırası doğru cümleyi desteklediğinde hepsini bildi; yanlış cümleyi desteklediğinde yalnız 14’ünü bildi. 0’dan 100’e sayıların yazılışını 101’de 100 doğrulukla buluyor, ama 81 toplamanın hiçbirinde sonucu en yakın sayı olarak bulmuyor. Sonuçlar bu soru setindeki tercihleri betimler.</p></div>
 <div class="kaynakk"><b>Kod, veri ve notebook</b><a href="https://github.com/omrylcn/semeval/tree/main/experiments/bilge-1b/part1">github.com/omrylcn/semeval/tree/main/experiments/bilge-1b/part1</a><span>Bu bölümdeki sayılar buradaki notebook ve kodla yeniden üretilebilir. Kurulum adımları klasördeki README’de.</span></div>
 <footer><span>Veri seti: TR-EmbedEval · 4 görev</span><b>1 / {N}</b></footer></section>'''
 govde = [kapak]
 for n, (ust, h1, cevap, g, sinif, num) in enumerate(S, 2):
-    govde.append(f'<section class="sheet {sinif}" id="p{n:02}"><header><span>{ust}</span><span>Bilge V1 · Birinci bölüm · Sürüm 5</span></header><main>'
+    govde.append(f'<section class="sheet {sinif}" id="p{n:02}"><header><span>{ust}</span><span>Bilge V1 · Birinci bölüm · Sürüm 6</span></header><main>'
                  + (f'<div class="num" aria-hidden="true">{num}</div>' if num else "")
                  + f'<h1>{h1}</h1><p class="cevap">{cevap}</p>{g}</main><footer><span>TR-EmbedEval</span><b>{n} / {N}</b></footer></section>')
 fonts = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&'
@@ -710,7 +711,7 @@ css = (here / "stil.css").read_text()
 (here / "index.html").write_text(
     '<!DOCTYPE html>\n<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
     "<title>Bilge ne kadar başarılı? · Birinci bölüm</title>\n" + fonts + "<style>" + css + "</style></head><body>\n" + "\n".join(govde) + "\n</body></html>\n")
-out = KOK / "output/pdf/Bilge-V1-Bolum-1-Surum-5.pdf"
+out = KOK / "output/pdf/Bilge-V1-Bolum-1-Surum-6.pdf"
 out.parent.mkdir(parents=True, exist_ok=True)
 subprocess.run(["google-chrome", "--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--virtual-time-budget=10000",
                 f"--print-to-pdf={out}", (here / "index.html").as_uri()], check=True, capture_output=True)
