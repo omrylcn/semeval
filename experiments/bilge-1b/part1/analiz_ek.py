@@ -126,11 +126,24 @@ def matematik(s):
     )
 
 
+def ayni_onluk(s):
+    """İki aday da hedefle aynı onlukta: 1 uzaktaki, d uzaktakinden yakın mı? Onlar basamağı ipucu vermez.
+
+    Hedef 11-89. Sonu sıfır olan sayılar dışarıda. (biçim, d) -> [(hedef, yakın aday, uzak aday, doğru mu)].
+    """
+    out = {}
+    for ad, yaz in (("rakam", str), ("yazi", yaziyla)):
+        for d in (2, 3, 4, 5):
+            out[ad, d] = [(h, h + y, h + y * d, s(yaz(h), yaz(h + y)) > s(yaz(h), yaz(h + y * d)))
+                          for h in range(11, 90) for y in (1, -1) if h % 10 and 1 <= h % 10 + y * d <= 9]
+    return out
+
+
 def hepsi():
     cikti = {}
     for ad in MODELLER:
         s = Uzay(ad)
-        cikti[ad] = dict(uclu=ucluler(s), iliski=iliskiler(s), mat=matematik(s))
+        cikti[ad] = dict(uclu=ucluler(s), iliski=iliskiler(s), mat=matematik(s), onluk=ayni_onluk(s))
     return cikti
 
 

@@ -244,3 +244,27 @@ assert (sum(RAST[B]) / 20, min(RAST[B]), max(RAST[B])) == (12, 8, 18) and all(x 
 _dogru_yakin = [a for a in HAK[B]["rol"] if harf(a["kaynak"], a["B"]) > harf(a["kaynak"], a["C"])]
 assert (len(_dogru_yakin), sum(a["skor"]["B"] > a["skor"]["C"] for a in _dogru_yakin)) == (47, 13)
 assert sum(R[B][i] == 1 and x["yalniz"] == 1 for i, x in HAK[B]["analoji"].items()) == 18
+
+
+def gecis(m, dogru=("A", "B"), yanlis="C"):
+    """Yanlış cümle sabit, doğru cümlede adların yeri değişiyor: (doğrudan yanlışa, yanlıştan doğruya) geçen aile."""
+    a, b = ([x["skor"][k] > x["skor"][yanlis] for x in HAK[m]["rol"]] for k in dogru)
+    return sum(p and not q for p, q in zip(a, b)), sum(q and not p for p, q in zip(a, b))
+
+
+RAST_KAZANC = {m: [x["kazanc"] for x in HAK2[m]["query"]["deneme"]] for m in MS}
+
+
+def rast_dogru(m):
+    """20 rastgele bozmada ilk sırada kalan ve yeni gelen doğruların ortalaması, /48."""
+    return query_kayip(m, "karaktersiz")[2] + (sum(RAST_KAZANC[m]) - sum(RAST[m])) / 20
+
+
+assert [gecis(m) for m in MS] == [(33, 0), (12, 0), (10, 0), (38, 0)] and gecis(B, yanlis="D") == (22, 0)
+assert len({x["fiil"] for x in HAK[B]["rol"] if x["skor"]["A"] > x["skor"]["C"] > x["skor"]["B"]}) == 12
+_ilk, _son = ({re.findall(r"\w+", x["A"] if x["yapan_once"] else x["A"])[0] for x in HAK[B]["rol"]}, {re.sub(r"'.*", "", x["A"].split("dün ")[1]).split()[0] for x in HAK[B]["rol"]})
+assert (len(_ilk), len(_son), _ilk & _son) == (12, 12, set())
+assert all(ters2(m, "Y2", "D") == 48 for m in MS) and ters2(B, "Y2", "Y1") == 48
+assert (round(rast_dogru(B), 1), sum(RAST_KAZANC[B]) / 20) == (32.9, 1.9)
+assert [sum((v["yalniz"] == 1) and R[m][i] != 1 for i, v in HAK[m]["analoji"].items()) for m in MS][0] == 2
+assert rel["q47"] == {"c44": 2, "c36": 1} and P[0][B]["q47"]["top_ids"][0] == "c44" and "c36" not in P[0][B]["q47"]["top_ids"][:10] and round(_ndcg(B, "q47"), 2) == 0.76

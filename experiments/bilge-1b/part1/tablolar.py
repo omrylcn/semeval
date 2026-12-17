@@ -50,6 +50,7 @@ def main():
     yaz("rol_deneyi.csv", [dict(id=x["id"], fiil=x["fiil"], yapan_once=x["yapan_once"], kaynak=x["kaynak"], **{k: x[k] for k in "ABCDZY"},
                                 **{f"{m}_{k}": g(V.HAK[m]["rol"][n]["skor"][k]) for m in V.MS for k in "ABCDZY"}) for n, x in enumerate(V.HAK[V.B]["rol"])])
 
+    yaz("sayi_yakinlik.csv", [dict(model=m, bicim=b, uzak=d, hedef=h, yakin_aday=p, uzak_aday=q, dogru=k) for m in V.MS for (b, d), v in H[m]["onluk"].items() for h, p, q, k in v])
     ad = ["retrieval", "triplet", "morfoloji", "karsitlik", "analogy"]
     yaz("mcnemar.csv", [dict(gorev=ad[k], rakip=m, yalniz_bilge=V.esli(k, m)[0], yalniz_rakip=V.esli(k, m)[1], p=g(V.esli(k, m)[2]), holm_p=g(V.HOLM[k, m])) for k in range(5) for m in V.MS[1:]])
     yaz("ters_iliski_deneyi.csv", [dict(id=x["id"], **{k: x[k] for k in ("kaynak", "D", "Y1", "Y2")}, **{f"{m}_{k}": g(V.HAK2[m]["ters"][n]["skor"][k]) for m in V.MS for k in ("D", "Y1", "Y2")}) for n, x in enumerate(V.HAK2[V.B]["ters"])])

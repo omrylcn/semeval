@@ -95,7 +95,7 @@ sayfa("Veri seti", "Modeli hangi sorularla sınadık?",
           ["<b>3 · Dilsel dayanıklılık</b>", "Ek, olumsuzluk veya yazım hatası anlamı nasıl etkiliyor?", "120", "Üç alt testin kendi kuralı"],
           ["<b>4 · Bilgi ve ilişki</b>", "Analogy, deyim, mecaz, mantık ve sayılar: model bunların izini taşıyor mu?", "79 + 106", "Beklenen cevap en yakın aday"]], "sol gorev")
       + """<h2>Bu bir benchmark mı?</h2>
-<p>Hayır, bu bir <strong>analiz çalışması</strong>. Amacımız modelleri sıralamak değil, Bilge’nin nerede ve neden yanıldığını görmek. Modelleri birkaç puanlık farkla sıralamak için binlerce soru gerekir. 48 soruda %90 başarının hata payı yaklaşık ±8,5 puan, 1.000 soruda ±2, 10.000 soruda ±0,6. Bu hesap soruların birbirinden bağımsız olduğunu varsayar; aynı kalıptan türeyen sorularda gerçek belirsizlik daha büyüktür. Buna karşılık az sayıda soruyu tek tek okuyup her hatayı inceleyebiliyoruz. Öteki üç model bu yüzden yarışmacı değil, karşılaştırma noktası.</p>
+<p>Hayır, bu bir <strong>analiz çalışması</strong>. Amacımız modelleri sıralamak değil, Bilge’nin nerede ve neden yanıldığını görmek. Modelleri birkaç puanlık farkla sıralamak çok daha fazla soru ister; kesin sayı, aranan farka ve modellerin kaç soruda ayrıştığına bağlı. 48 soruda %90 başarının hata payı yaklaşık ±8,5 puan, 1.000 soruda ±2, 10.000 soruda ±0,6. Bu hesap soruların birbirinden bağımsız olduğunu varsayar; aynı kalıptan türeyen sorularda gerçek belirsizlik daha büyüktür. Buna karşılık az sayıda soruyu tek tek okuyup her hatayı inceleyebiliyoruz. Öteki üç model bu yüzden yarışmacı değil, karşılaştırma noktası.</p>
 <h2>Sorular nasıl hazırlandı?</h2>
 <p>Metinler bu çalışma için yazıldı; gerçek kullanıcı kayıtlarından alınmadı. Finans, hukuk, sağlık, sosyal bilimler ve genel konular olmak üzere beş alanı kapsıyorlar. Finans bültenlerindeki şirketler ve rakamlar kurgu.</p>
 <p>Her sorunun doğru cevabı baştan belirlendi. Yanına modeli şaşırtabilecek yanlış seçenekler kondu. Bunların zor olanlarına <strong>hard negative</strong> deniyor: konusu ve sözcükleri doğruya çok benziyor, anlamı farklı.</p>
@@ -115,12 +115,12 @@ sayfa("Yöntem", "Modellere tam olarak ne gönderdik?",
       + tablo(["Model", "Query’nin önüne", "STS’de iki cümlenin önüne"], [[f"<b>{MODEL[m]}</b>", yon(m, "query"), yon(m, "sts")] for m in MS], "sol yonerge")
       + """<p>Bilge, Qwen3 ve YTÜ E5’in query yönergeleri model kartlarından. Bilge’nin STS yönergesi de kendi kartından. YTÜ E5 ve Qwen3 için STS yönergesi kartlarında yok; e5-instruct ailesinin yaygın yönergesini biz seçtik. BGE-M3’ün yalnız yoğun (dense) vektörünü kullandık.</p>
 <h2>Teknik ayarlar</h2>"""
-      + tablo(["Model", "Vektör nasıl çıkıyor?", "Sayı biçimi", "Revizyon"], [
+      + tablo(["Model", "Vektör nasıl çıkıyor?", "Ağırlık biçimi", "Revizyon"], [
           ["Bilge", "Bütün tokenların ortalaması", "float16", "fe3d333f"], ["YTÜ E5", "Bütün tokenların ortalaması", "float32", "02e2362d"],
           ["BGE-M3", "İlk token (CLS)", "float32", "5617a9f6"], ["Qwen3", "Son token", "float32", "97b0c614"]], "sol")
-      + f"""<p>Ortalamaya yönergenin tokenları da giriyor. Vektörler birim uzunluğa getiriliyor, metinler 512 tokenda kesiliyor. Benzerliği her modelde float32 ile, yuvarlamadan karşılaştırdık; dört modelin 386’şar cümle kararının hiçbirinde eşitlik çıkmadı.</p>
-<p>Bilge’nin float16 çalışması sonucu değiştiriyor mu diye, en dar farkla verilmiş yedi kararı float32 ile tekrarladık. Hiçbiri değişmedi: örneğin tf79’un farkı iki biçimde de −0,0004.</p>
-<div class="keep"><p>Yazılım: Python 3.11, PyTorch 2.9.0, Transformers 4.57.1, Sentence Transformers 5.1.2. Sonuç dosyaları bu sürümleri ve veri dosyasının özetini içeriyor. Model revizyonları <b>configs/models.yaml</b> dosyasında.</p></div>""")
+      + f"""<p>Ortalamaya yönergenin tokenları da giriyor. Vektörler birim uzunluğa getiriliyor, metinler 512 tokenda kesiliyor. Vektörleri her modelde float32 olarak sakladık. Benzerliği ana görevlerde ve kontrollü deneylerde float32, 4. görevin eklerinde float64 ile hesapladık. Puanları yuvarlamadan karşılaştırdık; dört modelin 386’şar cümle kararının hiçbirinde eşitlik çıkmadı.</p>
+<p>Bilge’nin ağırlıklarını float16 yüklemek sonucu değiştiriyor mu diye, en dar farkla verilmiş yedi kararı float32 ile tekrarladık. Hiçbiri değişmedi: örneğin tf79’un farkı iki biçimde de −0,0004.</p>
+<div class="keep"><p>Yazılım: Python 3.11, PyTorch 2.9.0, Transformers 4.57.1, Sentence Transformers 5.1.2. Sonuç dosyaları bu sürümleri ve veri dosyasının özetini içeriyor. Model revizyonları <b>configs/models.yaml</b> dosyasında. Bilge’yi yerel kopyadan çalıştırdık; ağırlık, tokenizer ve model kodunun bu revizyonla aynı olduğunu dosya özetleriyle doğruladık (<b>bilge_dosyalari.sha256</b>).</p></div>""")
 
 # 4
 q = "q42"
@@ -140,7 +140,7 @@ sayfa("Görev 1 · Retrieval", "Doğru belgeyi bulabiliyor mu?",
       + """<p>İkinci ve üçüncü belge arşive bilerek kondu. Sorunun konusuna değiyor ama cevabı vermiyorlar. Her query için bu tür belgelerden ortalama 5,7 tane var.</p>
 <h2>Nasıl ölçtük?</h2>
 <p><strong>Top-1:</strong> Cevabı içeren belge kaç query’de birinci sırada? <strong>Top-2</strong> ve <strong>top-5</strong> aynı şeyi ilk iki ve ilk beş sıra için sorar.</p>
-<p><strong>nDCG@10:</strong> İlk on sıranın tamamına verilen not. 1, kusursuz sıralama demek. Tek doğru belge birinci yerine ikinciye düşerse o query’nin notu 1’den 0,63’e iner. Belgelerin iki derecesi var: tam cevap 2, kısmi cevap 1. 39 query’de tek ilgili belge, 9 query’de birden çok ilgili belge bulunuyor. Bu dokuzunda doğru belge birinci olsa bile, ötekiler geride kalırsa not 1’in altına iner.</p>""", num="1")
+<p><strong>nDCG@10:</strong> İlk on sıranın tamamına verilen not. 1, kusursuz sıralama demek. Tek doğru belge birinci yerine ikinciye düşerse o query’nin notu 1’den 0,63’e iner. Belgelerin iki derecesi var: tam cevap 2, kısmi cevap 1. 39 query’de tek ilgili belge, 9 query’de birden çok ilgili belge bulunuyor. Bu dokuzunda doğru belge birinci olsa bile not 1’in altına inebilir. Örneğin q47’de Bilge tam cevabı birinci sıraya koydu, ama kısmi cevap ilk ona giremedi: not 0,76.</p>""", num="1")
 
 # 5
 alan = {"finans": "Finans", "hukuk": "Hukuk", "saglik": "Sağlık", "sosyal_bilimler": "Sosyal bilimler", "genel": "Genel"}
@@ -263,17 +263,20 @@ def kosul(ad, x, y, vurgu=False):
 
 
 sayfa("Görev 2 · Kontrollü deney", "Bilge role mi bakıyor, adların sırasına mı?",
-      "Ad sırası doğru cümleyi destekleyince 48’de 48 doğru. Yanlış cümleyi destekleyince 48’de 14.",
-      f"<p>12 fiil ve 24 adla 48 cümle ailesi kurduk. Türkçede kimin yaptığını sıra değil, ek söyler; bu yüzden rolü ve sırayı ayrı ayrı değiştirebiliyoruz. Örneğin kaynak cümle “{e(a0['kaynak'])}” olsun. Tablo, doğru cümlenin kaç ailede yanlış cümleden yakın bulunduğunu gösteriyor.</p>"
+      "Yanlış cümle aynı kalırken doğru cümlede yalnız adların yerini değiştirdik. Bilge’nin doğrusu 47’den 14’e indi.",
+      f"<p>12 fiil ve 24 adla 48 cümle ailesi kurduk. Bu örneklerde eylemden etkilenen kişi belirtme ekiyle işaretli (Ayşe’yi); bu yüzden rolü ve sırayı ayrı ayrı değiştirebiliyoruz. Örneğin kaynak cümle “{e(a0['kaynak'])}” olsun. Sayılar, doğru cümlenin kaç ailede daha yakın bulunduğunu gösteriyor.</p>"
       + tablo(["Adların sırası", "Doğru: Emre aradı", "Yanlış: Ayşe aradı"] + list(MODEL.values()), [
           kosul("Doğruyu destekliyor", "A", "D"), kosul("İkisinde de kaynaktaki gibi", "A", "C"), kosul("İkisinde de ters", "B", "D"), kosul("Yanlışı destekliyor", "B", "C", True)], "kosullar")
-      + """<p>İkinci satır önemli bir kontrol. Ad sırası iki cümlede de aynıyken Bilge 48’de 47 doğru. Yani iki cümlenin yalnız eklerinin farklı olduğu durumda doğruyu <strong>ayırt edebiliyor</strong>. Doğru cümle, kaynaktaki “Ayşe’yi” biçimini aynen taşıdığı için bunda biçim benzerliğinin de payı olabilir. Son satırda ise doğru cümlede adlar yer değiştirmiş, yanlış cümlede kaynaktaki sıra korunmuş. Bilge burada 14’e düşüyor; yazı-tura bile ortalama 24 bilirdi. Bu, rastgele bir hata değil, <strong>düzenli bir yanılma</strong>.</p>
-<h2>Her değişiklikte mi böyle?</h2>"""
-      + f"<p>Hayır. Aynı düzende rol yerine zamanı yanlış yaptık: doğru cümle “{e(a0['B'])}”, yanlış cümle “{e(a0['Z'])}”. Bilge 48’de {rol(B, 'B', 'Z')} doğru. Ama burada yanlış cümlenin sözcükleri de değişiyor, rol değişiminde ise yalnız ekler. Farkın ne kadarı sözcüklerden geliyor, söyleyemeyiz.</p>"
+      + """<p>İkinci satır önemli bir kontrol: iki cümlenin yalnız ekleri farklıyken Bilge 48’de 47 doğru, yani rolü <strong>ayırt edebiliyor</strong>. “Ayşe’yi” biçimi kaynakta da geçtiği için bunda biçim benzerliğinin payı olabilir.</p>
+<h2>Yanlış cümle aynı, yalnız doğru cümlenin sırası değişiyor</h2>
+<p>İkinci ve son satırda yanlış cümle aynı. Doğru cümlenin sözcükleri ve ekleri de aynı; değişen yalnız adların yeri. En doğrudan karşılaştırma bu:</p>"""
+      + tablo(["48 ailede karar"] + list(MODEL.values()), [["Doğruyken yanlışa döndü"] + [f"<b>{gecis(m)[0]}</b>" for m in MS], ["Yanlışken doğruya döndü"] + [gecis(m)[1] for m in MS]])
+      + f"<p>Dönen 33 aile 12 fiilin hepsine yayılıyor: <strong>düzenli bir yanılma</strong>. Sırayı değiştirmek vurguyu da değiştirir; modelin içeride neye baktığını bu ölçüm söylemez.</p>"
+      + f"<p><b>Zaman yanlış olunca aynı şey olmuyor.</b> Doğru cümle “{e(a0['B'])}”, yanlış cümle “{e(a0['Z'])}” iken Bilge 48’de {rol(B, 'B', 'Z')} doğru. Ama burada yanlış cümlenin sözcükleri de farklı.</p>"
       + """<div class="keep"><h2>Ne öğrendik?</h2>
-<p>Bilge, ad sırası ile ekler çatıştığında çoğu kez sıraya uyuyor. Önceki sayfadaki harf ölçüsü bunu açıklamıyor: son satırda doğru cümle 48 ailenin 47’sinde harfçe <strong>daha</strong> benzer, Bilge yine de 14’te kalıyor. Yani rol değişiminde yanıltan yalnız harf benzerliği değil.</p><p>Bu, onun YTÜ E5 (34) ve BGE-M3’ten (36) <strong>geride</strong> kaldığı bir nokta. Beklentimiz dört modelin de en çok 24 almasıydı, yanıldık.</p>
-<p>Ailelerin yarısında kaynak yapanla, yarısında yapılanla başlıyor. Üçüncü satırdaki 26 bu yüzden düz bir sonuç değil. Kaynak “Emre dün Ayşe’yi…” düzenindeyse 24’te 23, “Ayşe’yi dün Emre…” düzenindeyse 24’te 3. Nedeni açık bir soru.</p>
-<p><b>Bir eğitim fikri.</b> Adların yeri değişip rolün aynı kaldığı positive’ler ile adların yeri aynı kalıp rolün değiştiği <strong>hard negative</strong>’leri birlikte eklemek işe yarayabilir. Henüz denemedik; denerken retrieval ve karşıtlıkta kayıp da izlenmeli.</p></div>""", "siki")
+<p>Bilge, ad sırası ile ekler çatıştığında çoğu kez sıraya uyan cümleyi seçiyor. Harf benzerliği bunu açıklamıyor: son satırda doğru cümle 48 ailenin 47’sinde harfçe <strong>daha</strong> benzer. Dört modelin de en çok 24 alacağını bekliyorduk; YTÜ E5 ve BGE-M3’te yanıldık.</p>
+<p><b>Sınır.</b> 24 adın 12’si kaynakta hep ilk, 12’si hep ikinci sırada. Üçüncü satırdaki 26 da ikiye ayrılıyor: kaynak yapanla başlıyorsa 24’te 23, etkilenenle başlıyorsa 24’te 3. Nedenini ayırmak için aynı kişileri iki kaynak sırasında da görmek gerekir.</p>
+<p><b>Bir eğitim fikri.</b> Adların yeri değişip rolün aynı kaldığı positive’ler ile yeri aynı kalıp rolün değiştiği <strong>hard negative</strong>’leri birlikte eklemek işe yarayabilir. Henüz denemedik.</p></div>""", "siki")
 
 # dağılım
 def dagilim(g):
@@ -361,32 +364,34 @@ sayfa("Görev 3 · Sonuç", "Küçük değişikliklerde ne kadar başarılı?",
 # 14
 assert sorted(i for i in morf if not D2[B][i]) == ["m14", "m16", "m25", "m39", "m9"]
 sayfa("Görev 3 · Morfoloji hataları", "Hangi ekte yanılıyor?",
-      "Morfolojideki beş hatanın dördü aynı yerde: Bilge tekil ile çoğulu karıştırıyor.",
-      "<p>Bilge’nin morfoloji hatalarının hepsi bunlar. Beşincisi çoğul değil, kişi eki. Bilge, 4. görevde göreceğimiz tek sözcüklük testte “ev” ile “evler”i kusursuz eşliyor. Cümlede “kapı” ile “kapılar”ı ayırt etmek başka bir iş.</p>"
+      "Morfolojideki beş hatanın dördü aynı yerde: Bilge, bir sözcüğü çoğul yapılmış yanlış adayı seçiyor.",
+      "<p>Bilge’nin morfoloji hatalarının hepsi bunlar. Beşincisi iyelik eki: “dosyamı” yerine “dosyanı”. Bilge, 4. görevde göreceğimiz tek sözcüklük testte “ev” ile “evler”i kusursuz eşliyor.</p>"
       + "".join(
           f'<div class="uc"><p><span>kaynak</span><b>{e(morf[i]["original"])}</b><i>{i}</i></p>'
           f'<p class="s"><span>doğru</span><b>{e(morf[i]["modified"])}</b><i>{f(P[2][B][i]["pos_sim"])}</i></p>'
           f'<p class="x"><span>{d}</span><b>{e(morf[i]["contrast"])}</b><i>{f(P[2][B][i]["neg_sim"])}</i></p></div>'
           for i, d in (("m9", "çoğul"), ("m25", "çoğul"), ("m39", "çoğul"), ("m16", "çoğul"), ("m14", "senin")))
-      + "<h2>Bütün tekil–çoğul örneklerine bakınca</h2><p>Yanlış adayın tekil bir sözcüğü çoğul yaptığı yedi örnek var:</p>"
+      + "<h2>Bütün tekil–çoğul örneklerine bakınca</h2><p>Yanlış adayın tekil bir sözcüğü çoğul yaptığı yedi örnek var. Çoğuldan tekile yönü sınamadık:</p>"
       + tablo(["Morfoloji", "Örnek"] + list(MODEL.values()), [["Tekil / çoğul", 7] + [say(D2[m], COGUL) for m in MS],
                                                             ["Öteki ayrımlar", 33] + [say(D2[m], [i for i in morf if i not in COGUL]) for m in MS]])
-      + """<div class="keep"><h2>Ne öğrendik?</h2><p>Bilge öteki ayrımlarda 33’te 32 doğru. YTÜ E5 ve BGE-M3’ün gerisinde kalması tekil–çoğul örneklerinden geliyor. “Karar” ile “kararlar” arasındaki fark, Bilge’nin vektöründe küçük kalıyor.</p>
+      + """<div class="keep"><h2>Ne öğrendik?</h2><p>Bilge öteki ayrımlarda 33’te 32 doğru. YTÜ E5 ve BGE-M3’ün gerisinde kalması tekil–çoğul örneklerinden geliyor. “Karar” ile “kararlar” arasındaki fark, bu cümlelerde Bilge’nin vektöründe küçük kalıyor.</p>
 <p>Yedi örnek az: %95 aralığı %16 ile %75 arasında. Üstelik doğru adaylarda tamlama biçimi de değişiyor, yani ölçtüğümüz yalnız çoğul eki değil. Yine de hangi konuda yeni soru yazmamız gerektiğini gösteriyor.</p></div>""", "sikuc")
 
 # 15
 yo = {t["type"]: t for t in reversed(LR["typo"])}
 sayfa("Görev 3 · Yazım hataları", "Hangi yazım hatası daha çok etkiliyor?",
-      "Türkçe karakter kullanmamak, aynı sayıda rastgele harf hatasından daha az zarar veriyor: aramada 43 doğru sonucun 3’ü kayboldu, ötekinde ortalama 12’si.",
+      "Türkçe karakter kullanmamak, aynı sayıda rastgele harf hatasından daha az zarar veriyor: aramada 43 doğru sonucun 3’ü ilk sırayı kaybetti, ötekinde ortalama 12’si.",
       "<p>Testte dokuz hata türünden toplam 40 örnek var. Benzerlik sütunu, doğru ve hatalı yazılışın Bilge’deki ortalama yakınlığını gösteriyor. 1, hata hiç fark yaratmadı demek. Başarı eşiği 0,75.</p>"
       + tablo(["Hata türü", "Hatalı yazılmış bir örnek", "Adet", "Benzerlik"],
               [[f"<b>{TUR[k]}</b>", e(yo[k]["typo"]), tb[k]["count"], f(tb[k]["avg_similarity"], 3)] for k in sorted(tb, key=lambda k: tb[k]["avg_similarity"])], "sol son yazim")
-      + """<p>Türkçe karaktersiz cümlelerin benzerliği en düşük, ama bu cümlelerde bir değil birçok harf değişiyor. Eşiğin altında kalan tek örnek de bu türde: “Cocugumun atesi uc gundur dusmuyor, ne yapmaliyim?” Üstelik bu test doğru adayın yanlışı geçip geçmediğini göstermiyor.</p>
+      + """<p>Türkçe karaktersiz cümlelerin benzerliği en düşük, ama orada birçok harf birden değişiyor. Eşiğin altında kalan tek örnek de bu türde.</p>
 <h2>Asıl soru: arama bozuluyor mu?</h2>
-<p>48 query’yi iki biçimde bozduk ve aynı arşivde yeniden aradık. Birinde Türkçe karakterleri sildik. Ötekinde aynı sayıda harfi, query başına ortalama 6 harf, rastgele değiştirdik ve bunu 20 kez tekrarladık. Tabloda, temiz yazımda ilk sırada olan doğru belgelerden kaçının ilk sırayı kaybettiği var.</p>"""
+<p>48 query’yi iki biçimde bozduk ve aynı arşivde yeniden aradık. Birinde Türkçe karakterleri sadeleştirdik (ş yerine s). Ötekinde aynı sayıda harfi, query başına ortalama 6 harf, alfabeden rastgele bir harfle değiştirdik ve bunu 20 kez tekrarladık. İlk iki satır, temiz yazımda ilk sırada olan doğru belgelerden kaçının ilk sırayı kaybettiğini gösteriyor.</p>"""
       + tablo(["İlk sırayı kaybeden"] + list(MODEL.values()), [["Türkçe karaktersiz query"] + ["{0}/{2}".format(*query_kayip(m, "karaktersiz")) for m in MS],
-              ["Rastgele harf hatası, 20 denemenin ortalaması"] + [f"{f(sum(RAST[m]) / 20, 1)}/{query_kayip(m, 'karaktersiz')[2]}" for m in MS], ["En az – en çok"] + [f"{min(RAST[m])} – {max(RAST[m])}" for m in MS]])
-      + """<div class="keep"><h2>Ne öğrendik?</h2><p>Bilge, Türkçe karakter kullanılmadan yazılan aramalara bu sette dayanıklı. Rastgele harf hataları daha çok zarar veriyor. Cümle benzerliğinin düşmesi ile aramanın bozulması aynı şey değil; kullanım için ikincisine bakmak gerekir.</p></div>""", "sikuc")
+              ["Rastgele harf hatası, 20 denemenin ortalaması"] + [f"{f(sum(RAST[m]) / 20, 1)}/{query_kayip(m, 'karaktersiz')[2]}" for m in MS],
+              ["Rastgele harfte kalan toplam doğru /48"] + [f(rast_dogru(m), 1) for m in MS]])
+      + """<p>Rastgele hatada Bilge 20 denemede 8 ile 18 arası, ortalama 12 doğruyu kaybetti. Ortalama 1,9 yeni doğru geldiği için toplamı 43’ten 32,9’a iniyor. Karaktersiz yazımda toplam 40.</p>
+<div class="keep"><h2>Ne öğrendik?</h2><p>Bilge, Türkçe karaktersiz aramalara bu sette dayanıklı. Cümle benzerliğinin düşmesi ile aramanın bozulması aynı şey değil; kullanım için ikincisine bakmak gerekir.</p></div>""", "sikuc")
 
 # 4. görev girişi
 LOO = disarida(Uzay(B), "Ülke → başkent")
@@ -441,7 +446,7 @@ sayfa("Görev 4 · Sonuç", "Analogy’de ne kadar başarılı?",
       "Bilge 79 sorunun 44’ünde beklenen sözcüğü ilk sıraya, 69’unda ilk beşe koydu.",
       tablo(["Model", "Top-1 /79", "Yalnız son sözcükle", "Top-5 /79", "MRR"],
             modeller(lambda m: [sum(r == 1 for r in R[m].values()), yalniz(m), sum(r <= 5 for r in R[m].values()), f(sum(1 / r for r in R[m].values()) / 79)]), "ilk")
-      + "<p>İkinci sütun bir kontrol: ilişkiyi hiç kullanmadan, yalnız son sözcüğe en yakın olanı seçsek kaç soru bilirdik? Bilge’de 20. Bunların 18’i 44 doğrunun içinde; kalan 26 doğru ilişki vektörüyle geldi.</p>"
+      + "<p>İkinci sütun bir kontrol: ilişkiyi hiç kullanmadan, yalnız son sözcüğe en yakın olanı seçsek kaç soru bilirdik? Bilge’de 20. Bunların 18’i 44 doğrunun içinde; 26 doğru ilişki vektörüyle geldi. Vektör 2 soruyu da bozdu; net kazanç 24.</p>"
       + f"<p>BGE-M3 ile {ax + ay} soruda ayrışıyorlar: {ax}’sinde Bilge, {ay}’inde BGE-M3 doğru. Bu farkı şansla açıklamak zor. YTÜ E5’e karşı fark ({yx}’ye karşı {yy}) daha belirsiz.</p><h2>İlişki türüne göre Bilge, top-1</h2>"
       + cubuk([(g, gp[g] / len(gruplar[g]), f"{gp[g]}/{len(gruplar[g])}") for g in ks], "Beklenen sözcüğün ilk sırada olduğu sorular. Küçük gruplara dikkat: “Ülke ve dil”de yalnız iki soru var.")
       + "<p>Bilge 20 ek sorusunun 15’ini, dörder soruluk hayvan ve aile gruplarında da toplam 7’sini bildi. Para birimi sorularının onda ikisini bildi, borsa endeksi sorularının hiçbirini bilemedi.</p>")
@@ -471,15 +476,15 @@ sayfa("Görev 4 · İlişkinin yönü", "İlişki vektörü ne katıyor?",
       """<p>Bir analogy sorusunu bilmek iki şekilde mümkün. Model ilişkiyi gerçekten taşıyor olabilir. Ya da “Japonya”ya en yakın sözcük zaten “Tokyo” olduğu için cevap kendiliğinden gelmiş olabilir. Bunu ayırmak için sekiz ilişkinin her birinde 12 çiftten 132 soru ürettik ve her soruyu iki kez sorduk: ilişki vektörüyle ve yalnız son sözcükle.</p><figure>"""
       + ikili([(k, v["vektor"], v["yalniz"]) for k, v in sorted(EI.items(), key=lambda t: t[1]["yalniz"] - t[1]["vektor"])], 132, "İlişki vektörüyle", "Yalnız son sözcükle") + "<small>132 sorudan kaçında beklenen sözcük ilk sırada.</small></figure>"
       + f"""<p>Koyu çubuk açık çubuktan uzunsa ilişki vektörü gerçekten işe yarıyor. Başkentte {EI["Ülke → başkent"]["yalniz"]}’dan {EI["Ülke → başkent"]["vektor"]}’ya, para biriminde {EI["Ülke → para birimi"]["yalniz"]}’ten {EI["Ülke → para birimi"]["vektor"]}’e çıkıyor. Çoğulda iki yol da tam puan alıyor; “ev”e en yakın sözcük zaten “evler”.</p>
-<div class="keep"><h2>Ne öğrendik?</h2><p>Başkent, para birimi, geçmiş zaman, meslek–yer ve eril–dişil ilişkilerinde vektör gerçekten bilgi ekliyor. Neden–sonuçta tersine zarar veriyor: “yağmur → sel” ile “virüs → hastalık” ortak bir işlemle anlatılamıyor. Zıt anlamda ise iki yol da neredeyse hiç çalışmıyor.</p><p>132 soru 12 çiftin birleşimi olduğu için 132 bağımsız gözlem değil. Her çifti sırayla dışarıda bırakıp yeniden saydık: net kazancın yönü altı ilişkide de değişmedi, ama büyüklüğü tek bir çifte bağlı olabiliyor. Başkentte {LOO[0]} ile {LOO[1]} arasında oynuyor.</p></div>""", "iliski")
+<div class="keep"><h2>Ne öğrendik?</h2><p>Başkent, para birimi, geçmiş zaman, meslek–yer ve eril–dişil ilişkilerinde vektör gerçekten bilgi ekliyor. Neden–sonuçta tersine zarar veriyor: “yağmur → sel” ile “virüs → hastalık” bu vektör işlemiyle ortak bir yönde buluşmuyor. Bu, başka bir yöntemin de başarısız olacağını göstermez. Zıt anlamda ise iki yol da neredeyse hiç çalışmıyor.</p><p>132 soru 12 çiftin birleşimi olduğu için 132 bağımsız gözlem değil. Her çifti sırayla dışarıda bırakıp yeniden saydık: net kazancın yönü altı ilişkide de değişmedi, ama büyüklüğü tek bir çifte bağlı olabiliyor. Başkentte {LOO[0]} ile {LOO[1]} arasında oynuyor.</p></div>""", "iliski")
 
 sayfa("Görev 4 · İlişkinin yönü", "Aynı ilişkinin okları aynı yöne mi bakıyor?",
-      "Çoğul ve geçmiş zamanda evet. Başkentte de belirgin bir ortak yön var. Zıt anlam ve neden–sonuçta yok.",
+      "Çoğul ve geçmiş zamanda evet. Başkentte de belirgin bir ortak yön var. Zıt anlam ve neden–sonuçta fark çok küçük.",
       """<p>“Türkiye”den “Ankara”ya ve “Fransa”dan “Paris”e birer ok çizdiğimizi düşünelim. Oklar paralelse ilişki uzayda bir düzen oluşturmuş demektir. 1 tam paralel, 0 dik, yani ortak yönü yok. Karşılaştırma için eşleri kaydırdık (“Türkiye”den “Roma”ya gibi) ve on bir olası kaydırmanın ortalamasını aldık.</p>"""
-      + tablo(["Bilge", "Doğru eşler", "Karıştırılmış eşler"], [[k, f(v["paralel"], 2), f(v["karisik"], 2)] for k, v in sorted(EI.items(), key=lambda t: -(t[1]["paralel"] - t[1]["karisik"]))])
+      + tablo(["Bilge", "Doğru eşler", "Karıştırılmış, ortalama", "Karıştırılmış, en yüksek"], [[k, f(v["paralel"]), f(v["karisik"]), f(v["karisik_en"])] for k, v in sorted(EI.items(), key=lambda t: -(t[1]["paralel"] - t[1]["karisik"]))])
       + "<h2>Öteki modellerde</h2><p>Aşağıdaki sayılar doğru eşlerin paralelliğinden karıştırılmış eşlerinkini çıkarıyor. Büyük sayı, daha düzenli ilişki demek. Farkları yuvarlamadan hesapladık.</p>"
-      + tablo(["Fark"] + list(MODEL.values()), [[k] + [f(EKM[m]["iliski"][k]["paralel"] - EKM[m]["iliski"][k]["karisik"], 2) for m in MS] for k in sorted(EI, key=lambda k: -(EI[k]["paralel"] - EI[k]["karisik"]))])
-      + """<div class="keep"><h2>Ne öğrendik?</h2><p>Çoğul, geçmiş zaman ve başkent ilişkilerinin her biri kendi içinde ortak bir yön taşıyor. Bu, eğitimde ezberlenmediklerini kanıtlamaz; yalnız bilginin düzenli yerleştiğini gösterir. Zıt anlamda oklar karıştırılmış eşlerden daha paralel değil: “büyük–küçük” ile “sıcak–soğuk” farklı yönlere gidiyor. Bu mantıklı, çünkü hepsinin karşıtlığı başka bir özellikte.</p></div>""")
+      + tablo(["Fark"] + list(MODEL.values()), [[k] + [f(EKM[m]["iliski"][k]["paralel"] - EKM[m]["iliski"][k]["karisik"]) for m in MS] for k in sorted(EI, key=lambda k: -(EI[k]["paralel"] - EI[k]["karisik"]))])
+      + """<div class="keep"><h2>Ne öğrendik?</h2><p>Çoğul, geçmiş zaman ve başkent ilişkilerinin her biri kendi içinde ortak bir yön taşıyor. Bu, eğitimde ezberlenmediklerini kanıtlamaz; yalnız bilginin düzenli yerleştiğini gösterir. Zıt anlamda doğru eşlerin ortalaması karıştırılmışların yalnız 0,005 üstünde ve en iyi kaydırma doğru eşleri geçiyor; bunu ortak bir yön saymıyoruz. “Büyük–küçük” ile “sıcak–soğuk” başka özelliklerde karşıt, bu yüzden şaşırtıcı değil. Neden–sonuçta da oklar birbirine neredeyse dik.</p></div>""")
 
 # 4c deyim ve mecaz
 sayfa("Görev 4 · Deyim ve mecaz", "Deyimsel anlamı seçebiliyor mu?",
@@ -495,9 +500,9 @@ sayfa("Görev 4 · Mantık", "Aynı bilgiyi tersinden tanıyor mu?",
       tablo(["Model", "Ters ilişki /12", "Çıkarım /12", "Mantık /18"], modeller(lambda m: [dsay(a, m) for a in ("Ters ilişki", "Çıkarım", "Mantık")])
             + [["<i>Daha çok benzeyeni seçen kural</i>"] + [YUZEY[a][0] for a in ("Ters ilişki", "Çıkarım", "Mantık")], ["<i>Daha az benzeyeni seçen kural</i>", 12, 2, 15]], "ilk")
       + "<h2>Ters ilişki: aynı bilgi, yer değiştirmiş</h2>" + uce("Ters ilişki", 4)
-      + """<p>Doğru adayda kişilerin yeri değişiyor. Yanlış aday ise kaynakla aynı sırada, yalnız tek sözcük farklı. Acaba yine adların sırası mı yanıltıyor? Sınamak için 48 yeni örnekte sırayı eşitledik: doğru cümle “Veli Ali’den sonra geldi”, yanlış cümle “Veli Ali’den önce geldi”. Bilge yine <strong>48’de 0</strong>, öteki üç model de öyle. Demek ki burada model, kaynaktaki “önce” sözcüğünü koruyan cümleye gidiyor.</p>
+      + """<p>Acaba yine adların sırası mı yanıltıyor? Sınamak için 48 yeni örnekte sırayı eşitledik: doğru cümle “Veli Ali’den sonra geldi”, yanlış cümle “Veli Ali’den önce geldi”. Bilge yine <strong>48’de 0</strong>, öteki üç model de öyle. Denediğimiz sekiz ilişkinin hepsinde, kaynaktaki ilişki sözcüğünü (“önce”, “uzun” gibi) koruyan cümle öne geçti. Bu cümlenin ortak sözcüğü de daha çok; ikisini burada ayıramıyoruz.</p>
 <h2>Çıkarım: iki cümleden üçüncüsü</h2>""" + uce("Çıkarım", 1)
-      + "<p>Bilge 12’de 9 doğru. Ama harf benzerliği de bunların 8’ini biliyor; sonucu “çıkarım yapıyor” diye okuyamayız.</p><h2>Mantık: koşul cümlesi</h2>" + uce("Mantık", 15) + "<p>İki cümle çelişmiyor, ama aynı şeyi de söylemiyor: üyelik gerekli, yeterli olmayabilir.</p>"
+      + "<p>Bilge 12’de 9 doğru. Ama harf benzerliği de bunların 8’ini biliyor; sonucu “çıkarım yapıyor” diye okuyamayız.</p><h2>Mantık: koşul cümlesi</h2>" + uce("Mantık", 15) + "<p>Kaynak ile yanlış aday çelişmiyor, ama aynı şeyi de söylemiyor: üyelik gerekli, yeterli olmayabilir.</p>"
       + """<div class="keep"><h2>Ne öğrendik?</h2><p>Bilge cümlelerin neden söz ettiğini iyi yakalıyor, aralarındaki mantıksal ilişkide güvenilir değil. “Yalnız üyeler” ile “bütün üyeler” gibi bir ayrım önemliyse embedding’in üstüne başka bir kontrol gerekir.</p></div>""", "sikuc")
 
 
@@ -519,6 +524,10 @@ def _yakin(ad):
 TOPLAM, YAKIN = _toplam(), (_yakin(str), _yakin(yaziyla))
 assert TOPLAM == (5, 9) and YAKIN == (186, 121)
 
+ONLUK = EB["onluk"]
+assert [sum(x[3] for x in ONLUK[k, d]) for k in ("rakam", "yazi") for d in (2, 3, 4, 5)] == [81, 83, 68, 60, 36, 72, 32, 38]
+assert [len(ONLUK["rakam", d]) for d in (2, 3, 4, 5)] == [112, 96, 80, 64]
+assert all(EKM[m]["mat"]["ben"]["rakam"] for m in MS) and Uzay(B)("47", "57") > Uzay(B)("47", "46") and Uzay(B)(yaziyla(47), yaziyla(57)) > Uzay(B)(yaziyla(47), yaziyla(46))
 _ij = [(i, j) for i in range(1, 101) for j in range(i + 1, 101)]
 
 
@@ -569,21 +578,28 @@ sayfa("Görev 4 · Sayılar", "3 + 5’in 8 olduğunu biliyor mu?",
 <p>“3” ile “5”i adaylardan çıkarıp yeniden sıraladık. Doğru sonuç Bilge’de 81 işlemin {TOPLAM[0]}’inde birinci oldu, ortanca sırası {TOPLAM[1]}. Rastgele bir sıralamada da yaklaşık 4–5 birincilik beklenirdi.</p>
 <h2>Yer değiştirince ne oluyor?</h2>"""
       + tablo(["Yer değiştirince", "Sonuç", "Bilge’de benzerlik"], [["5 + 3 ile 3 + 5", "Aynı", f(EM["topla_yer"], 2)], ["5 − 3 ile 3 − 5", "Farklı", f(EM["cikar_yer"], 2)], ["5 + 3 ile 5 + 4", "Farklı", f(EM["topla_komsu"], 2)]])
-      + f"""<p>Tablo bütün rakam çiftlerinin ortalaması. “5 + 3” ile “3 + 5” çok benzer ({f(EM["topla_yer"], 2)}). Ama “5 − 3” ile “3 − 5” de benzer ({f(EM["cikar_yer"], 2)}), oysa sonuçları farklı. Sayılar, modelin işlemin sonucundan çok içindeki rakamları izlediğini düşündürüyor.</p>
+      + f"""<p>Tablo, 1’den 9’a iki farklı rakamın 36 çiftinin ortalaması; büyük rakam önde. Yukarıdaki 81 toplama ise ikizleri ve iki sırayı da içeriyor. “5 + 3” ile “3 + 5” çok benzer ({f(EM["topla_yer"], 2)}). Ama “5 − 3” ile “3 − 5” de benzer ({f(EM["cikar_yer"], 2)}), oysa sonuçları farklı. Sayılar, modelin işlemin sonucundan çok içindeki rakamları izlediğini düşündürüyor.</p>
 <div class="keep"><h2>Ne öğrendik?</h2><p>Embedding bir hesap makinesi değil ve olması da beklenmez. Bu test yalnız “en yakın sayı” kuralını sınıyor; bilginin vektörde başka bir biçimde durmadığını kanıtlamaz. Hesap gerektiren bir soruyu vektör yakınlığıyla çözemeyiz; böyle soruları bir hesap aracına yönlendirmek gerekir.</p></div>""", "")
 
 sayfa("Görev 4 · Sayılar", "Sayının kendisini tanıyor mu?",
-      "Yazılışını evet. Büyüklüğünde sonuç karışık: 47’ye 46 mı yoksa 57 mi daha yakın diye sorunca rakamla %65, yazıyla %42 doğru.",
+      "Yazılışını evet: rakamdan yazıya 101’de 100, yazıdan rakama 101’de 90 doğru.",
       tablo(["Model", "Rakam → yazı /101", "Yazı → rakam /101", "Ölçü ve oran /20"],
             modeller(lambda m: [EKM[m]["mat"]["rakamdan_yazi"], EKM[m]["mat"]["yazidan_rakam"], dsay("Ölçü ve oran", m)]), "ilk")
-      + f"""<p>Bilge 0’dan 100’e kadar 101 sayının 100’ünde doğru yazılışı buldu. Yazıdan rakama giderken 90’ını bildi. Peki 50’nin 49’a 10’dan daha yakın olduğunu biliyor mu? Bakmak için bütün sayı çiftlerini aralarındaki farka göre sıraladık:</p><figure>""" + egri() + f"</figure><p>10’un katlarındaki uçlar dikkat çekici: 23 ile 33 gibi son rakamı ortak sayılar yaklaşıyor. Ama bu grafikte son rakamın ortak olması ile farkın 10’un katı olması aynı şey. Ayırmak için 11–89 arasındaki her sayıyı, aynı onluktaki bir komşusuyla ve on uzağındakiyle yarıştırdık. 47 için 46, 57’den yakın mı? Rakamla 286 denemenin {YAKIN[0]}’sında, yazıyla {YAKIN[1]}’inde evet. Rastgele beklenti 143. Yani rakamla yazınca büyüklüğün zayıf bir izi var, yazıyla ortak sözcük ağır basıyor.</p><h2>Ölçü ve oran</h2>" + uce("Ölçü ve oran", 15)
-      + """<div class="keep"><h2>Ne öğrendik?</h2><p>Sayının adı vektörde var, büyüklüğü güvenilir değil. “En fazla 500 lira” gibi bir koşulu embedding’e bırakmak yerine ayrı bir filtreyle denetlemek gerekir.</p></div>""", "sikuc")
+      + f"""<p>İlk iki testte 0’dan 100’e kadar 101 sayı var. “47” verip 101 yazılış arasından “kırk yedi”yi, sonra “kırk yedi” verip 101 rakam arasından “47”yi arıyoruz. Bilge bu eşlemede öteki modellerden çok önde.</p><h2>Ölçü ve oran</h2><p>Burada sayıyı tanımak yetmiyor; birimi, saati ya da oranı çevirmek gerekiyor.</p>""" + uce("Ölçü ve oran", 1) + uce("Ölçü ve oran", 15)
+      + f"""<p>İkincisinde 14.00 ile “öğleden sonra iki” aynı saat, ama Bilge yanlış adaydaki “dörtte”yi öne aldı. Hep daha çok benzeyeni seçen kural 20 sorunun hiçbirini, hep daha az benzeyeni seçen kural 11’ini bilirdi. Bilge 15 bildi.</p>
+<div class="keep"><h2>Ne öğrendik?</h2><p>Bilge bir sayının iki yazılışını yakın tutuyor. Ölçü ve oranda sonuç dağınık; saat ya da birim çevirmek gereken yerde ayrı bir hesap adımı daha güvenli.</p></div>""")
+
+sayfa("Görev 4 · Sayılar", "Yakın sayılar yakın mı duruyor?",
+      "Rakamla yazınca bir ölçüde: aynı onluktaki iki sayıdan yakın olanı 352 denemenin 292’sinde seçti. Yazıyla yazınca düzenli bir iz yok.",
+      f"""<p>50’nin 49’a 10’dan daha yakın olduğunu biliyor mu? Bakmak için bütün sayı çiftlerini aralarındaki farka göre sıraladık:</p><figure>""" + egri() + f"</figure><p>10’un katlarındaki uçlar dikkat çekici: 23 ile 33 gibi son rakamı ortak sayılar yaklaşıyor. Büyüklüğün izini ayırmak için önce her sayıyı bir komşusuyla ve on uzağıyla yarıştırdık: rakamla 286 denemenin {YAKIN[0]}’sı, yazıyla {YAKIN[1]}’i doğru. Ama bu denemelerde doğru aday hep aynı onlukta; yalnız onlar basamağına bakan bir kural hepsini bilirdi. Üstelik tek tek örnekler yanıltabiliyor: 47’ye Bilge iki yazımda da 46’yı değil 57’yi yakın buldu.</p><h2>İki aday da aynı onlukta olunca</h2>" + tablo(["Adayların uzaklığı", "Örnek: 47’ye hangisi yakın?", "Rakamla", "Yazıyla"], [[f"1 ve {d}", f"46 mı, {47 - d} mi?"] + [f"{sum(x[3] for x in ONLUK[k, d])}/{len(ONLUK[k, d])}" for k in ("rakam", "yazi")] for d in (2, 3, 4, 5)]) + "<p>Yazı-tura yarısını bilirdi. Rakamla dört uzaklıkta da yakın sayı çoğunlukla önde. Yazıyla sonuç uzaklığa göre düzensiz. Aynı sayılar tekrar kullanıldığı için denemeler bağımsız değil.</p>"
+      + """<div class="keep"><h2>Ne öğrendik?</h2><p>Sayılar rakamla yazılınca yakın olanlar vektör uzayında da çoğunlukla daha yakın. Yazıyla yazınca bu düzen görünmüyor. İkisi de bir hesap yeteneği anlamına gelmez. “En fazla 500 lira” gibi bir koşulu embedding’e bırakmak yerine ayrı bir filtreyle denetlemek gerekir.</p></div>""", "sikuc")
 
 # 4f özet
 sayfa("Görev 4 · Özet", "Bilge neyi taşıyor, neyi taşımıyor?",
       "Bazı sözcük ilişkilerinde ve sayıların adında güçlü. Deyim ve mantıkta sonuç belirsiz. Ters ilişkide zayıf.",
       tablo(["Bilgi", "Bilge", "Karşılaştırma", "Okuma"], [
           ["Sayının yazılışı", "100/101 ve 90/101", "Öteki modellerin en iyisi: 40 ve 32", "<b>Güçlü</b>"],
+          ["Sayı yakınlığı, aynı onluk", "Rakam 292, yazı 178 /352", "Yazı-tura: 176", "Rakamla kısmen"],
           ["Geçmiş zaman", f'{EI["Mastar → geçmiş"]["vektor"]}/132', f'Yalnız son sözcük: {EI["Mastar → geçmiş"]["yalniz"]}', "<b>Güçlü</b>"],
           ["Çoğul", "132/132", "Yalnız son sözcük: 132", "<b>Güçlü</b>"],
           ["Ülke → başkent", f'{EI["Ülke → başkent"]["vektor"]}/132', f'Yalnız son sözcük: {EI["Ülke → başkent"]["yalniz"]}', "<b>Güçlü</b>"],
@@ -598,31 +614,31 @@ sayfa("Görev 4 · Özet", "Bilge neyi taşıyor, neyi taşımıyor?",
           ["Ters ilişki", "1/12 ve 0/48", "Benzerlik kuralları: 0 ve 12", "Zayıf"], ["Toplama, en yakın sayı", "0/81", "Rastgele beklenti: 4", "Bu testte yok"]], "sol sik")
       + """<p>“Benzerlik kuralları” iki basit kuralın doğru sayısı: hep daha çok benzeyen adayı seçen ve hep daha az benzeyeni seçen. Toplamları tutmuyorsa kalan sorularda iki aday eşit benzer. “Okuma” sütunu bizim yorumumuz; testler birbirinden farklı olduğu için satırlar birbiriyle yarıştırılmaz.</p>
 <h2>Bu ne işe yarar?</h2>
-<p>Bu tablo bir embedding modelini <strong>nerede kullanabileceğimizi</strong> de söylüyor. Semantic routing buna iyi bir örnek: gelen mesaj, anlamına göre doğru bölüme yönlendirilir. Orada “konu ne?” sorusu yeterlidir ve Bilge konuyu iyi ayırıyor. Her mesajı büyük bir dil modeline sormaktan ucuz olması beklenir, ama maliyeti ölçmedik.</p>
+<p>Bu tablo bir embedding modelini <strong>nerede kullanabileceğimizi</strong> de söylüyor. Semantic routing buna iyi bir örnek: gelen mesaj, anlamına göre doğru bölüme yönlendirilir. Yönlendirme yalnız konuya bakıyorsa bu yeterli olabilir; Bilge konuyu iyi ayırıyor. Her mesajı büyük bir dil modeline sormaktan ucuz olması beklenir, ama maliyeti ölçmedik.</p>
 <p>Ama “iptal et” ile “iptal etme”yi, “ben ödedim” ile “bana ödendi”yi ayırmak gerekiyorsa, yönlendirmeden sonra ikinci bir kontrol gerekir. Routing başarısını burada ölçmedik; bu, sonuçlardan çıkardığımız bir öneri.</p>""")
 
 # 17
 # beklentiler
 T_, H_ = '<span class="s">Tuttu</span>', '<span class="x">Tutmadı</span>'
-BEK1 = [["İlişki vektörünün katkısı", "Çoğul ve geçmişte açık", "Geçmişte +22, çoğulda 0", H_], ["Aynı ilişkinin okları", "Her ilişkide daha paralel", "Zıt anlamda değil", H_],
+BEK1 = [["İlişki vektörünün katkısı", "Çoğul ve geçmişte açık", "Geçmişte +22, çoğulda 0", H_], ["Aynı ilişkinin okları", "Her ilişkide daha paralel", "Sekizinde de. Zıt anlamda yalnız +0,005", T_],
         ["Deyim /24", "En az 18", "12", H_], ["Mecaz /20", "En az 16", "15", H_], ["Ölçü ve oran /20", "10–14", "15", H_],
         ["Ters ilişki /12", "En çok 6", "1", T_], ["Çıkarım /12", "6–9", "9", T_], ["Mantık /18", "9–13", "11", T_], ["Toplama /81", "En çok 24", "0", T_],
         ["3 + 5 ~ 5 + 3 ile 5 − 3 ~ 3 − 5", "Birbirine yakın", "0,92 ve 0,85", T_], ["Yazı → rakam /101", "En az %80", "90", T_], ["Sayı büyüklüğü", "Yazılış da etkiler", "Etkiliyor", T_]]
 BEK2 = [["Ad sırası doğruyu destekliyor /48", "En az 46", rol(B, "A", "D"), T_], ["Aynı sıra, farklı rol /48", "En az 40", rol(B, "A", "C"), T_], ["İki aday da ters sırada /48", "En az 34", rol(B, "B", "D"), H_],
         ["Ad sırası yanlışı destekliyor /48", "En çok 24", rol(B, "B", "C"), T_],
-        ["Sıranın etkisi pozitif olan aile /48", "En az 43", sum((a["skor"]["A"] - a["skor"]["D"]) - (a["skor"]["B"] - a["skor"]["C"]) > 0 for a in HAK[B]["rol"]), T_],
+        ["Aynı sıra puanı yükseltiyor, aile /48", "En az 43", sum((a["skor"]["A"] - a["skor"]["D"]) - (a["skor"]["B"] - a["skor"]["C"]) > 0 for a in HAK[B]["rol"]), T_],
         ["Rol yerine zaman yanlış, aynı çatışma", "En az 12 aile fazla", f'{rol(B, "B", "Z") - rol(B, "B", "C")} aile fazla', T_],
         ["Öteki üç model, sıra yanlışı destekliyor", "Hepsi en çok 24", ", ".join(str(rol(m, "B", "C")) for m in MS[1:]), H_],
-        ["Türkçe karaktersiz query’de kayıp /43", "En çok 5", query_kayip(B, "karaktersiz")[0], T_], ["Rastgele harf hatasında kayıp /43", "Karaktersizden çok", query_kayip(B, "rastgele")[0], T_], ["Aynısı, 20 denemede", "En az 18’inde çok", "20", T_],
+        ["Türkçe karaktersiz query’de kayıp /43", "En çok 5", query_kayip(B, "karaktersiz")[0], T_], ["Rastgele harf hatasında kayıp, tek deneme /43", "Karaktersizden çok", query_kayip(B, "rastgele")[0], T_], ["Aynısı, yeni 20 deneme", "En az 18’inde çok", "20’sinde çok", T_],
         ["Ters ilişki, sıra yanlışı destekliyor /48", "En çok 12", ters2(B, "D", "Y1"), T_], ["Ters ilişki, sıra eşit /48", "16–32", ters2(B, "D", "Y2"), H_],
         ["Analogy, yalnız son sözcük /79", "En çok 30", yalniz(B), T_], ["float32 ile değişen karar /7", "En çok 1", "0", T_]]
 TUTAN = sum(x[3] == T_ for x in BEK1 + BEK2)
-assert (TUTAN, len(BEK1 + BEK2)) == (18, 26)
+assert (TUTAN, len(BEK1 + BEK2)) == (19, 26) and all(v["paralel"] > v["karisik"] for v in EI.values())
 sayfa("Beklentiler", "Beklentilerimiz tuttu mu?",
-      f"Ölçümden önce yazdığımız {len(BEK1 + BEK2)} beklentinin {TUTAN}’i tuttu, {len(BEK1 + BEK2) - TUTAN}’i tutmadı.",
-      "<p>Yeni testlerin beklentilerini modelleri çalıştırmadan önce, 17 Aralık 2026’da yazdık. Aksi yazmıyorsa Bilge için. İlk üç görevde önceden yazılmış beklenti yok; oradaki açıklamalar sonuçlardan sonra kuruldu.</p><h2>4. görevin ekleri</h2>"
+      f"Ölçümden önce yazdığımız {len(BEK1 + BEK2)} beklentinin {TUTAN}’u tuttu, {len(BEK1 + BEK2) - TUTAN}’si tutmadı.",
+      "<p>Yeni testlerin beklentilerini modelleri çalıştırmadan önce, 17 Aralık 2026’da yazdık. Aksi yazmıyorsa Bilge için. İlk üç görevde önceden yazılmış beklenti yok.</p><h2>4. görevin ekleri</h2>"
       + tablo(["Ölçüm", "Beklenti", "Çıkan", ""], BEK1, "sol sik bek") + "<h2>Hakem incelemesinden sonra eklenenler</h2>" + tablo(["Ölçüm", "Beklenti", "Çıkan", ""], BEK2, "sol sik bek")
-      + "<p>En büyük sapmalar deyimde ve sırası eşitlenmiş ters ilişkide. Mecaz ve ölçüde yalnız birer soruyla şaştık. Ters ilişki ve 20 deneme, hakemden sonraki ilk turun sonuçlarını gördükten sonra eklendi.</p>", "siki")
+      + "<p>Ters ilişki ve 20 deneme, hakemden sonraki ilk turun sonuçlarını gördükten sonra eklendi.</p><p><b>Bir düzeltme.</b> Okların paralelliğini 6.1’de “tutmadı” saymıştık. Önceden yalnız “daha paralel” yazdığımız, en az fark koymadığımız için kurala göre tuttu; farkın anlamı ayrı soru (s. 26). “Birbirine yakın” ve “yazılış da etkiler” için de sayı yazmamıştık, oradaki karar bizim yorumumuz.</p>", "siki")
 
 adlar = ["Retrieval, top-1", "Triplet", "Morfoloji", "Karşıtlık", "Analogy, top-1"]
 
@@ -644,12 +660,12 @@ sayfa("Bölüm sonu", "Bilge ne kadar başarılı?",
 <div class="keep"><h2>Bir cümleyle</h2><p>Bilge bu sette konuyu, açık karşıtlığı ve sayıların yazılışını güçlü biçimde ayırıyor. Aynı kişilerin geçtiği iki cümlede kimin ne yaptığını ise, cümlenin kuruluşu değiştiğinde güvenilir biçimde ayıramıyor. “Ali Veli’den önce geldi” ile “Veli Ali’den sonra geldi” gibi tersinden söylenen aynı bilgiyi de tanımıyor.</p></div>""")
 
 sayfa("Bölüm sonu", "Öteki modellerle nerede ayrışıyor?",
-      "Ana sorularda analogy’de BGE-M3’ten, üç testte Qwen3’ten ayrışıyor. Rol deneyinde ise YTÜ E5 ve BGE-M3 belirgin biçimde önde.",
+      "Ana sorularda analogy’de BGE-M3’ten, üç testte Qwen3’ten ayrışıyor. Rol deneyinde ise Bilge 14, YTÜ E5 34, BGE-M3 36 doğru bildi.",
       "<p>Her hücrede iki sayı var: önce yalnız Bilge’nin bildiği, sonra yalnız öteki modelin bildiği soru sayısı. Nokta (●), bu farkı şansla açıklamanın zor olduğunu gösteriyor.</p>"
       + tablo(["Yalnız Bilge – yalnız öteki", "YTÜ E5", "BGE-M3", "Qwen3"], [[a] + [fark(g, m) for m in MS[1:]] for g, a in enumerate(adlar)])
       + """<p>Bu sette Bilge, Qwen3’ten retrieval, triplet ve analogy’de, BGE-M3’ten analogy’de ayrışıyor. Nokta için iki yönlü tam McNemar testi kullandık ve on beş karşılaştırmayı Holm yöntemiyle birlikte düzelttik (p &lt; 0,05). Bu düzeltmeyi hakem önerisiyle sonradan ekledik. Qwen3’e karşı karşıtlık farkı (7 – 0) düzeltmeden sonra kalmıyor. Nokta olmaması modellerin eşit olduğu anlamına gelmez.</p>
 <h2>Ters yönde bir fark: rol deneyi</h2>
-<p>Yukarıdaki tablo ana soruları kapsıyor. Ad sırasının yanlış cümleyi desteklediği kontrollü deneyde tablo tersine dönüyor: Bilge 48 ailenin 14’ünü, YTÜ E5 34’ünü, BGE-M3 36’sını doğru bildi. Yani genelde önde görünen model her yerde önde değil.</p>""")
+<p>Yukarıdaki tablo ana soruları kapsıyor; bu deney on beş karşılaştırmanın dışında. Ad sırasının yanlış cümleyi desteklediği kontrollü deneyde tablo tersine dönüyor: Bilge, YTÜ E5 ve BGE-M3’ün gerisinde. Yani genelde önde görünen model her yerde önde değil.</p>""")
 
 # 18
 sayfa("Bölüm sonu", "Buradan nereye?",
@@ -670,7 +686,7 @@ sayfa("Kaynaklar", "Bu çalışma neye dayanıyor?",
       "Veri, kod ve notebook açık. Buradaki sayılar kayıtlı model puanlarından yeniden hesaplanabiliyor.",
       """<h2>Kod, veri ve tekrarlanabilirlik</h2>
 <p>Bu çalışmada kullanılan veri setleri, deney kodları, model çıktıları ve Jupyter notebook açık erişime sunulmuştur. Raporlanan sonuçlar, kayıtlı model çıktılarından yeniden hesaplanabilir. Deneyleri sıfırdan çalıştırmak için gerekli kurulum ve kullanım adımları README dosyasında açıklanmıştır.</p>
-<p><a href="https://github.com/omrylcn/semeval/tree/bilge-1b-part1-v6.1/experiments/bilge-1b/part1"><b style="font-size:13.4px">github.com/omrylcn/semeval/tree/bilge-1b-part1-v6.1/experiments/bilge-1b/part1</b></a></p>
+<p><a href="https://github.com/omrylcn/semeval/tree/bilge-1b-part1-v6.2/experiments/bilge-1b/part1"><b style="font-size:13.4px">github.com/omrylcn/semeval/tree/bilge-1b-part1-v6.2/experiments/bilge-1b/part1</b></a></p>
 <p>Bağlantı bu sürüme sabitlenmiştir; depo sonradan değişse de aynı dosyaları gösterir. Kod MIT, veri seti ve rapor CC BY 4.0 lisanslı.</p>
 <h2>İlgili çalışmalar</h2>
 <p>Burada gördüğümüz davranışların bir bölümü başka dillerde de incelendi. <a href="https://aclanthology.org/2023.eacl-main.268/"><b>Nikolaev ve Padó (2023)</b></a>, cümle modellerinde, iki cümlede ortak geçen adların benzerliği güçlü biçimde belirlediğini, rollerin etkisinin daha düşük kaldığını gösterdi. <a href="https://aclanthology.org/N19-1131/"><b>PAWS (2019)</b></a>, sözcükleri çok benzeyen ama anlamı farklı olabilen cümle çiftlerinden oluşuyor. <a href="https://aclanthology.org/W16-2503/"><b>Linzen (2016)</b></a>, analogy testlerinde son sözcüğün komşuluğunu denetlemenin neden gerekli olduğunu anlatıyor; biz de bu kontrolü uyguladık. <a href="https://aclanthology.org/2020.acl-main.442/"><b>CheckList (2020)</b></a>, modelleri tek puan yerine davranış testleriyle incelemeyi öneriyor. <a href="https://aclanthology.org/2024.eacl-long.139/"><b>NevIR (2024)</b></a>, aramada olumsuzluğu ölçüyor. Ölçülerin tanımları için <a href="https://en.wikipedia.org/wiki/Discounted_cumulative_gain"><b>nDCG</b></a>, <a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.contingency_tables.mcnemar.html"><b>McNemar</b></a> ve <a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.multitest.multipletests.html"><b>Holm</b></a> sayfalarına bakılabilir. Türkçede geniş bir başarı karşılaştırması için <a href="https://aclanthology.org/2025.findings-emnlp.471/"><b style="white-space:nowrap">TR-MTEB (2025)</b></a> var.</p>
@@ -679,16 +695,16 @@ sayfa("Kaynaklar", "Bu çalışma neye dayanıyor?",
 <h2>Bu çalışmanın sınırları</h2>
 <p>Soruları ve cevapları aynı ekip hazırladı. Alt gruplar küçük, bazı sorular aynı kalıbı paylaşıyor. Deyim ve mantık sorularında birden çok okuma mümkün. Dört model farklı boyutta ve farklı eğitilmiş; farkların nedenini bu çalışma söylemez. Sonuçlar gerçek kullanıcı sorguları için bir başarı oranı değildir.</p>
 <h2>Rapor sürümleri</h2>
-<p><b>1–2</b> · 16 Aralık 2026, ilk raporlar. <b>3</b> · 17 Aralık, baştan yazılan birinci bölüm. <b>4</b> · 17 Aralık, 4. görev genişletildi. <b>5</b> · 17 Aralık, hakem incelemesinden sonra: iddialar daraltıldı, rol deneyi, bozuk yazılmış arama ve ek kontroller eklendi. <b>6</b> · 17 Aralık, girişteki embedding tanımı hakem önerisiyle düzeltildi. <b>6.1</b> · 17 Aralık, depo bağlantısı sürüme sabitlendi.</p>""")
+<p><b>1–2</b> · 16 Aralık 2026, ilk raporlar. <b>3</b> · 17 Aralık, baştan yazılan birinci bölüm. <b>4</b> · 17 Aralık, 4. görev genişletildi. <b>5</b> · 17 Aralık, hakem incelemesinden sonra: iddialar daraltıldı, rol deneyi, bozuk yazılmış arama ve ek kontroller eklendi. <b>6</b> · 17 Aralık, girişteki embedding tanımı hakem önerisiyle düzeltildi. <b>6.1</b> · 17 Aralık, depo bağlantısı sürüme sabitlendi. <b>6.2</b> · 17 Aralık, ikinci hakem incelemesinden sonra: aynı yanlış cümleye karşı rol sonucu, aynı onlukta sayı kontrolü ve bir beklentinin sayımı düzeltildi.</p>""")
 
 # Birleştirme
 SIKI = {"Modeli hangi sorularla sınadık?", "Modellere tam olarak ne gönderdik?", "Doğru belgeyi bulabiliyor mu?", "Retrieval’da nerede yanılıyor?", "Yakın anlamlar gerçekten yakın mı?", "Bu dağılım ne anlatıyor?",
         "Hangi yazım hatası daha çok etkiliyor?", "Aynı ilişkinin okları aynı yöne mi bakıyor?", "İlişki vektörü ne katıyor?", "Aynı bilgiyi tersinden tanıyor mu?", "3 + 5’in 8 olduğunu biliyor mu?",
-        "Sayının kendisini tanıyor mu?", "Bilge neyi taşıyor, neyi taşımıyor?", "Bu hatalar bize ne söylüyor?"}
+        "Yakın sayılar yakın mı duruyor?", "Bilge neyi taşıyor, neyi taşımıyor?", "Bu hatalar bize ne söylüyor?"}
 assert SIKI <= {x[1] for x in S}, SIKI - {x[1] for x in S}
 S = [(a, b, c, d, f"{x} siki" if b in SIKI else x, y) for a, b, c, d, x, y in S]
 N = len(S) + 1
-kapak = f'''<section class="sheet cover" id="p01"><header><span>Bilge V1 araştırması · Birinci bölüm</span><span>Sürüm 6.1 · 17 Aralık 2026</span></header>
+kapak = f'''<section class="sheet cover" id="p01"><header><span>Bilge V1 araştırması · Birinci bölüm</span><span>Sürüm 6.2 · 17 Aralık 2026</span></header>
 <div class="words" aria-hidden="true"><span>borç verdi</span><span>borç <em>aldı</em></span></div>
 <p class="marka">Bilge-embedding-1B</p>
 <h1>Türkçeyi ne kadar iyi anlıyor?</h1>
@@ -698,12 +714,12 @@ kapak = f'''<section class="sheet cover" id="p01"><header><span>Bilge V1 araşt�
 <a href="#p09"><b>2</b><span><strong>Triplet (STS)</strong>Aynı anlamı başka sözlerle tanıyabiliyor mu?</span></a>
 <a href="#p17"><b>3</b><span><strong>Dilsel dayanıklılık</strong>Ekleri, karşıtlığı ve yazım hatasını doğru tartıyor mu?</span></a>
 <a href="#p21"><b>4</b><span><strong>Bilgi ve ilişki</strong>Analogy, deyim, mantık ve sayıların izini taşıyor mu?</span></a></div>
-<div class="ozetk"><h2>Özet</h2><p>Bir embedding modeli, metinleri vektörlere dönüştürerek aralarındaki ilişkileri vektör uzayında temsil etmeyi amaçlar. Hangi metinlerin yakın olması gerektiği, modelin eğitim hedefine ve kullanım amacına bağlıdır. Bu çalışmada Bilge-embedding-1B’nin Türkçede anlam benzerliğini, dilsel farkları ve sözcükler arasındaki ilişkileri ne ölçüde temsil ettiğini dört görevde inceledik. Amacımız modelleri sıralamak değil, davranışı analiz etmek. Bilge 48 query’nin 43’ünde doğru belgeyi ilk sıraya, 160 triplet’in 151’inde aynı anlamlı cümleyi öne koydu. Triplet hataları, işi kimin yaptığı değiştiğinde yoğunlaşıyor. 48 cümle ailesiyle kurduğumuz kontrollü deneyde, kişi adlarının sırası doğru cümleyi desteklediğinde hepsini bildi; yanlış cümleyi desteklediğinde yalnız 14’ünü bildi. 0’dan 100’e sayıların yazılışını 101’de 100 doğrulukla buluyor, ama 81 toplamanın hiçbirinde sonucu en yakın sayı olarak bulmuyor. Sonuçlar bu soru setindeki tercihleri betimler.</p></div>
-<div class="kaynakk"><b>Kod, veri ve tekrarlanabilirlik</b><a href="https://github.com/omrylcn/semeval/tree/bilge-1b-part1-v6.1/experiments/bilge-1b/part1">github.com/omrylcn/semeval/tree/bilge-1b-part1-v6.1/experiments/bilge-1b/part1</a><span>Veri setleri, deney kodları, model çıktıları ve notebook açık. Raporlanan sonuçlar kayıtlı çıktılardan yeniden hesaplanabilir.</span></div>
+<div class="ozetk"><h2>Özet</h2><p>Bir embedding modeli, metinleri vektörlere dönüştürerek aralarındaki ilişkileri vektör uzayında temsil etmeyi amaçlar. Hangi metinlerin yakın olması gerektiği, modelin eğitim hedefine ve kullanım amacına bağlıdır. Bu çalışmada Bilge-embedding-1B’nin Türkçede anlam benzerliğini, dilsel farkları ve sözcükler arasındaki ilişkileri ne ölçüde temsil ettiğini dört görevde inceledik. Amacımız sıralamak değil, davranışı analiz etmek. Bilge 48 query’nin 43’ünde doğru belgeyi ilk sıraya, 160 triplet’in 151’inde aynı anlamlı cümleyi öne koydu. Triplet hataları, işi kimin yaptığı değişince yoğunlaşıyor. 48 cümle ailelik kontrollü deneyde, yanlış cümle aynı kalırken doğru cümlede yalnız kişi adlarının yerini değiştirmek doğru sayısını 47’den 14’e indirdi. 0’dan 100’e sayılarda rakamdan yazıya 101’de 100, yazıdan rakama 90 doğru eşledi; ama 81 toplamanın hiçbirinde sonucu en yakın sayı bulmadı. Sonuçlar bu soru setini betimler.</p></div>
+<div class="kaynakk"><b>Kod, veri ve tekrarlanabilirlik</b><a href="https://github.com/omrylcn/semeval/tree/bilge-1b-part1-v6.2/experiments/bilge-1b/part1">github.com/omrylcn/semeval/tree/bilge-1b-part1-v6.2/experiments/bilge-1b/part1</a><span>Veri setleri, deney kodları, model çıktıları ve notebook açık. Raporlanan sonuçlar kayıtlı çıktılardan yeniden hesaplanabilir.</span></div>
 <footer><span>Veri seti: TR-EmbedEval · 4 görev</span><b>1 / {N}</b></footer></section>'''
 govde = [kapak]
 for n, (ust, h1, cevap, g, sinif, num) in enumerate(S, 2):
-    govde.append(f'<section class="sheet {sinif}" id="p{n:02}"><header><span>{ust}</span><span>Bilge V1 · Birinci bölüm · Sürüm 6.1</span></header><main>'
+    govde.append(f'<section class="sheet {sinif}" id="p{n:02}"><header><span>{ust}</span><span>Bilge V1 · Birinci bölüm · Sürüm 6.2</span></header><main>'
                  + (f'<div class="num" aria-hidden="true">{num}</div>' if num else "")
                  + f'<h1>{h1}</h1><p class="cevap">{cevap}</p>{g}</main><footer><span>TR-EmbedEval</span><b>{n} / {N}</b></footer></section>')
 fonts = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&'
@@ -712,7 +728,7 @@ css = (here / "stil.css").read_text()
 (here / "index.html").write_text(
     '<!DOCTYPE html>\n<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
     "<title>Bilge ne kadar başarılı? · Birinci bölüm</title>\n" + fonts + "<style>" + css + "</style></head><body>\n" + "\n".join(govde) + "\n</body></html>\n")
-out = KOK / "output/pdf/Bilge-V1-Bolum-1-Surum-6.1.pdf"
+out = KOK / "output/pdf/Bilge-V1-Bolum-1-Surum-6.2.pdf"
 out.parent.mkdir(parents=True, exist_ok=True)
 subprocess.run(["google-chrome", "--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--virtual-time-budget=10000",
                 f"--print-to-pdf={out}", (here / "index.html").as_uri()], check=True, capture_output=True)

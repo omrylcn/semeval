@@ -145,10 +145,13 @@ figure small{margin-top:2px}figure{margin:10px 0}
 .yonerge td{font-size:12.8px;line-height:1.4}.yonerge td:first-child{width:74px}.yonerge td:nth-child(2){width:46%}
 .adaylar td:first-child{width:22px;font-weight:600}.sonsol :is(td,th):last-child{text-align:left;padding-left:22px}
 .siki main{font-size:14.2px;line-height:1.47}.siki main p:not(.cevap){margin:6px 0}.siki h2{margin:12px 0 3px;font-size:18.5px}.siki table{margin:7px 0;font-size:13.4px}.siki td{padding-top:3.6px;padding-bottom:3.6px}.siki .cevap{margin:0 0 12px}.siki .keep{margin-top:10px}
-#p26 td,#p32 td{padding-top:2.6px;padding-bottom:2.6px}#p26 main p:not(.cevap),#p28 main p:not(.cevap),#p32 main p:not(.cevap){margin:4.5px 0}#p26 h2,#p28 h2,#p32 h2{margin-top:9px}
+#p26 td,#p33 td{padding-top:2.6px;padding-bottom:2.6px}#p26 main p:not(.cevap),#p28 main p:not(.cevap),#p33 main p:not(.cevap){margin:4.5px 0}#p26 h2,#p28 h2,#p33 h2{margin-top:9px}
 .kosullar td:nth-child(2),.kosullar td:nth-child(3),.kosullar th:nth-child(2),.kosullar th:nth-child(3){text-align:left}.kosullar td:first-child{width:116px}.kosullar td{vertical-align:top}.kosullar :is(td,th):nth-child(n+4){padding-left:8px}
-#p32 table{margin:4px 0;font-size:13px}#p32 td{padding-top:1.5px;padding-bottom:1.5px}#p32 h2{margin-top:7px;font-size:17px}
+#p33 table{margin:4px 0;font-size:13px}#p33 td{padding-top:1.5px;padding-bottom:1.5px}#p33 h2{margin-top:7px;font-size:17px}
 #p14 main{font-size:14px;line-height:1.44}#p14 td{padding-top:2.8px;padding-bottom:2.8px}#p14 main p:not(.cevap){margin:5px 0}#p14 h2{margin-top:10px}#p27 .cevap{margin-bottom:8px}#p27 h2{margin-top:9px}
 .cover .words{font-size:104px}.cover .ozetk p{font-size:14.1px;line-height:1.47}
 .kaynakk a{font-size:14px}
-#p36 main{font-size:14.3px;line-height:1.48}#p36 main p:not(.cevap){margin:7px 0}#p36 h2{margin:14px 0 4px}
+#p37 main{font-size:14.3px;line-height:1.48}#p37 main p:not(.cevap){margin:7px 0}#p37 h2{margin:14px 0 4px}
+#p20 td{padding-top:2.2px;padding-bottom:2.2px}#p20 main p:not(.cevap){margin:4.5px 0}#p20 h2{margin-top:8px}
+#p14 td{padding-top:2.6px;padding-bottom:2.6px}#p14 h2{margin-top:9px}
+#p14 main p:not(.cevap){margin:4.5px 0}#p20 td{padding-top:1.7px;padding-bottom:1.7px}
